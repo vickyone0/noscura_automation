@@ -1,0 +1,73 @@
+- group "To make healthcare accessible to all" [ref=f55e12] [cursor=pointer]:
+  - button [ref=f55e13]
+  - button [ref=f55e14]:
+    - group "Narayana hospital" [ref=f55e15]
+  - button "Admin" [ref=f55e16]
+  - button "Outpatient" [ref=f55e17]
+  - button "Laboratory" [active] [ref=f55e18]
+  - button "Pharmacy 1 new" [ref=f55e19]
+  - button "Inpatient" [ref=f55e20]
+  - button "Home Care" [ref=f55e21]
+  - group:
+    - group:
+      - generic [ref=f55e122]: Today's Tasks
+      - generic [ref=f55e123]: Completed Tasks
+      - generic [ref=f55e124]: Pending Tasks
+      - generic [ref=f55e125]: Revenue
+      - generic [ref=f55e126]: "3"
+      - generic [ref=f55e127]: "1"
+      - generic [ref=f55e128]: "2"
+      - generic [ref=f55e129]: "750"
+      - group:
+        - generic [ref=f55e130]: Patient Search
+        - textbox "Enter the patient's name or phone number." [ref=f55e132]
+        - button [ref=f55e133]
+        - button "New Patient" [ref=f55e134]
+      - generic [ref=f55e135]: List of Tasks
+      - textbox "Search tasks by Transaction ID, Contact number or Patient name." [ref=f55e137]
+      - button [ref=f55e138]
+      - group:
+        - table:
+          - row "Patinet Name Date & Time Mob. No Transaction ID Origin Action":
+            - cell:
+              - button [ref=f55e139]
+            - cell "Patinet Name"
+            - cell "Date & Time"
+            - cell "Mob. No"
+            - cell "Transaction ID"
+            - cell "Origin"
+            - cell "Action"
+      - group:
+        - group:
+          - table:
+            - row "Brad Pitt 10/9/2026,9:42 AM +918590393383 LS1789013544 Lab":
+              - cell:
+                - button [ref=f55e146]
+              - cell "Brad Pitt"
+              - cell "10/9/2026,9:42 AM"
+              - cell "+918590393383"
+              - cell "LS1789013544"
+              - cell "Lab"
+              - cell:
+                - button [ref=f55e152]
+                - button [ref=f55e153]
+            - row "Brad Pitt 10/9/2026,9:49 AM +918590393383 LS1789013967 Lab":
+              - cell:
+                - button [ref=f55e154]
+              - cell "Brad Pitt"
+              - cell "10/9/2026,9:49 AM"
+              - cell "+918590393383"
+              - cell "LS1789013967"
+              - cell "Lab"
+              - cell:
+                - button [ref=f55e160]
+                - button [ref=f55e161]
+      - group:
+        - generic [ref=f55e162]: "Rows per page:"
+        - button "5" [ref=f55e163]
+        - generic [ref=f55e164]: 1–2 of 2
+        - button "First page" [disabled] [ref=f55e165]
+        - button "Previous page" [disabled] [ref=f55e166]
+        - button "Next page" [disabled] [ref=f55e167]
+        - button "Last page" [disabled] [ref=f55e168]
+  - button "0" [ref=f55e121]

@@ -1,0 +1,12 @@
+- generic [ref=f7e5]:
+  - generic:
+    - generic:
+      - group "Details":
+        - generic:
+          - alertdialog:
+            - generic "Alert":
+              - generic [ref=f7e685]:
+                - generic [active]: "Alert : Final bill is not generated."
+              - generic: Press Confirm to proceed with discharge.
+              - button "Cancel" [ref=f7e687]
+              - button "Confirm" [ref=f7e688]

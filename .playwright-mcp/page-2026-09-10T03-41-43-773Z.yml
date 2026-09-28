@@ -1,0 +1,3 @@
+- group "To make healthcare accessible to all" [ref=f39e239]:
+  - button [ref=f39e240]
+  - button "Inpatient" [ref=f39e241]

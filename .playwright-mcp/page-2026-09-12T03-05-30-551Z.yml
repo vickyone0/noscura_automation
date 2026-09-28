@@ -1,0 +1,82 @@
+- generic [ref=f6e7]:
+  - iframe [ref=f6e4]:
+    - generic [ref=f7e2]:
+      - generic [ref=f7e3]: ERROR for site owner:Invalid domain for site key
+      - generic [ref=f7e7]: reCAPTCHA
+  - generic [active] [ref=f6e8]:
+    - generic:
+      - generic:
+        - group "Details":
+          - group "To make healthcare accessible to all" [ref=f6e239]:
+            - button [ref=f6e240]
+            - button "Narayana hospital" [ref=f6e241]
+            - group:
+              - generic [ref=f6e243]: Brad Pitt
+              - generic [ref=f6e244]: 20Y 2M
+              - generic [ref=f6e245]: "UHID : NC1009"
+              - generic [ref=f6e246]: Male
+              - generic [ref=f6e247]: Bed/Room
+              - generic [ref=f6e248]: WARD-F - 3 - BED3
+              - generic [ref=f6e249]: Day
+              - generic [ref=f6e250]: "1"
+              - generic [ref=f6e251]: Adm. Ref
+              - generic [ref=f6e252]: IP1789182065
+              - generic [ref=f6e253]: Adm. Date
+              - generic [ref=f6e254]: 12/9/2026, 8:31 AM
+              - generic [ref=f6e255]: Consultanat
+              - generic [ref=f6e256]: Dr.Kishan D
+              - generic [ref=f6e257]: General Medicine
+              - generic [ref=f6e258]: NA
+              - generic [ref=f6e259]: Diagnosis
+              - generic [ref=f6e260]: Allergies
+              - generic [ref=f6e261]: need to find
+              - generic [ref=f6e262]: Code Status
+              - generic [ref=f6e263]: NA
+            - group:
+              - button "Task" [ref=f6e264]
+              - button "Nurse's Note" [ref=f6e265]
+              - button "Doctor's Note" [ref=f6e266]
+              - button "Treatment Plan" [ref=f6e267]
+              - button "IP Records" [ref=f6e268]
+              - button "Diet Plan" [ref=f6e269]
+              - button "Billing" [ref=f6e270]
+              - button "Discharge" [ref=f6e271]
+            - group:
+              - group:
+                - button [ref=f6e272]
+                - button "Add Consultant" [ref=f6e273]
+              - group:
+                - generic [ref=f6e274]: Task Lists
+                - button "Add Task" [ref=f6e275]
+                - group:
+                  - table:
+                    - row "Task Date & Time Doctor Urgency Patient Details Action":
+                      - cell:
+                        - button [ref=f6e276]
+                      - cell "Task"
+                      - cell "Date & Time"
+                      - cell "Doctor"
+                      - cell "Urgency"
+                      - cell "Patient Details"
+                      - cell "Action"
+                - group:
+                  - group:
+                    - table:
+                      - row "New Admission 12/9/2026 , 8:31 AM Kishan D High Brad Pitt - WARD-F - 3 - BED3":
+                        - cell:
+                          - button [ref=f6e283]
+                        - cell "New Admission"
+                        - cell "12/9/2026 , 8:31 AM"
+                        - cell "Kishan D"
+                        - cell "High"
+                        - cell "Brad Pitt - WARD-F - 3 - BED3"
+                        - cell:
+                          - button [ref=f6e289]
+                - group:
+                  - generic [ref=f6e290]: "Rows per page:"
+                  - button "5" [ref=f6e291]
+                  - generic [ref=f6e292]: 1–1 of 1
+                  - button "First page" [disabled] [ref=f6e293]
+                  - button "Previous page" [disabled] [ref=f6e294]
+                  - button "Next page" [disabled] [ref=f6e295]
+                  - button "Last page" [disabled] [ref=f6e297]

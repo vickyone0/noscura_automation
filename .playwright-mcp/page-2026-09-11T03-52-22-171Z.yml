@@ -1,0 +1,17 @@
+- generic [ref=f24e7] [cursor=pointer]:
+  - iframe [ref=f24e4]:
+    - generic [ref=f25e2]:
+      - generic [ref=f25e3]: ERROR for site owner:Invalid domain for site key
+      - generic [ref=f25e7]: reCAPTCHA
+  - generic [ref=f24e8]:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - alertdialog:
+              - generic "Alert":
+                - generic [ref=f24e360]:
+                  - generic [active]: "Alert : Final bill is not generated."
+                - generic: Press Confirm to discharge the patient and delete all pending scheduled tasks linked to this IP admission.
+                - button "Cancel" [ref=f24e362]
+                - button "Confirm" [ref=f24e363]

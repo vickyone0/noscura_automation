@@ -1,0 +1,104 @@
+- 'group "To make healthcare accessible to all Offline Appointment Appointment Time: 8/9/2026 on 9:30 AM" [ref=f8e247]':
+  - button [ref=f8e248]
+  - button "Narayana hospital" [ref=f8e249]
+  - group:
+    - generic [ref=f8e251]: Brad Pitt
+    - generic [ref=f8e252]: 20Y 1M
+    - generic [ref=f8e253]: "UHID : NCH000001"
+    - generic [ref=f8e254]: Male
+    - generic [ref=f8e255]: B+
+    - generic [ref=f8e256]: Blood Group
+    - generic [ref=f8e257]: Height / Weight
+    - generic [ref=f8e258]: 160 cm / 68 kg
+    - generic [ref=f8e259]: BMI
+    - generic [ref=f8e260]: "25.9"
+    - generic [ref=f8e261]: BP
+    - generic [ref=f8e262]: 120/80 mmHg
+    - generic [ref=f8e263]: Allergies
+    - generic [ref=f8e264]: Pencillian,pollen
+    - generic [ref=f8e265]: Last Visit
+    - generic [ref=f8e266]: 22/06/2023
+    - button "View History" [ref=f8e267]
+    - button "Contact Care Manager" [ref=f8e268]
+    - generic [ref=f8e270]: Dr.Kishan D
+    - generic [ref=f8e271]: MBBS, MS
+  - button [ref=f8e272]
+  - group "Consultation Room" [ref=f8e273]:
+    - button [ref=f8e274]
+  - group "Health Records New" [ref=f8e275]:
+    - button [ref=f8e276]
+  - group:
+    - generic [ref=f8e277]: Symptoms
+    - textbox "Enter symptoms (e.g., fever, cough, headache)" [ref=f8e279]
+    - generic [ref=f8e280]: Allergies
+    - textbox [ref=f8e282]
+    - group:
+      - generic [ref=f8e283]: Vitals
+      - button "Edit" [ref=f8e284]
+      - generic [ref=f8e285]: BP
+      - generic [ref=f8e286]: "-/- mmHg"
+      - generic [ref=f8e287]: Pulse
+      - generic [ref=f8e288]: "-/min"
+      - generic [ref=f8e289]: Temp
+      - generic [ref=f8e290]: "- F"
+      - generic [ref=f8e291]: spO2
+      - generic [ref=f8e292]: 0 %
+    - generic [ref=f8e293]: Case Notes
+    - button [ref=f8e294]
+    - button "Template" [ref=f8e295]
+    - textbox "Write case record" [ref=f8e297]
+    - button "Save" [ref=f8e298]
+    - generic [ref=f8e299]: Timeline
+    - generic:
+      - group:
+        - group "8/9/2026 Lab Report":
+          - button "View" [ref=f8e300]
+        - group "7/9/2026 Lab Report":
+          - button "View" [ref=f8e301]
+        - group "7/9/2026 Lab Report":
+          - button "View" [ref=f8e302]
+        - group "7/9/2026 Lab Report":
+          - button "View" [ref=f8e303]
+        - group "7/9/2026 Lab Report":
+          - button "View" [ref=f8e304]
+    - group:
+      - button "Template" [ref=f8e305]
+      - button [ref=f8e306]
+      - button [ref=f8e307]
+      - generic [ref=f8e308]: "Date:"
+      - generic [ref=f8e309]: 8/9/2026
+      - generic [ref=f8e310]: Diagnosis
+      - generic [ref=f8e311]: ( AI )
+      - button [ref=f8e312]
+      - textbox "Enter diagnosis (e.g., Acute gastroenteritis)" [ref=f8e314]
+      - button "Save" [disabled] [ref=f8e315]
+      - generic [ref=f8e316]: Treatment Plan
+      - generic [ref=f8e317]: ( AI )
+      - button [ref=f8e318]
+      - textbox "Enter treatment plan" [ref=f8e320]
+      - button "Save" [disabled] [ref=f8e321]
+      - button "Medications" [ref=f8e322]
+      - button "Investigations" [ref=f8e324]
+      - button "Imaging Orders" [ref=f8e325]
+      - button "Procedures" [ref=f8e326]
+      - generic [ref=f8e327]: Follow-up
+      - generic [ref=f8e328]: Follow-up after
+      - textbox "0" [ref=f8e330]
+      - generic [ref=f8e331]: Days
+      - generic [ref=f8e332]: or Follow-up on
+      - button "Select Date" [ref=f8e333]
+      - textbox "Notes (Optional )" [ref=f8e335]
+      - generic [ref=f8e336]: Prescription Language
+      - button "Select language" [ref=f8e337]
+      - generic [ref=f8e338]: Print Prescription
+      - group "Yes" [ref=f8e339]:
+        - radio [ref=f8e340]
+      - group "No" [ref=f8e341]:
+        - radio [checked] [ref=f8e342]
+      - button "Save" [ref=f8e343]
+      - button "Cancel" [ref=f8e344]
+  - button "Reschedule" [ref=f8e345]
+  - button "Cancel Appointment" [ref=f8e346]
+  - button "Pause Consultation" [ref=f8e347]
+  - button "Finish Appointment" [ref=f8e348]
+  - button [ref=f8e349]

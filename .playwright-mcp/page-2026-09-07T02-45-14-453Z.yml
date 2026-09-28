@@ -1,0 +1,263 @@
+- generic [ref=e5]:
+  - generic:
+    - generic:
+      - group:
+        - group "To make healthcare accessible to all" [ref=e12]:
+          - button [ref=e13]
+          - button [ref=e14]:
+            - group "Narayana hospital" [ref=e15]
+          - button "Admin" [ref=e16]
+          - button "Outpatient" [ref=e17]
+          - button "Laboratory" [ref=e18]
+          - button "Pharmacy" [ref=e19]
+          - button "Inpatient" [ref=e20]
+          - button "Home Care" [ref=e21]
+          - group:
+            - group:
+              - generic [ref=e122]: Today's Tasks
+              - generic [ref=e123]: Completed Tasks
+              - generic [ref=e124]: Pending Tasks
+              - generic [ref=e125]: Revenue
+              - generic [ref=e126]: "1"
+              - generic [ref=e127]: "0"
+              - generic [ref=e128]: "1"
+              - generic [ref=e129]: "250"
+              - group:
+                - generic [ref=e130]: Patient Search
+                - textbox "Enter the patient's name or phone number." [ref=e132]
+                - button [ref=e133]
+                - button "New Patient" [ref=e134]
+              - generic [ref=e135]: List of Tasks
+              - textbox "Search tasks by Transaction ID, Contact number or Patient name." [ref=e137]
+              - button [ref=e138]
+              - group:
+                - table:
+                  - row "Patinet Name Date & Time Mob. No Transaction ID Origin Action":
+                    - cell
+                    - cell "Patinet Name"
+                    - cell "Date & Time"
+                    - cell "Mob. No"
+                    - cell "Transaction ID"
+                    - cell "Origin"
+                    - cell "Action"
+              - group:
+                - group:
+                  - table:
+                    - row "Brad Pitt 7/9/2026,8:08 AM +918590393383 LS1788748707 Lab":
+                      - cell:
+                        - button [ref=e146]
+                      - cell "Brad Pitt"
+                      - cell "7/9/2026,8:08 AM"
+                      - cell "+918590393383"
+                      - cell "LS1788748707"
+                      - cell "Lab"
+                      - cell:
+                        - button [ref=e152]
+                        - button [ref=e153]
+                        - button [ref=e163]
+              - group:
+                - generic [ref=e154]: "Rows per page:"
+                - button "5" [ref=e155]
+                - generic [ref=e156]: 1–1 of 1
+                - button "First page" [disabled] [ref=e157]
+                - button "Previous page" [disabled] [ref=e158]
+                - button "Next page" [disabled] [ref=e159]
+                - button "Last page" [disabled] [ref=e160]
+              - button "Clear Task" [ref=e164]
+          - button "0" [ref=e121]
+        - group "6282387569 admin@noscura.in To make healthcare accessible to all Upload Report" [ref=e429]:
+          - button [ref=e169]
+          - button [ref=e430]
+          - button [ref=e431]
+          - button "Narayana hospital" [ref=e170]
+          - group:
+            - button "Dashboard" [ref=e432]
+            - button "Catalog" [ref=e433]
+            - button "Transactions" [ref=e434]
+            - button "Settings" [ref=e435]
+            - button "Inventory" [ref=e436]
+            - button "Logout" [ref=e437]
+          - button [ref=e171]
+          - button [ref=e172]
+          - group:
+            - generic [ref=e173]: Test Name
+            - generic [ref=e174]: Description
+            - generic [ref=e175]: Observed Value
+            - generic [ref=e176]: Units
+            - generic [ref=e177]: Reference Value
+            - generic [ref=e178]: Flag
+            - generic [ref=e179]: Save
+            - generic [ref=e180]: CBC
+            - generic [ref=e181]: Evaluates total cellular blood components.
+            - button "Parameters Click to collapse" [ref=e389]
+            - generic [ref=e194]: Haemoglobin (Blood/Automated)
+            - generic [ref=e195]: NA
+            - textbox "Observed Value" [ref=e197]
+            - textbox [ref=e199]
+            - textbox [ref=e201]
+            - group "H" [ref=e390]:
+              - radio [ref=e203]
+            - group "L" [ref=e391]:
+              - radio [ref=e205]
+            - group "N" [ref=e392]:
+              - radio [ref=e207]
+            - switch [disabled] [ref=e208]
+            - generic [ref=e209]: NA
+            - generic [ref=e210]: NA
+            - textbox "Observed Value" [ref=e212]
+            - textbox [ref=e214]
+            - textbox [ref=e216]
+            - group "H" [ref=e393]:
+              - radio [ref=e218]
+            - group "L" [ref=e394]:
+              - radio [ref=e220]
+            - group "N" [ref=e395]:
+              - radio [ref=e222]
+            - switch [disabled] [ref=e223]
+            - generic [ref=e224]: TOTAL WBC COUNT (Blood/Automated)
+            - generic [ref=e225]: NA
+            - textbox "Observed Value" [ref=e227]
+            - textbox [ref=e229]
+            - textbox [ref=e231]
+            - group "H" [ref=e396]:
+              - radio [ref=e233]
+            - group "L" [ref=e397]:
+              - radio [ref=e235]
+            - group "N" [ref=e398]:
+              - radio [ref=e237]
+            - switch [disabled] [ref=e238]
+            - generic [ref=e239]: Total RBC Count (Blood/Automated Cellcount)
+            - generic [ref=e240]: NA
+            - textbox "Observed Value" [ref=e242]
+            - textbox [ref=e244]
+            - textbox [ref=e246]
+            - group "H" [ref=e399]:
+              - radio [ref=e248]
+            - group "L" [ref=e400]:
+              - radio [ref=e250]
+            - group "N" [ref=e401]:
+              - radio [ref=e252]
+            - switch [disabled] [ref=e253]
+            - generic [ref=e254]: MCV (Blood/Automated)
+            - generic [ref=e255]: NA
+            - textbox "Observed Value" [ref=e257]
+            - textbox [ref=e259]
+            - textbox [ref=e261]
+            - group "H" [ref=e402]:
+              - radio [ref=e263]
+            - group "L" [ref=e403]:
+              - radio [ref=e265]
+            - group "N" [ref=e404]:
+              - radio [ref=e267]
+            - switch [disabled] [ref=e268]
+            - generic [ref=e269]: MCH (Blood/Automated)
+            - generic [ref=e270]: NA
+            - textbox "Observed Value" [ref=e272]
+            - textbox [ref=e274]
+            - textbox [ref=e276]
+            - group "H" [ref=e405]:
+              - radio [ref=e278]
+            - group "L" [ref=e406]:
+              - radio [ref=e280]
+            - group "N" [ref=e407]:
+              - radio [ref=e282]
+            - switch [disabled] [ref=e283]
+            - generic [ref=e284]: MCHC (Blood/Automated)
+            - generic [ref=e285]: NA
+            - textbox "Observed Value" [ref=e287]
+            - textbox [ref=e289]
+            - textbox [ref=e291]
+            - group "H" [ref=e408]:
+              - radio [ref=e293]
+            - group "L" [ref=e409]:
+              - radio [ref=e295]
+            - group "N" [ref=e410]:
+              - radio [ref=e297]
+            - switch [disabled] [ref=e298]
+            - generic [ref=e299]: Platelet Count (Blood/Automated)
+            - generic [ref=e300]: NA
+            - textbox "Observed Value" [ref=e302]
+            - textbox [ref=e304]
+            - textbox [ref=e306]
+            - group "H" [ref=e411]:
+              - radio [ref=e308]
+            - group "L" [ref=e412]:
+              - radio [ref=e310]
+            - group "N" [ref=e413]:
+              - radio [ref=e312]
+            - switch [disabled] [ref=e313]
+            - generic [ref=e314]: Neutrophils (Blood/Automated)
+            - generic [ref=e315]: NA
+            - textbox "Observed Value" [ref=e317]
+            - textbox [ref=e319]
+            - textbox [ref=e321]
+            - group "H" [ref=e414]:
+              - radio [ref=e323]
+            - group "L" [ref=e415]:
+              - radio [ref=e325]
+            - group "N" [ref=e416]:
+              - radio [ref=e327]
+            - switch [disabled] [ref=e328]
+            - generic [ref=e329]: Lymphocytes (Blood/Automated)
+            - generic [ref=e330]: NA
+            - textbox "Observed Value" [ref=e332]
+            - textbox [ref=e334]
+            - textbox [ref=e336]
+            - group "H" [ref=e417]:
+              - radio [ref=e338]
+            - group "L" [ref=e418]:
+              - radio [ref=e340]
+            - group "N" [ref=e419]:
+              - radio [ref=e342]
+            - switch [disabled] [ref=e343]
+            - generic [ref=e344]: Eosinophils count (Blood/Automated)
+            - generic [ref=e345]: NA
+            - textbox "Observed Value" [ref=e347]
+            - textbox [ref=e349]
+            - textbox [ref=e351]
+            - group "H" [ref=e420]:
+              - radio [ref=e353]
+            - group "L" [ref=e421]:
+              - radio [ref=e355]
+            - group "N" [ref=e422]:
+              - radio [ref=e357]
+            - switch [disabled] [ref=e358]
+            - generic [ref=e359]: Monocytes (Blood/Automated)
+            - generic [ref=e360]: NA
+            - textbox "Observed Value" [ref=e362]
+            - textbox [ref=e364]: "%"
+            - textbox [ref=e366]
+            - group "H" [ref=e423]:
+              - radio [ref=e368]
+            - group "L" [ref=e424]:
+              - radio [ref=e370]
+            - group "N" [ref=e425]:
+              - radio [ref=e372]
+            - switch [disabled] [ref=e373]
+            - generic [ref=e374]: Basophils (Blood/Automated)
+            - generic [ref=e375]: NA
+            - textbox "Observed Value" [ref=e377]
+            - textbox [ref=e379]
+            - textbox [ref=e381]
+            - group "H" [ref=e426]:
+              - radio [ref=e383]
+            - group "L" [ref=e427]:
+              - radio [ref=e385]
+            - group "N" [ref=e428]:
+              - radio [ref=e387]
+            - switch [disabled] [ref=e388]
+            - generic [ref=e183]: Generated By
+            - textbox [ref=e185]
+            - generic [ref=e186]: Summary*
+            - button [ref=e187]
+            - textbox "Eg. All blood count parameters are within normal ranges." [ref=e189]
+          - button "Finish Task" [ref=e190]
+          - button "Cancel Task" [ref=e191]
+          - button [active] [ref=e192]
+        - generic:
+          - alertdialog:
+            - generic "Alert":
+              - generic [ref=e441]: Finish Task?
+              - generic: Are you sure you want to finish the task? There are 1 lab tests pending, and the report has not been uploaded yet.
+              - button "Cancel" [ref=e443]
+              - button "Confirm" [ref=e444]

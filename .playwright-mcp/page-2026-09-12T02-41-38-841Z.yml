@@ -1,0 +1,19 @@
+- generic [ref=f6e7]:
+  - iframe [ref=f6e4]:
+    - generic [ref=f7e2]:
+      - generic [ref=f7e3]: ERROR for site owner:Invalid domain for site key
+      - generic [ref=f7e7]: reCAPTCHA
+  - generic [active] [ref=f6e8]:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - dialog:
+              - group:
+                - generic [ref=f6e668]: Bed Manager
+                - button [ref=f6e669]
+                - generic [ref=f6e670]: All beds are full.
+                - generic [ref=f6e671]: Room Properties
+                - generic [ref=f6e672]: "Room Charges : 500"
+                - generic [ref=f6e673]: Oxygen
+                - generic [ref=f6e674]: 24X7 Hot Water

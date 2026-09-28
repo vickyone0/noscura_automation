@@ -1,0 +1,12 @@
+- generic [ref=f4e5] [cursor=pointer]:
+  - generic:
+    - generic:
+      - group "Details":
+        - generic:
+          - alertdialog:
+            - generic "Alert":
+              - generic [ref=f4e491]:
+                - generic [active]: "Alert : Final bill is not generated."
+              - generic: Press Confirm to discharge the patient and delete all pending scheduled tasks linked to this IP admission.
+              - button "Cancel" [ref=f4e493]
+              - button "Confirm" [ref=f4e494]

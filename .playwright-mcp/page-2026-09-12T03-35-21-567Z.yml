@@ -1,0 +1,14 @@
+- generic [ref=e7] [cursor=pointer]:
+  - iframe [ref=e4]:
+    - generic [ref=f1e2]:
+      - generic [ref=f1e3]: ERROR for site owner:Invalid domain for site key
+      - generic [ref=f1e7]: reCAPTCHA
+  - generic [ref=e8]:
+    - generic:
+      - generic:
+        - generic:
+          - generic "Popup menu":
+            - generic:
+              - group:
+                - button "Economy Block" [ref=e586]
+                - button "1" [ref=e587]

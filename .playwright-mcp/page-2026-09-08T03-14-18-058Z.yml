@@ -1,0 +1,137 @@
+- generic [ref=e5]:
+  - generic:
+    - generic:
+      - group:
+        - 'group "To make healthcare accessible to all Offline Appointment Appointment Time: 8/9/2026 on 9:00 AM" [ref=e247]':
+          - button [ref=e248]
+          - button "Narayana hospital" [ref=e249]
+          - group:
+            - generic [ref=e251]: Brad Pitt
+            - generic [ref=e252]: 20Y 1M
+            - generic [ref=e253]: "UHID : NCH000001"
+            - generic [ref=e254]: Male
+            - generic [ref=e255]: B+
+            - generic [ref=e256]: Blood Group
+            - generic [ref=e257]: Height / Weight
+            - generic [ref=e258]: 160 cm / 68 kg
+            - generic [ref=e259]: BMI
+            - generic [ref=e260]: "25.9"
+            - generic [ref=e261]: BP
+            - generic [ref=e262]: 120/80 mmHg
+            - generic [ref=e263]: Allergies
+            - generic [ref=e264]: Pencillian,pollen
+            - generic [ref=e265]: Last Visit
+            - generic [ref=e266]: 22/06/2023
+            - button "View History" [ref=e267]
+            - button "Contact Care Manager" [ref=e268]
+            - generic [ref=e270]: Dr.Kishan D
+            - generic [ref=e271]: MBBS, MS
+          - button [ref=e272]
+          - group "Consultation Room" [ref=e273]:
+            - button [ref=e274]
+          - group "Health Records New" [ref=e275]:
+            - button [ref=e276]
+          - group:
+            - generic [ref=e277]: Symptoms
+            - textbox "Enter symptoms (e.g., fever, cough, headache)" [ref=e279]
+            - generic [ref=e280]: Allergies
+            - textbox [ref=e282]
+            - group:
+              - generic [ref=e283]: Vitals
+              - button "Edit" [ref=e374]
+              - generic [ref=e285]: BP
+              - generic [ref=e286]: "-/- mmHg"
+              - generic [ref=e287]: Pulse
+              - generic [ref=e288]: "-/min"
+              - generic [ref=e289]: Temp
+              - generic [ref=e290]: "- F"
+              - generic [ref=e291]: spO2
+              - generic [ref=e292]: 0 %
+            - generic [ref=e293]: Case Notes
+            - button [ref=e375]
+            - button "Template" [ref=e295]
+            - textbox "Write case record" [ref=e297]
+            - button "Save" [ref=e298]
+            - generic [ref=e299]: Timeline
+            - generic:
+              - group:
+                - group "8/9/2026 Lab Report":
+                  - button "View" [ref=e300]
+                - group "7/9/2026 Lab Report":
+                  - button "View" [ref=e301]
+                - group "7/9/2026 Lab Report":
+                  - button "View" [ref=e302]
+                - group "7/9/2026 Lab Report":
+                  - button "View" [ref=e303]
+                - group "7/9/2026 Lab Report":
+                  - button "View" [ref=e304]
+            - group:
+              - button "Template" [ref=e305]
+              - button [ref=e376]
+              - button [ref=e377]
+              - generic [ref=e308]: "Date:"
+              - generic [ref=e309]: 8/9/2026
+              - generic [ref=e310]: Diagnosis
+              - generic [ref=e311]: ( AI )
+              - button [ref=e378]
+              - textbox "Enter diagnosis (e.g., Acute gastroenteritis)" [ref=e314]
+              - button "Save" [disabled] [ref=e315]
+              - generic [ref=e316]: Treatment Plan
+              - generic [ref=e317]: ( AI )
+              - button [ref=e379]
+              - textbox "Enter treatment plan" [ref=e320]
+              - button "Save" [disabled] [ref=e321]
+              - button "Medications" [ref=e380]
+              - generic [ref=e350]: Enter Medicine
+              - textbox [active] [ref=e381]: Dolo
+              - generic:
+                - group:
+                  - button "Dolo 1000mg Infusion" [ref=e389]
+                  - button "Dolo 1000mg Tablet" [ref=e390]
+                  - button "Dolo 120 Suspension" [ref=e391]
+                  - button "Dolo 156.25mg Suspension" [ref=e392]
+                  - button "Dolo 250 Oral Suspension" [ref=e393]
+                  - button "Dolo 500 Tablet" [ref=e394]
+                  - button "Dolo 650 Tablet" [ref=e395]
+                  - button "Dolo 650 Tablet" [ref=e396]
+                  - button "Dolo Drops" [ref=e397]
+                  - button "Dolo EDTA Gel for Root Canals" [ref=e398]
+              - generic [ref=e353]: Dosage
+              - generic [ref=e354]: Morning
+              - generic [ref=e355]: Afternoon
+              - generic [ref=e356]: Evening
+              - generic [ref=e357]: Night
+              - textbox "½ tablet" [ref=e359]
+              - textbox "½ tablet" [ref=e361]
+              - textbox "½ tablet" [ref=e363]
+              - textbox "½ tablet" [ref=e365]
+              - generic [ref=e366]: Duration (in Days)
+              - 'textbox "e.g.: 5" [ref=e368]'
+              - generic [ref=e369]: Instructions
+              - textbox "e.g., take after food and avoid driving" [ref=e371]
+              - button "Add Med" [ref=e399]
+              - button "Cancel" [ref=e400]
+              - button "Investigations" [ref=e382]
+              - button "Imaging Orders" [ref=e383]
+              - button "Procedures" [ref=e384]
+              - generic [ref=e327]: Follow-up
+              - generic [ref=e328]: Follow-up after
+              - textbox "0" [ref=e330]
+              - generic [ref=e331]: Days
+              - generic [ref=e332]: or Follow-up on
+              - button "Select Date" [ref=e333]
+              - textbox "Notes (Optional )" [ref=e335]
+              - generic [ref=e336]: Prescription Language
+              - button "Select language" [ref=e337]
+              - generic [ref=e338]: Print Prescription
+              - group "Yes" [ref=e385]:
+                - radio [ref=e386]
+              - group "No" [ref=e387]:
+                - radio [checked] [ref=e388]
+              - button "Save" [ref=e343]
+              - button "Cancel" [ref=e344]
+          - button "Reschedule" [ref=e345]
+          - button "Cancel Appointment" [ref=e346]
+          - button "Pause Consultation" [ref=e347]
+          - button "Finish Appointment" [ref=e348]
+          - button [ref=e349]

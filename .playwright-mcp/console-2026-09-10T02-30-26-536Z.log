@@ -1,0 +1,113 @@
+[     204ms] [WARNING] Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading @ https://maps.googleapis.com/maps/api/js?key=AIzaSyDrMhmHA8NmD_jRci7UQuYWNWsPC4EZgmk:329
+[    4236ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://admin-test.noscura.net/newHomeAdmin?selectedOption=1:0
+[    4631ms] Error
+[    4631ms] [WARNING] [2026-09-10T02:30:31.167Z]  @firebase/auth: Auth (11.7.0): Error while retrieving App Check token: FirebaseError: AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error). @ https://www.gstatic.com/firebasejs/11.7.0/firebase-auth.js:0
+[    5043ms] Error
+[    5052ms] Error
+[   39797ms] Error
+[  122621ms] Error
+    at https://admin-test.noscura.net/main.dart.js:602748:118
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:243477:12)
+    at Object._asyncStartSync (https://admin-test.noscura.net/main.dart.js:11494:20)
+    at _BillListWidgetState_build______closure16.call$0 (https://admin-test.noscura.net/main.dart.js:602760:16)
+    at FocusNode.notifyListeners$0 (https://admin-test.noscura.net/main.dart.js:299173:16)
+    at FocusNode._notify$0 (https://admin-test.noscura.net/main.dart.js:378608:13)
+    at FocusManager.applyFocusChangesIfNeeded$0 (https://admin-test.noscura.net/main.dart.js:378854:40)
+    at tear_off.<anonymous> (https://admin-test.noscura.net/main.dart.js:8897:45)
+    at Object._microtaskLoop (https://admin-test.noscura.net/main.dart.js:11929:24)
+[  124633ms] Error
+    at https://admin-test.noscura.net/main.dart.js:602820:118
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:243477:12)
+    at Object._asyncStartSync (https://admin-test.noscura.net/main.dart.js:11494:20)
+    at _BillListWidgetState_build_______closure2.call$0 (https://admin-test.noscura.net/main.dart.js:602832:16)
+    at EasyDebounce_debounce_closure.call$0 (https://admin-test.noscura.net/main.dart.js:279178:22)
+    at _TimerImpl_internalCallback.call$0 (https://admin-test.noscura.net/main.dart.js:243413:21)
+[  135080ms] Error
+    at https://admin-test.noscura.net/main.dart.js:602748:118
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:243477:12)
+    at Object._asyncStartSync (https://admin-test.noscura.net/main.dart.js:11494:20)
+    at _BillListWidgetState_build______closure16.call$0 (https://admin-test.noscura.net/main.dart.js:602760:16)
+    at FocusNode.notifyListeners$0 (https://admin-test.noscura.net/main.dart.js:299173:16)
+    at FocusNode._notify$0 (https://admin-test.noscura.net/main.dart.js:378608:13)
+    at FocusManager.applyFocusChangesIfNeeded$0 (https://admin-test.noscura.net/main.dart.js:378854:40)
+    at tear_off.<anonymous> (https://admin-test.noscura.net/main.dart.js:8897:45)
+    at Object._microtaskLoop (https://admin-test.noscura.net/main.dart.js:11929:24)
+[  167394ms] Error
+    at https://admin-test.noscura.net/main.dart.js:602820:118
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:243477:12)
+    at Object._asyncStartSync (https://admin-test.noscura.net/main.dart.js:11494:20)
+    at _BillListWidgetState_build_______closure2.call$0 (https://admin-test.noscura.net/main.dart.js:602832:16)
+    at EasyDebounce_debounce_closure.call$0 (https://admin-test.noscura.net/main.dart.js:279178:22)
+    at _TimerImpl_internalCallback.call$0 (https://admin-test.noscura.net/main.dart.js:243413:21)
+[  188622ms] Error
+    at https://admin-test.noscura.net/main.dart.js:602748:118
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:243477:12)
+    at Object._asyncStartSync (https://admin-test.noscura.net/main.dart.js:11494:20)
+    at _BillListWidgetState_build______closure16.call$0 (https://admin-test.noscura.net/main.dart.js:602760:16)
+    at FocusNode.notifyListeners$0 (https://admin-test.noscura.net/main.dart.js:299173:16)
+    at FocusNode._notify$0 (https://admin-test.noscura.net/main.dart.js:378608:13)
+    at FocusManager.applyFocusChangesIfNeeded$0 (https://admin-test.noscura.net/main.dart.js:378854:40)
+    at tear_off.<anonymous> (https://admin-test.noscura.net/main.dart.js:8897:45)
+    at Object._microtaskLoop (https://admin-test.noscura.net/main.dart.js:11929:24)
+[  212498ms] Error
+    at https://admin-test.noscura.net/main.dart.js:602820:118
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:243477:12)
+    at Object._asyncStartSync (https://admin-test.noscura.net/main.dart.js:11494:20)
+    at _BillListWidgetState_build_______closure2.call$0 (https://admin-test.noscura.net/main.dart.js:602832:16)
+    at EasyDebounce_debounce_closure.call$0 (https://admin-test.noscura.net/main.dart.js:279178:22)
+    at _TimerImpl_internalCallback.call$0 (https://admin-test.noscura.net/main.dart.js:243413:21)
+[  220149ms] Error
+    at https://admin-test.noscura.net/main.dart.js:602748:118
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:243477:12)
+    at Object._asyncStartSync (https://admin-test.noscura.net/main.dart.js:11494:20)
+    at _BillListWidgetState_build______closure16.call$0 (https://admin-test.noscura.net/main.dart.js:602760:16)
+    at FocusNode.notifyListeners$0 (https://admin-test.noscura.net/main.dart.js:299173:16)
+    at FocusNode._notify$0 (https://admin-test.noscura.net/main.dart.js:378608:13)
+    at FocusManager.applyFocusChangesIfNeeded$0 (https://admin-test.noscura.net/main.dart.js:378854:40)
+    at tear_off.<anonymous> (https://admin-test.noscura.net/main.dart.js:8897:45)
+    at Object._microtaskLoop (https://admin-test.noscura.net/main.dart.js:11929:24)
+[  253299ms] Error
+    at Object.wrapException (https://admin-test.noscura.net/main.dart.js:8544:47)
+    at Object.int_parse (https://admin-test.noscura.net/main.dart.js:14194:15)
+    at _BillListWidgetState_initState__closure1.call$0 (https://admin-test.noscura.net/main.dart.js:600754:61)
+    at _BillListWidgetState.setState$1 (https://admin-test.noscura.net/main.dart.js:380739:10)
+    at _BillListWidgetState.setState$1 (https://admin-test.noscura.net/main.dart.js:600384:12)
+    at https://admin-test.noscura.net/main.dart.js:600734:20
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:243477:12)
+    at Object._asyncStartSync (https://admin-test.noscura.net/main.dart.js:11494:20)
+    at _BillListWidgetState_initState_closure1.call$0 (https://admin-test.noscura.net/main.dart.js:600739:16)
+[  275755ms] Error
+[  360946ms] Error
+[  361571ms] Error
+[  362207ms] Error
+[  429973ms] Error
+[  430157ms] Error
+    at https://admin-test.noscura.net/main.dart.js:668439:92
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:243477:12)
+    at _awaitOnObject_closure.call$1 (https://admin-test.noscura.net/main.dart.js:243465:32)
+    at _RootZone.runUnary$2$2 (https://admin-test.noscura.net/main.dart.js:246542:18)
+    at _Future__propagateToListeners_handleValueCallback.call$0 (https://admin-test.noscura.net/main.dart.js:244560:51)
+    at Object._Future__propagateToListeners (https://admin-test.noscura.net/main.dart.js:11868:93)
+    at _Future._completeWithValue$1 (https://admin-test.noscura.net/main.dart.js:244377:9)
+    at _AsyncAwaitCompleter.complete$1 (https://admin-test.noscura.net/main.dart.js:243445:14)
+    at Object._asyncReturn (https://admin-test.noscura.net/main.dart.js:11502:17)
+[  482900ms] [LOG] LateInitializationError: Field '' has not been initialized. @ https://admin-test.noscura.net/main.dart.js:203797
+[  482902ms] [LOG] at Object.throwUnnamedLateFieldNI (https://admin-test.noscura.net/main.dart.js:9722:67) @ https://admin-test.noscura.net/main.dart.js:203797
+[  482902ms] [LOG]     at RxAfterWhatsappCopyModel.dispose$0 (https://admin-test.noscura.net/main.dart.js:735945:21) @ https://admin-test.noscura.net/main.dart.js:203797
+[  482902ms] [LOG]     at ConsultationCompoModel.dispose$0 (https://admin-test.noscura.net/main.dart.js:620396:10) @ https://admin-test.noscura.net/main.dart.js:203797
+[  482903ms] [LOG]     at ServiceDetailsIPModel.dispose$0 (https://admin-test.noscura.net/main.dart.js:1025485:10) @ https://admin-test.noscura.net/main.dart.js:203797
+[  482903ms] [LOG]     at _ServiceDetailsIPWidgetState.dispose$0 (https://admin-test.noscura.net/main.dart.js:1025619:10) @ https://admin-test.noscura.net/main.dart.js:203797
+[  482903ms] [LOG]     at StatefulElement.unmount$0 (https://admin-test.noscura.net/main.dart.js:381733:31) @ https://admin-test.noscura.net/main.dart.js:203797
+[  482903ms] [LOG]     at Object._InactiveElements__unmount (https://admin-test.noscura.net/main.dart.js:58521:15) @ https://admin-test.noscura.net/main.dart.js:203797
+[  482903ms] [LOG]     at _InactiveElements__unmount_closure.call$1 (https://admin-test.noscura.net/main.dart.js:380827:9) @ https://admin-test.noscura.net/main.dart.js:203797
+[  482904ms] [LOG]     at SingleChildRenderObjectElement.visitChildren$1 (https://admin-test.noscura.net/main.dart.js:381933:17) @ https://admin-test.noscura.net/main.dart.js:203797
+[  482904ms] [LOG]     at Object._InactiveElements__unmount (https://admin-test.noscura.net/main.dart.js:58520:15) @ https://admin-test.noscura.net/main.dart.js:203797

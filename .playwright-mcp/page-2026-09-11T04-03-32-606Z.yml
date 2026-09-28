@@ -1,0 +1,6 @@
+- generic [active]:
+  - button "Enable accessibility" [ref=f36e1]
+  - iframe [ref=f36e4]:
+    - generic [ref=f37e2]:
+      - generic [ref=f37e3]: ERROR for site owner:Invalid domain for site key
+      - generic [ref=f37e7]: reCAPTCHA

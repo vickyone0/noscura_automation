@@ -1,0 +1,17 @@
+- generic [ref=f24e7]:
+  - iframe [ref=f24e4]:
+    - generic [ref=f25e2]:
+      - generic [ref=f25e3]: ERROR for site owner:Invalid domain for site key
+      - generic [ref=f25e7]: reCAPTCHA
+  - generic [ref=f24e8]:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - alertdialog:
+              - generic "Alert":
+                - generic [ref=f24e353]:
+                  - generic [active]: "Warning: Discharge Summary Not Attached"
+                - generic: Press Confirm to discharge the patient and delete all pending scheduled tasks linked to this IP admission.
+                - button "Cancel" [ref=f24e355]
+                - button "Confirm" [ref=f24e356]

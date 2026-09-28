@@ -1,0 +1,111 @@
+- generic [active] [ref=f7e5]:
+  - generic:
+    - generic:
+      - group:
+        - group "To make healthcare accessible to all" [ref=f7e702]:
+          - button [ref=f7e703]
+          - button [ref=f7e704]:
+            - group "Narayana hospital" [ref=f7e705]
+          - button "Admin" [ref=f7e706]
+          - button "Outpatient" [ref=f7e707]
+          - button "Laboratory" [ref=f7e708]
+          - button "Pharmacy 1 new" [ref=f7e709]
+          - button "Inpatient" [ref=f7e710]
+          - button "Home Care" [ref=f7e711]
+          - group:
+            - generic [ref=f7e712]: Welcome Back, Admin!
+            - generic [ref=f7e713]: Here's what's happening in your hospital today.
+            - generic [ref=f7e714]: Live Dashboard
+            - generic [ref=f7e715]: Op Visits
+            - generic [ref=f7e716]: Lab Tests
+            - generic [ref=f7e717]: Pharmacy Sales
+            - generic [ref=f7e718]: IP Status
+            - generic [ref=f7e719]: "0"
+            - generic [ref=f7e720]: Completed
+            - generic [ref=f7e721]: "1"
+            - generic [ref=f7e722]: Pending
+            - generic [ref=f7e723]: "1"
+            - generic [ref=f7e724]: Completed
+            - generic [ref=f7e725]: "0"
+            - generic [ref=f7e726]: Pending
+            - generic [ref=f7e727]: "1"
+            - generic [ref=f7e728]: Completed
+            - generic [ref=f7e729]: "1"
+            - generic [ref=f7e730]: Pending
+            - generic [ref=f7e731]: "1"
+            - generic [ref=f7e732]: New Admission
+            - generic [ref=f7e733]: "2"
+            - generic [ref=f7e734]: Discharges
+            - group:
+              - generic [ref=f7e735]: Revenue
+              - generic [ref=f7e736]: Department
+              - generic [ref=f7e737]: Bills
+              - generic [ref=f7e738]: Gross Amount
+              - generic [ref=f7e739]: Discount
+              - generic [ref=f7e740]: Refund
+              - generic [ref=f7e741]: Net Collection
+              - generic [ref=f7e742]: Total Amount
+              - generic [ref=f7e743]: OP - Consultations
+              - generic [ref=f7e744]: "1"
+              - generic [ref=f7e745]: 1,000
+              - generic [ref=f7e746]: "0"
+              - generic [ref=f7e747]: "0"
+              - generic [ref=f7e748]: 1,000
+              - generic [ref=f7e749]: 1,000
+              - generic [ref=f7e750]: OP - Procedures
+              - generic [ref=f7e751]: "0"
+              - generic [ref=f7e752]: "0"
+              - generic [ref=f7e753]: "0"
+              - generic [ref=f7e754]: "0"
+              - generic [ref=f7e755]: "0"
+              - generic [ref=f7e756]: "0"
+              - generic [ref=f7e757]: Inpatient
+              - generic [ref=f7e758]: "1"
+              - generic [ref=f7e759]: 1,000
+              - generic [ref=f7e760]: "0"
+              - generic [ref=f7e761]: "0"
+              - generic [ref=f7e762]: 1,000
+              - generic [ref=f7e763]: 1,000
+              - generic [ref=f7e764]: Pharmacy
+              - generic [ref=f7e765]: "1"
+              - generic [ref=f7e766]: "7"
+              - generic [ref=f7e767]: "0"
+              - generic [ref=f7e768]: "0"
+              - generic [ref=f7e769]: "7"
+              - generic [ref=f7e770]: "7"
+              - generic [ref=f7e771]: Laboratory
+              - generic [ref=f7e772]: "1"
+              - generic [ref=f7e773]: "250"
+              - generic [ref=f7e774]: "0"
+              - generic [ref=f7e775]: "0"
+              - generic [ref=f7e776]: "250"
+              - generic [ref=f7e777]: "250"
+              - generic [ref=f7e778]: Trends & Analytics
+              - generic [ref=f7e779]: Monitor hospital perfomance and activity over time.
+              - generic [ref=f7e780]: Select Period
+              - button [ref=f7e781]:
+                - group "Daily" [ref=f7e782]
+              - generic [ref=f7e783]: Revenue Overview
+              - group:
+                - generic [ref=f7e784]: OP
+                - generic [ref=f7e786]: IP
+                - generic [ref=f7e788]: Lab
+                - generic [ref=f7e790]: Pharmacy
+                - generic [ref=f7e792]: Procedures
+              - generic [ref=f7e794]: OP - Consultations
+              - group:
+                - generic [ref=f7e795]: OP
+              - generic [ref=f7e797]: OP - Procedures
+              - group:
+                - generic [ref=f7e798]: Procedures
+              - generic [ref=f7e800]: Lab Tests
+              - group:
+                - generic [ref=f7e801]: Lab
+              - generic [ref=f7e803]: Pharmacy Bills
+              - group:
+                - generic [ref=f7e804]: Pharmacy
+              - generic [ref=f7e806]: IP Bed Occupancy
+              - group:
+                - generic [ref=f7e807]: Occupied beds
+                - generic [ref=f7e809]: Total beds
+          - button "0" [ref=f7e811]

@@ -1,0 +1,73 @@
+- generic [ref=f4e5] [cursor=pointer]:
+  - generic:
+    - generic:
+      - group "Details":
+        - group "To make healthcare accessible to all" [ref=f4e237]:
+          - button [ref=f4e238]
+          - button "Narayana hospital" [ref=f4e239]
+          - group:
+            - generic [ref=f4e241]: Brad Pitt
+            - generic [ref=f4e242]: 20Y 2M
+            - generic [ref=f4e243]: "UHID : NC1009"
+            - generic [ref=f4e244]: Male
+            - generic [ref=f4e245]: Bed/Room
+            - generic [ref=f4e246]: WARD-F - 3 - BED3
+            - generic [ref=f4e247]: Day
+            - generic [ref=f4e248]: "1"
+            - generic [ref=f4e249]: Adm. Ref
+            - generic [ref=f4e250]: IP1789036351
+            - generic [ref=f4e251]: Adm. Date
+            - generic [ref=f4e252]: 10/9/2026, 4:02 PM
+            - generic [ref=f4e253]: Consultanat
+            - generic [ref=f4e254]: Dr.Kishan D
+            - generic [ref=f4e255]: General Medicine
+            - generic [ref=f4e256]: NA
+            - generic [ref=f4e257]: Diagnosis
+            - generic [ref=f4e258]: Allergies
+            - generic [ref=f4e259]: need to find
+            - generic [ref=f4e260]: Code Status
+            - generic [ref=f4e261]: NA
+          - group:
+            - button "Task" [ref=f4e262]
+            - button "Nurse's Note" [ref=f4e263]
+            - button "Doctor's Note" [ref=f4e264]
+            - button "Treatment Plan" [ref=f4e265]
+            - button "IP Records" [ref=f4e266]
+            - button "Diet Plan" [ref=f4e267]
+            - button "Billing" [active] [ref=f4e268]
+            - button "Discharge" [ref=f4e269]
+          - group:
+            - group:
+              - button [ref=f4e270]
+              - button "Add Consultant" [ref=f4e271]
+            - group:
+              - button "Billing" [ref=f4e296]
+              - button "Payment" [ref=f4e297]
+              - button "Estimate Bill" [ref=f4e298]
+              - button "Final Bill" [ref=f4e299]
+              - group:
+                - generic [ref=f4e300]: Add Items to Bill
+                - generic [ref=f4e301]: "Advance Paid:"
+                - generic [ref=f4e302]: Rs.
+                - generic [ref=f4e303]: "500"
+                - generic [ref=f4e304]: Item Name
+                - generic [ref=f4e305]: "Subtotal (Before Discount):"
+                - generic [ref=f4e306]: Rs.
+                - generic [ref=f4e307]: "0"
+                - textbox "Find the item" [ref=f4e309]
+                - generic [ref=f4e310]: "Advance Amount Remaining (After Discount):"
+                - generic [ref=f4e311]: Rs.
+                - generic [ref=f4e312]: "500"
+                - generic [ref=f4e313]: Quantity
+                - textbox "00" [ref=f4e315]
+                - generic [ref=f4e316]: Amount (Per Qty)
+                - textbox "00" [ref=f4e318]
+                - generic [ref=f4e319]: Total Amount
+                - textbox "00" [ref=f4e321]
+                - button "Add" [ref=f4e322]
+                - generic [ref=f4e323]: Room Charges
+                - textbox [ref=f4e325]
+                - generic [ref=f4e326]: "500"
+                - generic [ref=f4e327]: "500"
+                - button [ref=f4e328]
+                - button "Print Summary" [ref=f4e329]

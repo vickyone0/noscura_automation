@@ -1,0 +1,12 @@
+- generic [ref=f32e5]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - alertdialog:
+            - generic "Alert":
+              - generic [ref=f32e155]:
+                - generic [active]: "Warning: Discharge Summary Not Attached"
+              - generic: Press Confirm to discharge the patient and delete all pending scheduled tasks linked to this IP admission.
+              - button "Cancel" [ref=f32e157]
+              - button "Confirm" [ref=f32e158]

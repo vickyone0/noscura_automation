@@ -1,7 +1,7 @@
 use crate::support::config;
 use crate::support::flutter::{
-    click_center, enable_flutter_accessibility, text_matching, text_matching_within, textbox_near_label, type_into,
-    wait_for_url_matching,
+    click_center, enable_flutter_accessibility, text_matching, text_matching_within,
+    textbox_near_label, type_into, wait_for_url_matching,
 };
 use anyhow::Result;
 use playwright_rs::expect;
@@ -16,14 +16,26 @@ pub async fn open_new_patient_form(page: &Page) -> Result<()> {
         Some(GetByRoleOptions::default().name("New Patient").exact(false)),
     );
 
-    let patients_list = text_matching_within(page, &Regex::new(r"(?i)Patients List").unwrap(), Duration::from_secs(20)).await?;
-    expect(patients_list).with_timeout(Duration::from_secs(15)).to_be_visible().await?;
-    expect(new_patient_button.clone()).with_timeout(Duration::from_secs(15)).to_be_visible().await?;
+    let patients_list = text_matching_within(
+        page,
+        &Regex::new(r"(?i)Patients List").unwrap(),
+        Duration::from_secs(20),
+    )
+    .await?;
+    expect(patients_list)
+        .with_timeout(Duration::from_secs(15))
+        .to_be_visible()
+        .await?;
+    expect(new_patient_button.clone())
+        .with_timeout(Duration::from_secs(15))
+        .to_be_visible()
+        .await?;
 
     let add_patient_pattern = Regex::new(r"/addPatient(?:$|[?#])").unwrap();
     for attempt in 1..=3 {
         click_center(page, &new_patient_button).await?;
-        let navigated = wait_for_url_matching(page, &add_patient_pattern, Duration::from_secs(5)).await;
+        let navigated =
+            wait_for_url_matching(page, &add_patient_pattern, Duration::from_secs(5)).await;
         if navigated.is_ok() || add_patient_pattern.is_match(&page.url()) {
             enable_flutter_accessibility(page).await?;
             return Ok(());
@@ -46,7 +58,12 @@ pub async fn goto_new_patient_form(page: &Page) -> Result<()> {
     )
     .await?;
     open_new_patient_form(page).await?;
-    wait_for_url_matching(page, &Regex::new(r"/addPatient(?:$|[?#])").unwrap(), Duration::from_secs(15)).await?;
+    wait_for_url_matching(
+        page,
+        &Regex::new(r"/addPatient(?:$|[?#])").unwrap(),
+        Duration::from_secs(15),
+    )
+    .await?;
     Ok(())
 }
 
@@ -64,11 +81,20 @@ pub async fn expect_new_patient_form_visible(page: &Page) -> Result<()> {
     ];
     for (pattern, timeout_secs) in checks {
         let locator = text_matching(page, &Regex::new(pattern).unwrap()).await?;
-        expect(locator).with_timeout(Duration::from_secs(*timeout_secs)).to_be_visible().await?;
+        expect(locator)
+            .with_timeout(Duration::from_secs(*timeout_secs))
+            .to_be_visible()
+            .await?;
     }
 
-    let submit = page.get_by_role(AriaRole::Button, Some(GetByRoleOptions::default().name("Submit").exact(true)));
-    let cancel = page.get_by_role(AriaRole::Button, Some(GetByRoleOptions::default().name("Cancel").exact(true)));
+    let submit = page.get_by_role(
+        AriaRole::Button,
+        Some(GetByRoleOptions::default().name("Submit").exact(true)),
+    );
+    let cancel = page.get_by_role(
+        AriaRole::Button,
+        Some(GetByRoleOptions::default().name("Cancel").exact(true)),
+    );
     expect(submit).to_be_visible().await?;
     expect(cancel).to_be_visible().await?;
     Ok(())
@@ -101,7 +127,11 @@ pub struct NewPatientRequiredDetails {
 }
 
 impl NewPatientRequiredDetails {
-    pub fn new(name: impl Into<String>, patient_id: impl Into<String>, phone_number: impl Into<String>) -> Self {
+    pub fn new(
+        name: impl Into<String>,
+        patient_id: impl Into<String>,
+        phone_number: impl Into<String>,
+    ) -> Self {
         Self {
             name: name.into(),
             patient_id: patient_id.into(),
@@ -117,21 +147,32 @@ pub async fn select_gender(page: &Page, gender: Gender) -> Result<()> {
     let please_select = page
         .get_by_role(
             AriaRole::Button,
-            Some(GetByRoleOptions::default().name("Please select...").exact(true)),
+            Some(
+                GetByRoleOptions::default()
+                    .name("Please select...")
+                    .exact(true),
+            ),
         )
         .first();
     click_center(page, &please_select).await?;
     let option = page
         .get_by_role(
             AriaRole::Button,
-            Some(GetByRoleOptions::default().name(gender.as_str()).exact(true)),
+            Some(
+                GetByRoleOptions::default()
+                    .name(gender.as_str())
+                    .exact(true),
+            ),
         )
         .first();
     click_center(page, &option).await?;
     Ok(())
 }
 
-pub async fn fill_required_new_patient_fields(page: &Page, details: &NewPatientRequiredDetails) -> Result<()> {
+pub async fn fill_required_new_patient_fields(
+    page: &Page,
+    details: &NewPatientRequiredDetails,
+) -> Result<()> {
     let name_input = textbox_near_label(page, &Regex::new(r"(?i)^Name\*?$").unwrap()).await?;
     type_into(page, &name_input, &details.name).await?;
     select_gender(page, details.gender.unwrap_or(Gender::Male)).await?;
@@ -140,14 +181,24 @@ pub async fn fill_required_new_patient_fields(page: &Page, details: &NewPatientR
     // to the auto-generated value. Setting a specific id requires switching to "Manual" mode
     // first, which isn't wired up here yet -- `details.patient_id` is accepted but not
     // actually applied; the field keeps its auto-generated value.
-    let patient_id_input = textbox_near_label(page, &Regex::new(r"(?i)^Patient ID\*?$").unwrap()).await?;
+    let patient_id_input =
+        textbox_near_label(page, &Regex::new(r"(?i)^Patient ID\*?$").unwrap()).await?;
     type_into(page, &patient_id_input, &details.patient_id).await?;
 
-    let phone_input = textbox_near_label(page, &Regex::new(r"(?i)^Phone Number\*?$").unwrap()).await?;
+    let phone_input =
+        textbox_near_label(page, &Regex::new(r"(?i)^Phone Number\*?$").unwrap()).await?;
     type_into(page, &phone_input, &details.phone_number).await?;
 
     let address_input = textbox_near_label(page, &Regex::new(r"(?i)^Address$").unwrap()).await?;
-    type_into(page, &address_input, details.address.as_deref().unwrap_or("Automation test address")).await?;
+    type_into(
+        page,
+        &address_input,
+        details
+            .address
+            .as_deref()
+            .unwrap_or("Automation test address"),
+    )
+    .await?;
 
     let age_input = textbox_near_label(page, &Regex::new(r"(?i)^Age\*?$").unwrap()).await?;
     type_into(page, &age_input, details.age.as_deref().unwrap_or("30")).await?;
@@ -166,7 +217,9 @@ pub const EXISTING_PATIENT_NAME: &str = "Brad Pitt";
 fn unique_patient_name(label: &str) -> String {
     use rand::RngExt;
     let mut rng = rand::rng();
-    let suffix: String = (0..8).map(|_| (b'a' + rng.random_range(0..26)) as char).collect();
+    let suffix: String = (0..8)
+        .map(|_| (b'a' + rng.random_range(0..26)) as char)
+        .collect();
     format!("Automation {label} {suffix}")
 }
 
@@ -183,7 +236,10 @@ pub async fn create_patient(page: &Page, label: &str) -> Result<String> {
     let details = NewPatientRequiredDetails::new(name.clone(), "AUTO", phone);
     fill_required_new_patient_fields(page, &details).await?;
 
-    let submit = page.get_by_role(AriaRole::Button, Some(GetByRoleOptions::default().name("Submit").exact(true)));
+    let submit = page.get_by_role(
+        AriaRole::Button,
+        Some(GetByRoleOptions::default().name("Submit").exact(true)),
+    );
     click_center(page, &submit).await?;
     wait_for_url_matching(
         page,

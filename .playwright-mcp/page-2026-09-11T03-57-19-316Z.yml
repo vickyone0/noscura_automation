@@ -1,0 +1,110 @@
+- generic [ref=f30e7] [cursor=pointer]:
+  - iframe [ref=f30e4]:
+    - generic [ref=f31e2]:
+      - generic [ref=f31e3]: ERROR for site owner:Invalid domain for site key
+      - generic [ref=f31e7]: reCAPTCHA
+  - generic [ref=f30e8]:
+    - generic:
+      - generic:
+        - group "Details":
+          - group "To make healthcare accessible to all" [ref=f30e240]:
+            - button [ref=f30e241]
+            - button "Narayana hospital" [ref=f30e242]
+            - group:
+              - generic [ref=f30e244]: Brad Pitt
+              - generic [ref=f30e245]: 20Y 2M
+              - generic [ref=f30e246]: "UHID : NC1009"
+              - generic [ref=f30e247]: Male
+              - generic [ref=f30e248]: Bed/Room
+              - generic [ref=f30e249]: WARD-F - 3 - BED3
+              - generic [ref=f30e250]: Day
+              - generic [ref=f30e251]: "1"
+              - generic [ref=f30e252]: Adm. Ref
+              - generic [ref=f30e253]: IP1789098877
+              - generic [ref=f30e254]: Adm. Date
+              - generic [ref=f30e255]: 11/9/2026, 9:24 AM
+              - generic [ref=f30e256]: Consultanat
+              - generic [ref=f30e257]: Dr.Kishan D
+              - generic [ref=f30e258]: General Medicine
+              - generic [ref=f30e259]: NA
+              - generic [ref=f30e260]: Diagnosis
+              - generic [ref=f30e261]: Allergies
+              - generic [ref=f30e262]: need to find
+              - generic [ref=f30e263]: Code Status
+              - generic [ref=f30e264]: NA
+            - group:
+              - button "Task" [ref=f30e265]
+              - button "Nurse's Note" [ref=f30e266]
+              - button "Doctor's Note" [ref=f30e267]
+              - button "Treatment Plan" [ref=f30e268]
+              - button "IP Records" [ref=f30e269]
+              - button "Diet Plan" [ref=f30e270]
+              - button "Billing" [ref=f30e271]
+              - button "Discharge" [ref=f30e272]
+            - group:
+              - group:
+                - button [ref=f30e273]
+                - button "Add Consultant" [ref=f30e274]
+              - group:
+                - button "Billing" [ref=f30e299]
+                - button "Payment" [ref=f30e300]
+                - button "Estimate Bill" [ref=f30e301]
+                - button "Final Bill" [active] [ref=f30e302]
+                - group:
+                  - generic [ref=f30e340]: Date of Admission
+                  - generic [ref=f30e341]: Date of Discharge
+                  - generic [ref=f30e304]: "Advance Paid:"
+                  - generic [ref=f30e305]: Rs.
+                  - generic [ref=f30e306]: "500"
+                  - button [ref=f30e342]
+                  - generic [ref=f30e343]: 11/9/2026 , 9:24 AM
+                  - button [ref=f30e344]
+                  - generic [ref=f30e345]: 11/9/2026 , 9:27 AM
+                  - generic [ref=f30e308]: "Subtotal (Before Discount):"
+                  - generic [ref=f30e309]: Rs.
+                  - generic [ref=f30e310]: 1,000
+                  - generic:
+                    - group:
+                      - group "DOCTOR CONSULTATION FEES Quantity Unit Price Amount 500 Billed Amount 500":
+                        - button [ref=f30e346]
+                        - button [ref=f30e347]
+                        - textbox [ref=f30e349]
+                        - textbox [ref=f30e351]
+                  - generic [ref=f30e352]: Discount
+                  - button [ref=f30e353]
+                  - textbox "00.00" [ref=f30e355]
+                  - generic [ref=f30e356]: "Discount:"
+                  - generic [ref=f30e357]: Rs.
+                  - generic [ref=f30e358]: "0"
+                  - generic [ref=f30e359]: Room Charges
+                  - textbox [ref=f30e361]
+                  - generic [ref=f30e362]: "500"
+                  - generic [ref=f30e363]: "500"
+                  - button [ref=f30e364]
+                  - generic [ref=f30e365]: "500"
+                  - generic [ref=f30e366]: "Total Amount after Discount:"
+                  - generic [ref=f30e367]: Rs.
+                  - generic [ref=f30e368]: Final Bill
+                  - generic [ref=f30e369]: Collect Rs.
+                  - generic [ref=f30e370]: "500"
+                  - generic [ref=f30e371]: before generating the final bill.
+                  - generic [ref=f30e372]: 1,000
+                  - group:
+                    - generic [ref=f30e373]: Collect Payment
+                    - generic [ref=f30e374]: Amount
+                    - textbox [ref=f30e376]
+                    - generic [ref=f30e377]: Payment Mode
+                    - checkbox [checked] [ref=f30e378]
+                    - generic [ref=f30e379]: Cash
+                    - checkbox [ref=f30e380]
+                    - generic [ref=f30e381]: UPI
+                    - checkbox [disabled] [ref=f30e382]
+                    - generic [ref=f30e383]: Wallet
+                    - generic [ref=f30e384]: Generated By*
+                    - textbox [ref=f30e386]
+                    - generic [ref=f30e387]: Print Receipt
+                    - group "Yes" [ref=f30e388]:
+                      - radio [ref=f30e389]
+                    - group "No" [ref=f30e390]:
+                      - radio [ref=f30e391]
+                    - button "Submit" [ref=f30e392]

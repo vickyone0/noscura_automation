@@ -1,0 +1,58 @@
+- group "To make healthcare accessible to all" [ref=e1141]:
+  - button [ref=e1142]
+  - button [ref=e1143]:
+    - group "Narayana hospital" [ref=e1144]
+  - button "Admin" [ref=e1145]
+  - button "Outpatient" [ref=e1146]
+  - button "Laboratory" [ref=e1147]
+  - button "Pharmacy 1 new" [ref=e1148]
+  - button "Inpatient" [ref=e1149]
+  - button "Home Care" [ref=e1150]
+  - group:
+    - generic [ref=e1151]: Total Admissions
+    - generic [ref=e1152]: "30"
+    - generic [ref=e1153]: New Admissions
+    - generic [ref=e1154]: "1"
+    - button "Bed Occupancy 31.25% 30/96" [ref=e1155]
+    - generic [ref=e1156]: N/A
+    - generic [ref=e1157]: Revenue
+    - generic [ref=e1158]: Patient Search
+    - textbox "Enter the Patient's name or Phone number." [ref=e1160]
+    - button [ref=e1161]
+    - button "New Patient" [ref=e1162]
+    - generic [ref=e1163]: Patient List
+    - textbox [active] [ref=e1169]: Brad Pitt
+    - button [ref=e1166]
+    - group:
+      - table:
+        - row "Patient Name Age Mob. No Admission No Primary Doctor Room/Bed Admission Time Action":
+          - cell "Patient Name"
+          - cell "Age"
+          - cell "Mob. No"
+          - cell "Admission No"
+          - cell "Primary Doctor"
+          - cell "Room/Bed"
+          - cell "Admission Time"
+          - cell "Action"
+    - group:
+      - group:
+        - table:
+          - row "Brad Pitt 20Y 2M 8590393383 IP1789007339 Kishan D AC - 2 10/9/2026,7:58 AM":
+            - cell "Brad Pitt"
+            - cell "20Y 2M"
+            - cell "8590393383"
+            - cell "IP1789007339"
+            - cell "Kishan D"
+            - cell "AC - 2"
+            - cell "10/9/2026,7:58 AM"
+            - cell:
+              - button [ref=e1185]
+    - group:
+      - generic [ref=e1186]: "Rows per page:"
+      - button "5" [ref=e1187]
+      - generic [ref=e1188]: 1–1 of 1
+      - button "First page" [disabled] [ref=e1189]
+      - button "Previous page" [disabled] [ref=e1190]
+      - button "Next page" [disabled] [ref=e1191]
+      - button "Last page" [disabled] [ref=e1192]
+  - button "0" [ref=e1168]

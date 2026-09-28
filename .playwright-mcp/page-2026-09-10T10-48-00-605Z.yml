@@ -1,0 +1,27 @@
+- group "To make healthcare accessible to all" [ref=f12e753] [cursor=pointer]:
+  - button [ref=f12e754]
+  - button [ref=f12e755]:
+    - group "Narayana hospital" [ref=f12e756]
+  - button "Admin" [ref=f12e757]
+  - button "Outpatient" [ref=f12e758]
+  - button "Laboratory" [ref=f12e759]
+  - button "Pharmacy" [ref=f12e760]
+  - button "Inpatient" [ref=f12e761]
+  - button "Home Care" [ref=f12e762]
+  - group:
+    - generic [ref=f12e763]: Total Admissions
+    - generic [ref=f12e764]: "29"
+    - generic [ref=f12e765]: New Admissions
+    - generic [ref=f12e766]: "0"
+    - button "Bed Occupancy 30.21% 29/96" [ref=f12e767]
+    - generic [ref=f12e768]: N/A
+    - generic [ref=f12e769]: Revenue
+    - generic [ref=f12e770]: Patient Search
+    - textbox "Enter the Patient's name or Phone number." [active] [ref=f12e772]
+    - button [ref=f12e773]
+    - button "New Patient" [ref=f12e774]
+    - generic [ref=f12e775]: Patient List
+    - textbox "Search tasks by Patient name, Admission number or Phone number." [ref=f12e777]
+    - button [ref=f12e778]
+    - generic [ref=f12e779]: No IP Admissions.
+  - button "0" [ref=f12e780]

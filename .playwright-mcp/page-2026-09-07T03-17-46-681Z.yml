@@ -1,0 +1,12 @@
+- generic [ref=f8e5]:
+  - generic:
+    - generic:
+      - group:
+        - generic:
+          - alertdialog:
+            - generic "Alert":
+              - generic [ref=f8e451]:
+                - generic [active]: Finish Task?
+              - generic: Are you sure you want to finish the task? There are 1 lab tests pending, and the report has not been uploaded yet.
+              - button "Cancel" [ref=f8e453]
+              - button "Confirm" [ref=f8e454]

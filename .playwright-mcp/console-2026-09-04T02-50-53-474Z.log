@@ -1,0 +1,112 @@
+[     170ms] [WARNING] Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading @ https://maps.googleapis.com/maps/api/js?key=AIzaSyDrMhmHA8NmD_jRci7UQuYWNWsPC4EZgmk:329
+[     612ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://admin-test.noscura.net/newHomeAdmin?selectedOption=1&tabSelected=7:0
+[     904ms] Error
+[     903ms] [WARNING] [2026-09-04T02:50:54.377Z]  @firebase/auth: Auth (11.7.0): Error while retrieving App Check token: FirebaseError: AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error). @ https://www.gstatic.com/firebasejs/11.7.0/firebase-auth.js:0
+[    1323ms] Error
+[    1331ms] Error
+[   24327ms] Error
+[   56071ms] Error
+[   56161ms] Error
+[   70354ms] Error
+[   70561ms] Error
+[   70692ms] Error
+[   70742ms] Error
+[   86617ms] Error
+[   86896ms] Error
+[   87145ms] Error
+[   87289ms] Error
+[   87487ms] Error
+[   87567ms] Error
+[  150903ms] Error
+[  151143ms] Error
+[  151388ms] Error
+[  151530ms] Error
+[  151651ms] Error
+[  151728ms] Error
+[  193936ms] Error
+[  194124ms] Error
+[  194271ms] Error
+[  194320ms] Error
+[  194745ms] Error
+[  194905ms] Error
+[  195117ms] Error
+[  195175ms] Error
+[  222820ms] Error
+[  223053ms] Error
+[  223239ms] Error
+[  223340ms] Error
+    at https://admin-test.noscura.net/main.dart.js:734640:23
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:241918:12)
+    at _awaitOnObject_closure.call$1 (https://admin-test.noscura.net/main.dart.js:241906:32)
+    at _RootZone.runUnary$2$2 (https://admin-test.noscura.net/main.dart.js:244983:18)
+    at _Future__propagateToListeners_handleValueCallback.call$0 (https://admin-test.noscura.net/main.dart.js:243001:51)
+    at Object._Future__propagateToListeners (https://admin-test.noscura.net/main.dart.js:11868:93)
+    at _Future._completeWithValue$1 (https://admin-test.noscura.net/main.dart.js:242818:9)
+    at _AsyncAwaitCompleter.complete$1 (https://admin-test.noscura.net/main.dart.js:241886:14)
+    at Object._asyncReturn (https://admin-test.noscura.net/main.dart.js:11502:17)
+[  223375ms] Error
+[  223513ms] Error
+[  223585ms] Error
+[  251365ms] Error
+[  251602ms] Error
+[  251916ms] Error
+[  252114ms] Error
+[  252365ms] Error
+[  252464ms] Error
+[  252524ms] Error
+[  276792ms] Error
+[  277004ms] Error
+[  277174ms] Error
+[  277310ms] Error
+[  277389ms] Error
+[  277457ms] Error
+[  336513ms] Error
+[  336715ms] Error
+[  336891ms] Error
+[  337029ms] Error
+[  337144ms] Error
+[  337228ms] Error
+[  791896ms] Error
+[  792145ms] Error
+[  792326ms] Error
+[  792464ms] Error
+[  792579ms] Error
+[  792625ms] Error
+[  859598ms] Error
+[  859864ms] Error
+[  860044ms] Error
+[  860180ms] Error
+[  860268ms] Error
+[  860328ms] Error
+[ 1038827ms] Error
+[ 1039954ms] Error
+[ 1040492ms] Error
+[ 1040971ms] Error
+[ 1041250ms] Error
+[ 1041675ms] Error
+[ 1042049ms] Error
+[ 1042124ms] Error
+[ 1042190ms] Error
+[ 1263536ms] Error
+[ 1264142ms] Error
+[ 1265053ms] Error
+[ 1265459ms] Error
+[ 1265762ms] Error
+[ 1265993ms] Error
+[ 1266437ms] Error
+[ 1266855ms] Error
+[ 1267180ms] Error
+[ 1267459ms] Error
+[ 1267528ms] Error
+[ 1267572ms] Error
+[ 1532734ms] Error
+[ 1533274ms] Error
+[ 1534153ms] Error
+[ 1534492ms] Error
+[ 1534868ms] Error
+[ 1535318ms] Error
+[ 1535684ms] Error
+[ 1535957ms] Error
+[ 1536145ms] Error
+[ 1536215ms] Error

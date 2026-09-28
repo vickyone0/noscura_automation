@@ -1,0 +1,60 @@
+- group "To make healthcare accessible to all" [ref=e26]:
+  - button [ref=e27]
+  - button [ref=e28]:
+    - group "Narayana hospital" [ref=e29]
+  - button "Admin" [ref=e30]
+  - button "Outpatient 2 new" [ref=e31]
+  - button "Inpatient" [ref=e32]
+  - button "Home Care" [ref=e33]
+  - group:
+    - button "Overview" [ref=e34]
+    - button "Patients" [ref=e35]
+    - button [ref=e36]:
+      - group "Daily" [ref=e37]
+    - generic [ref=e38]: Registrations
+    - generic [ref=e39]: Op Visits
+    - generic [ref=e40]: Lab Tests
+    - generic [ref=e41]: Pharmacy Sales
+    - generic [ref=e42]: Bed Occupancy
+    - generic [ref=e43]: "0"
+    - generic [ref=e44]: "22"
+    - generic [ref=e45]: "0"
+    - generic [ref=e46]: "0"
+    - generic [ref=e47]: "0"
+    - group:
+      - generic [ref=e48]: Collection History
+      - generic [ref=e49]: Department
+      - generic [ref=e50]: Bills
+      - generic [ref=e51]: Gross Amount
+      - generic [ref=e52]: Discount
+      - generic [ref=e53]: Refund
+      - generic [ref=e54]: Net Collection
+      - generic [ref=e55]: Total Amount
+      - generic [ref=e56]: Consultations
+      - generic [ref=e57]: "22"
+      - generic [ref=e58]: 220,000
+      - generic [ref=e59]: "0"
+      - generic [ref=e60]: "0"
+      - generic [ref=e61]: 220,000
+      - generic [ref=e62]: 220,000
+      - generic [ref=e67]: Revenue Overview
+      - group:
+        - generic [ref=e68]: OP
+        - generic [ref=e70]: IP
+        - generic [ref=e72]: Lab
+        - generic [ref=e74]: Pharmacy
+        - generic [ref=e76]: Procedures
+      - generic [ref=e78]: OP Tasks
+      - group:
+        - generic [ref=e79]: OP
+      - generic [ref=e81]: Pharmacy Tasks
+      - group:
+        - generic [ref=e82]: Pharmacy
+      - generic [ref=e84]: Lab Tasks
+      - group:
+        - generic [ref=e85]: Lab
+      - generic [ref=e87]: IP Bed Occupancy
+      - group:
+        - generic [ref=e88]: Vacant
+  - generic [ref=e90]:
+    - generic [active]: Successfully validated the license.

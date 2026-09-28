@@ -1,0 +1,76 @@
+- group "To make healthcare accessible to all" [ref=e9]:
+  - button [ref=e10]
+  - button "Narayana hospital" [ref=e11]
+  - group:
+    - generic [ref=e13]: Brad Pitt
+    - generic [ref=e14]: 20Y 2M
+    - generic [ref=e15]: "UHID : NC1009"
+    - generic [ref=e16]: Male
+    - generic [ref=e17]: Bed/Room
+    - generic [ref=e18]: WARD-F - 3 - BED3
+    - generic [ref=e19]: Day
+    - generic [ref=e20]: "1"
+    - generic [ref=e21]: Adm. Ref
+    - generic [ref=e22]: IP1789011841
+    - generic [ref=e23]: Adm. Date
+    - generic [ref=e24]: 10/9/2026, 9:14 AM
+    - generic [ref=e25]: Consultanat
+    - generic [ref=e26]: Dr.Kishan D
+    - generic [ref=e27]: General Medicine
+    - generic [ref=e28]: NA
+    - generic [ref=e29]: Diagnosis
+    - generic [ref=e30]: Allergies
+    - generic [ref=e31]: need to find
+    - generic [ref=e32]: Code Status
+    - generic [ref=e33]: NA
+  - group:
+    - button "Task" [ref=e34]
+    - button "Nurse's Note" [ref=e35]
+    - button "Doctor's Note" [ref=e36]
+    - button "Treatment Plan" [ref=e37]
+    - button "IP Records" [ref=e38]
+    - button "Diet Plan" [ref=e39]
+    - button "Billing" [ref=e40]
+    - button "Discharge" [ref=e41]
+  - group:
+    - group:
+      - button [ref=e67]
+      - button "Add Consultant" [ref=e43]
+    - group:
+      - button "Billing" [ref=e68]
+      - button "Payment" [ref=e69]
+      - button "Estimate Bill" [ref=e70]
+      - button "Final Bill" [active] [ref=e71]
+      - group:
+        - generic [ref=e102]: Date of Admission
+        - generic [ref=e103]: Date of Discharge
+        - generic [ref=e73]: "Advance Paid:"
+        - generic [ref=e74]: Rs.
+        - generic [ref=e75]: "500"
+        - button [ref=e104]
+        - generic [ref=e105]: 10/9/2026 , 9:14 AM
+        - button [ref=e106]
+        - generic [ref=e107]: 10/9/2026 , 3:42 PM
+        - generic [ref=e77]: "Subtotal (Before Discount):"
+        - generic [ref=e78]: Rs.
+        - generic [ref=e79]: "500"
+        - generic [ref=e109]: Room Charges
+        - textbox [ref=e111]
+        - generic [ref=e112]: "500"
+        - generic [ref=e113]: "500"
+        - button [ref=e130]
+        - generic [ref=e131]: "500"
+        - generic [ref=e108]: Discount
+        - textbox "00.00" [ref=e117]
+        - button [ref=e115]
+        - generic [ref=e118]: "Discount:"
+        - generic [ref=e119]: Rs.
+        - generic [ref=e120]: "0"
+        - generic [ref=e121]: "Total Amount after Discount:"
+        - generic [ref=e122]: Rs.
+        - generic [ref=e123]: "500"
+        - generic [ref=e124]: Final Bill
+        - generic [ref=e125]: Net payable Rs.
+        - generic [ref=e126]: "0"
+        - generic [ref=e128]: Payment Recieved
+        - checkbox [ref=e129]

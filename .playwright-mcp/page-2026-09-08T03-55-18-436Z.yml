@@ -1,0 +1,126 @@
+- generic [ref=f16e5]:
+  - generic:
+    - generic:
+      - group:
+        - 'group "To make healthcare accessible to all Offline Appointment Appointment Time: 8/9/2026 on 9:30 AM" [ref=f16e9]':
+          - button [ref=f16e10]
+          - button "Narayana hospital" [ref=f16e11]
+          - group:
+            - generic [ref=f16e13]: Brad Pitt
+            - generic [ref=f16e14]: 20Y 1M
+            - generic [ref=f16e15]: "UHID : NCH000001"
+            - generic [ref=f16e16]: Male
+            - generic [ref=f16e17]: B+
+            - generic [ref=f16e18]: Blood Group
+            - generic [ref=f16e19]: Height / Weight
+            - generic [ref=f16e20]: 160 cm / 68 kg
+            - generic [ref=f16e21]: BMI
+            - generic [ref=f16e22]: "25.9"
+            - generic [ref=f16e23]: BP
+            - generic [ref=f16e24]: 120/80 mmHg
+            - generic [ref=f16e25]: Allergies
+            - generic [ref=f16e26]: Pencillian,pollen
+            - generic [ref=f16e27]: Last Visit
+            - generic [ref=f16e28]: 22/06/2023
+            - button "View History" [ref=f16e29]
+            - button "Contact Care Manager" [ref=f16e30]
+            - generic [ref=f16e32]: Dr.Kishan D
+            - generic [ref=f16e33]: MBBS, MS
+          - button [ref=f16e112]
+          - group "Consultation Room" [ref=f16e35]:
+            - button [ref=f16e36]
+          - group "Health Records New" [ref=f16e37]:
+            - button [ref=f16e38]
+          - group:
+            - generic [ref=f16e39]: Symptoms
+            - textbox "Enter symptoms (e.g., fever, cough, headache)" [ref=f16e41]
+            - generic [ref=f16e42]: Allergies
+            - textbox [ref=f16e44]
+            - group:
+              - generic [ref=f16e45]: Vitals
+              - button "Edit" [ref=f16e169]
+              - generic [ref=f16e47]: BP
+              - generic [ref=f16e48]: "-/- mmHg"
+              - generic [ref=f16e49]: Pulse
+              - generic [ref=f16e50]: "-/min"
+              - generic [ref=f16e51]: Temp
+              - generic [ref=f16e52]: "- F"
+              - generic [ref=f16e53]: spO2
+              - generic [ref=f16e54]: 0 %
+            - generic [ref=f16e55]: Case Notes
+            - button [ref=f16e170]
+            - button "Template" [ref=f16e57]
+            - textbox "Write case record" [ref=f16e59]
+            - button "Save" [ref=f16e60]
+            - generic [ref=f16e61]: Timeline
+            - generic:
+              - group:
+                - group "8/9/2026 Lab Report":
+                  - button "View" [ref=f16e62]
+                - group "7/9/2026 Lab Report":
+                  - button "View" [ref=f16e63]
+                - group "7/9/2026 Lab Report":
+                  - button "View" [ref=f16e64]
+                - group "7/9/2026 Lab Report":
+                  - button "View" [ref=f16e65]
+                - group "7/9/2026 Lab Report":
+                  - button "View" [ref=f16e66]
+            - group:
+              - button "Template" [ref=f16e113]
+              - button [ref=f16e171]
+              - button [ref=f16e172]
+              - generic [ref=f16e70]: "Date:"
+              - generic [ref=f16e71]: 8/9/2026
+              - generic [ref=f16e72]: Diagnosis
+              - generic [ref=f16e73]: ( AI )
+              - button [ref=f16e173]
+              - textbox "Enter diagnosis (e.g., Acute gastroenteritis)" [ref=f16e76]
+              - button "Save" [disabled] [ref=f16e77]
+              - generic [ref=f16e78]: Treatment Plan
+              - generic [ref=f16e79]: ( AI )
+              - button [ref=f16e174]
+              - textbox "Enter treatment plan" [ref=f16e82]
+              - button "Save" [disabled] [ref=f16e83]
+              - button "Medications" [ref=f16e175]
+              - generic [ref=f16e116]: Enter Medicine
+              - button "Dolo 500 Tablet" [ref=f16e176]
+              - generic [ref=f16e168]: "*No stock available in the pharmacy. Please prescribe an alternate medicine."
+              - generic [ref=f16e119]: Dosage
+              - generic [ref=f16e120]: Morning
+              - generic [ref=f16e121]: Afternoon
+              - generic [ref=f16e122]: Evening
+              - generic [ref=f16e123]: Night
+              - textbox "½ tablet" [ref=f16e125]
+              - textbox "½ tablet" [ref=f16e127]
+              - textbox "½ tablet" [ref=f16e129]
+              - textbox "½ tablet" [ref=f16e131]
+              - generic [ref=f16e132]: Duration (in Days)
+              - 'textbox "e.g.: 5" [active] [ref=f16e134]'
+              - generic [ref=f16e135]: Instructions
+              - textbox "e.g., take after food and avoid driving" [ref=f16e137]
+              - button "Add Med" [ref=f16e165]
+              - button "Cancel" [ref=f16e166]
+              - button "Investigations" [ref=f16e177]
+              - button "Imaging Orders" [ref=f16e178]
+              - button "Procedures" [ref=f16e179]
+              - generic [ref=f16e89]: Follow-up
+              - generic [ref=f16e90]: Follow-up after
+              - textbox "0" [ref=f16e92]
+              - generic [ref=f16e93]: Days
+              - generic [ref=f16e94]: or Follow-up on
+              - button "Select Date" [ref=f16e95]
+              - textbox "Notes (Optional )" [ref=f16e97]
+              - generic [ref=f16e98]: Prescription Language
+              - button "Select language" [ref=f16e99]
+              - generic [ref=f16e100]: Print Prescription
+              - group "Yes" [ref=f16e180]:
+                - radio [ref=f16e181]
+              - group "No" [ref=f16e182]:
+                - radio [checked] [ref=f16e183]
+              - button "Save" [ref=f16e105]
+              - button "Cancel" [ref=f16e106]
+          - button "Reschedule" [ref=f16e107]
+          - button "Cancel Appointment" [ref=f16e108]
+          - button "Pause Consultation" [ref=f16e109]
+          - button "Finish Appointment" [ref=f16e110]
+          - button [ref=f16e111]

@@ -1,0 +1,15 @@
+- generic [ref=e4]:
+  - generic [ref=e2]:
+    - generic [ref=e19]: Successfully validated the license.
+    - generic [ref=e20]: Successfully validated the license.
+  - generic [ref=e5]:
+    - generic:
+      - generic:
+        - generic:
+          - group "To make healthcare accessible to all" [ref=e21]:
+            - button [ref=e22]
+            - button "Narayana hospital" [ref=e23]
+            - group [ref=e24]
+            - generic [ref=e25]:
+              - generic [active]: Successfully validated the license.
+          - generic [ref=e26]: Successfully validated the license.

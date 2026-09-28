@@ -1,0 +1,61 @@
+- generic [ref=e7] [cursor=pointer]:
+  - iframe [ref=e4]:
+    - generic [ref=f1e2]:
+      - generic [ref=f1e3]: ERROR for site owner:Invalid domain for site key
+      - generic [ref=f1e7]: reCAPTCHA
+  - generic [ref=e8]:
+    - generic:
+      - generic:
+        - group "Details":
+          - group "To make healthcare accessible to all" [ref=e239]:
+            - button [ref=e240]
+            - button "Narayana hospital" [ref=e241]
+            - group:
+              - generic [ref=e243]: Brad Pitt
+              - generic [ref=e244]: 20Y 2M
+              - generic [ref=e245]: "UHID : NC1009"
+              - generic [ref=e246]: Male
+              - generic [ref=e247]: Bed/Room
+              - generic [ref=e248]: WARD-F - 3 - BED3
+              - generic [ref=e249]: Day
+              - generic [ref=e250]: "1"
+              - generic [ref=e251]: Adm. Ref
+              - generic [ref=e252]: IP1789181478
+              - generic [ref=e253]: Adm. Date
+              - generic [ref=e254]: 12/9/2026, 8:21 AM
+              - generic [ref=e255]: Consultanat
+              - generic [ref=e256]: Dr.Kishan D
+              - generic [ref=e257]: General Medicine
+              - generic [ref=e258]: NA
+              - generic [ref=e259]: Diagnosis
+              - generic [ref=e260]: Allergies
+              - generic [ref=e261]: need to find
+              - generic [ref=e262]: Code Status
+              - generic [ref=e263]: NA
+            - group:
+              - button "Task" [ref=e264]
+              - button "Nurse's Note" [ref=e265]
+              - button "Doctor's Note" [ref=e266]
+              - button "Treatment Plan" [ref=e267]
+              - button "IP Records" [ref=e268]
+              - button "Diet Plan" [ref=e269]
+              - button "Billing" [ref=e270]
+              - button "Discharge" [active] [ref=e271]
+            - group:
+              - group:
+                - button [ref=e272]
+                - button "Add Consultant" [ref=e273]
+              - button [ref=e298]
+              - generic [ref=e299]: Date of Admission
+              - generic [ref=e300]: 12/9/2026 , 8:21 AM
+              - button [ref=e301]
+              - generic [ref=e302]: Date of Discharge
+              - generic [ref=e303]: 12/9/2026 , 8:24 AM
+              - generic [ref=e304]: "0"
+              - generic [ref=e305]: Pending Amount
+              - button "Generate AI Summary" [ref=e306]
+              - group:
+                - generic [ref=e307]: Discharge Patient
+                - button "Discharge" [ref=e308]
+                - generic [ref=e310]: Patient billing pending.
+                - button "Print Discharge Summary" [ref=e311]

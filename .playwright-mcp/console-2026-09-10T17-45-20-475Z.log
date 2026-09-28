@@ -1,0 +1,7 @@
+[     907ms] [WARNING] Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading @ https://maps.googleapis.com/maps/api/js?key=AIzaSyDrMhmHA8NmD_jRci7UQuYWNWsPC4EZgmk:329
+[    1729ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://admin-test.noscura.net/serviceDetailsLab?details=J7m3xAo8aljzBSxqSWYX&logisticsAdmin=false&billedby=Admin:0
+[    3625ms] Error
+[    3627ms] Error
+[    5850ms] Error
+[  130767ms] Error
+[  131547ms] [LOG] Error updating labRxData and reportData: [cloud_firestore/invalid-argument] Function updateDoc() called with invalid data. Unsupported field value: a custom LabParametersStruct object (found in document labTask/J7m3xAo8aljzBSxqSWYX) @ https://admin-test.noscura.net/main.dart.js:203791

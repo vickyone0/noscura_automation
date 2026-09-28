@@ -1,0 +1,364 @@
+[     117ms] [WARNING] Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading @ https://maps.googleapis.com/maps/api/js?key=AIzaSyDrMhmHA8NmD_jRci7UQuYWNWsPC4EZgmk:329
+[     706ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://admin-test.noscura.net/newHomeAdmin?selectedOption=1&tabSelected=7:0
+[     939ms] Error
+[     939ms] [WARNING] [2026-09-04T01:46:11.119Z]  @firebase/auth: Auth (11.7.0): Error while retrieving App Check token: FirebaseError: AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error). @ https://www.gstatic.com/firebasejs/11.7.0/firebase-auth.js:0
+[    1350ms] Error
+[    1357ms] Error
+[   71108ms] Error
+[   71904ms] Error
+[   72581ms] Error
+[   74005ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://graph.facebook.com/v17.0/135835709608965/messages:0
+[  186253ms] Error
+[  237371ms] Error
+[  237466ms] Error
+[  237580ms] Error
+[  237662ms] Error
+[  237720ms] Error
+[  237848ms] Error
+[  237952ms] Error
+[  238057ms] Error
+[  238143ms] Error
+[  238220ms] Error
+[  253329ms] Error
+[  253626ms] Error
+[  253838ms] Error
+[  253967ms] Error
+[  254083ms] Error
+[  254118ms] Error
+[  267789ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://admin-test.noscura.net/assets/AssetManifest.bin.json:0
+[  267790ms] [WARNING] Error while trying to load an asset: Flutter Web engine failed to complete HTTP request to fetch "assets/AssetManifest.bin.json": TypeError: Failed to fetch @ https://admin-test.noscura.net/main.dart.js:223673
+[  267791ms] [WARNING] [2026-09-04T01:50:37.971Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d685723 failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"labServices"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267792ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(labServices): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267793ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267793ms] [WARNING] [2026-09-04T01:50:37.973Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d68571d failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"deliveryteam"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267794ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(deliveryteam): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267794ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267794ms] [WARNING] [2026-09-04T01:50:37.974Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d68572f failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"labServices"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267795ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(labServices): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267795ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267795ms] [WARNING] [2026-09-04T01:50:37.975Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d685739 failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"deliveryteam"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267795ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(deliveryteam): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267796ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267796ms] [WARNING] [2026-09-04T01:50:37.975Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d685727 failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"labServices"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267796ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(labServices): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267796ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267797ms] [WARNING] [2026-09-04T01:50:37.976Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d685717 failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"labServices"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267797ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(labServices): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267797ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267797ms] [WARNING] [2026-09-04T01:50:37.977Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d685715 failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"deliveryteam"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267798ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(deliveryteam): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267798ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267798ms] [WARNING] [2026-09-04T01:50:37.978Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d68571f failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"labServices"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267799ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(labServices): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267799ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267799ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&RID=67344&CVER=22&X-HTTP-Session-Id=gsessionid&zx=hxlbwdjgmpyp&t=1:0
+[  267801ms] [WARNING] [2026-09-04T01:50:37.979Z]  @firebase/firestore: Firestore (11.7.0): WebChannelConnection RPC 'Listen' stream 0x1d685714 transport errored. Name: undefined Message: undefined @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267802ms] [WARNING] [2026-09-04T01:50:37.982Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d68572d failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"deliveryteam"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267803ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(deliveryteam): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267803ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267803ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/images/cleardot.gif?zx=afa5x1o92bkd:0
+[  267805ms] [LOG] Error: google_fonts was unable to load font Sora-SemiBold because the following exception occurred:
+Unable to load asset: "AssetManifest.bin.json".
+The asset does not exist or has empty data. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267806ms] [LOG] If troubleshooting doesn't solve the problem, please file an issue at https://github.com/flutter/flutter/issues/new/choose.
+ @ https://admin-test.noscura.net/main.dart.js:202334
+[  267807ms] Error
+    at Object.wrapException (https://admin-test.noscura.net/main.dart.js:8544:47)
+    at PlatformAssetBundle_load_closure.call$1 (https://admin-test.noscura.net/main.dart.js:363095:17)
+    at _RootZone.runUnary$2$2 (https://admin-test.noscura.net/main.dart.js:244983:18)
+    at _Future__propagateToListeners_handleValueCallback.call$0 (https://admin-test.noscura.net/main.dart.js:243001:51)
+    at Object._Future__propagateToListeners (https://admin-test.noscura.net/main.dart.js:11868:93)
+    at _Future._completeWithValue$1 (https://admin-test.noscura.net/main.dart.js:242818:9)
+    at _Future__asyncCompleteWithValue_closure.call$0 (https://admin-test.noscura.net/main.dart.js:242929:18)
+    at Object._microtaskLoop (https://admin-test.noscura.net/main.dart.js:11929:24)
+    at StaticClosure._startMicrotaskLoop (https://admin-test.noscura.net/main.dart.js:11935:11)
+    at _AsyncRun__initializeScheduleImmediate_internalCallback.call$1 (https://admin-test.noscura.net/main.dart.js:241791:9)
+[  267807ms] [WARNING] [2026-09-04T01:50:37.986Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d685737 failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"labServices"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267807ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(labServices): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267808ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267808ms] [WARNING] [2026-09-04T01:50:37.987Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d68571b failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"labServices"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267808ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(labServices): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267808ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267809ms] [WARNING] [2026-09-04T01:50:37.988Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d68573d failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"deliveryteam"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267809ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(deliveryteam): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267810ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267810ms] [WARNING] [2026-09-04T01:50:37.989Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d685721 failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"deliveryteam"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267810ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(deliveryteam): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267810ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267816ms] [WARNING] [2026-09-04T01:50:37.996Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d68572b failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"labServices"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267817ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(labServices): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267817ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267818ms] [WARNING] [2026-09-04T01:50:37.997Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d685729 failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"deliveryteam"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267818ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(deliveryteam): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267818ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267819ms] [WARNING] [2026-09-04T01:50:37.998Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d685733 failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"labServices"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267819ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(labServices): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267819ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267820ms] [WARNING] [2026-09-04T01:50:37.999Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d685735 failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"deliveryteam"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267820ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(deliveryteam): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267820ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267820ms] [WARNING] [2026-09-04T01:50:38.000Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d68573f failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"labServices"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267821ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(labServices): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267821ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267821ms] [WARNING] [2026-09-04T01:50:38.001Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d68573b failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"labServices"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267821ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(labServices): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267822ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267822ms] [WARNING] [2026-09-04T01:50:38.001Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d685719 failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"deliveryteam"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267822ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(deliveryteam): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267822ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267823ms] [WARNING] [2026-09-04T01:50:38.002Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d685725 failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"deliveryteam"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267823ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(deliveryteam): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267823ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267823ms] [WARNING] [2026-09-04T01:50:38.003Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d685731 failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"deliveryteam"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267823ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(deliveryteam): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  267824ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  267824ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Write/channel?VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&gsessionid=X0rndjKH6T-X-cqAQFIiuRWAL8PX7NRLi8g_oHIKXErMtDtngAE_Rw&SID=_Ss6efqoDQtCPINDYGFfAw&RID=28687&TYPE=terminate&zx=qxfzoxmmvfno:0
+[  267824ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267825ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&gsessionid=kSyQz4W_q3qC90Aig5YHvtWor6k6Z9cb8HBERy26oQQF1g0EGF2ajA&SID=Y31SnVm_QtYtA_n_PKtKRg&RID=19752&TYPE=terminate&zx=utzdwz8ut555:0
+[  267825ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267826ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267826ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267827ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267827ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267828ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267829ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267830ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267830ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267830ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267831ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267831ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267836ms] Error
+[  267834ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267835ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267835ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267836ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267837ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267840ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267842ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267843ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267843ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267843ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267843ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267843ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&RID=6117&CVER=22&X-HTTP-Session-Id=gsessionid&zx=jcmevjkcxxci&t=1:0
+[  267844ms] [WARNING] [2026-09-04T01:50:38.023Z]  @firebase/firestore: Firestore (11.7.0): WebChannelConnection RPC 'Listen' stream 0x1d685741 transport errored. Name: undefined Message: undefined @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  267845ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267847ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/images/cleardot.gif?zx=jcfni79p48fr:0
+[  267848ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267850ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  267852ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  268606ms] Error
+[  268609ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&RID=29643&CVER=22&X-HTTP-Session-Id=gsessionid&zx=w1tdeegyx2x7&t=1:0
+[  268609ms] [WARNING] [2026-09-04T01:50:38.789Z]  @firebase/firestore: Firestore (11.7.0): WebChannelConnection RPC 'Listen' stream 0x1d685742 transport errored. Name: undefined Message: undefined @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  268610ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  268611ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/images/cleardot.gif?zx=1vr0vdam2sg5:0
+[  268611ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  268612ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  268613ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  270401ms] Error
+[  270404ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&RID=3784&CVER=22&X-HTTP-Session-Id=gsessionid&zx=o2f3wsb1y1o4&t=1:0
+[  270404ms] [WARNING] [2026-09-04T01:50:40.584Z]  @firebase/firestore: Firestore (11.7.0): WebChannelConnection RPC 'Listen' stream 0x1d685743 transport errored. Name: undefined Message: undefined @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  270405ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  270406ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/images/cleardot.gif?zx=h1d2ukcnuclx:0
+[  270406ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  270407ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  270408ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  273296ms] Error
+[  273299ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&RID=4649&CVER=22&X-HTTP-Session-Id=gsessionid&zx=7m4vop1azaaz&t=1:0
+[  273300ms] [WARNING] [2026-09-04T01:50:43.479Z]  @firebase/firestore: Firestore (11.7.0): WebChannelConnection RPC 'Listen' stream 0x1d685744 transport errored. Name: undefined Message: undefined @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  273300ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  273301ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/images/cleardot.gif?zx=6l9fniijj38d:0
+[  273301ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  273302ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  273303ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  275834ms] Error
+[  276174ms] Error
+[  276428ms] Error
+[  276429ms] [WARNING] [2026-09-04T01:50:46.608Z]  @firebase/firestore: Firestore (11.7.0): RestConnection RPC 'RunAggregationQuery' 0x1d685746 failed with error:  {"code":"unavailable","name":"FirebaseError"} url:  https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery request: {"structuredAggregationQuery":{"aggregations":[{"alias":"aggregate_0","count":{}}],"structuredQuery":{"from":[{"collectionId":"deliveryteam"}],"where":{"compositeFilter":{"op":"AND","filters":[{"fieldFilter":{"field":{"fieldPath":"branch"},"op":"EQUAL","value":{"referenceValue":"projects/testing-database-pearl/databases/(default)/documents/hospital/xd8Hc26bkkq32z8sD3lK"}}},{"fieldFilter":{"field":{"fieldPath":"offDuty"},"op":"EQUAL","value":{"booleanValue":false}}},{"fieldFilter":{"field":{"fieldPath":"removed"},"op":"EQUAL","value":{"booleanValue":false}}}]}}}}} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[  276429ms] [LOG] Error querying CollectionReference<Map<String, dynamic>>(deliveryteam): FirebaseError: [code=unavailable]: Connection failed. @ https://admin-test.noscura.net/main.dart.js:202334
+[  276429ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/v1/projects/testing-database-pearl/databases/(default)/documents:runAggregationQuery:0
+[  276430ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[  276593ms] Error
+[  276738ms] Error
+[  276784ms] Error
+[  277777ms] Error
+[  278416ms] [WARNING] Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading @ https://maps.googleapis.com/maps/api/js?key=AIzaSyDrMhmHA8NmD_jRci7UQuYWNWsPC4EZgmk:329
+[  278906ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://admin-test.noscura.net/newHomeAdmin?selectedOption=1&tabSelected=0:0
+[  279330ms] Error
+[  279330ms] [WARNING] [2026-09-04T01:50:49.509Z]  @firebase/auth: Auth (11.7.0): Error while retrieving App Check token: FirebaseError: AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error). @ https://www.gstatic.com/firebasejs/11.7.0/firebase-auth.js:0
+[  280209ms] Error
+[  280217ms] Error
+[  282227ms] Error
+[  282330ms] Error
+[  285005ms] Error
+[  392780ms] Error
+[  468910ms] Error
+[  471830ms] Error
+[  471934ms] Error
+[  490557ms] Error
+[  490792ms] Error
+[  490953ms] Error
+[  491101ms] Error
+[  513022ms] Error
+[  513211ms] Error
+[  513351ms] Error
+[  513811ms] Error
+[  519677ms] Error
+[  519868ms] Error
+[  520007ms] Error
+[  521000ms] Error
+[  539570ms] Error
+[  539756ms] Error
+[  539888ms] Error
+[  540030ms] Error
+[  540102ms] Error
+    at https://admin-test.noscura.net/main.dart.js:734640:23
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:241918:12)
+    at _awaitOnObject_closure.call$1 (https://admin-test.noscura.net/main.dart.js:241906:32)
+    at _RootZone.runUnary$2$2 (https://admin-test.noscura.net/main.dart.js:244983:18)
+    at _Future__propagateToListeners_handleValueCallback.call$0 (https://admin-test.noscura.net/main.dart.js:243001:51)
+    at Object._Future__propagateToListeners (https://admin-test.noscura.net/main.dart.js:11868:93)
+    at _Future._completeWithValue$1 (https://admin-test.noscura.net/main.dart.js:242818:9)
+    at _AsyncAwaitCompleter.complete$1 (https://admin-test.noscura.net/main.dart.js:241886:14)
+    at Object._asyncReturn (https://admin-test.noscura.net/main.dart.js:11502:17)
+[  595739ms] Error
+[  596124ms] Error
+[  596369ms] Error
+[  596615ms] Error
+[  597418ms] Error
+[  597779ms] Error
+[  597997ms] Error
+[  598130ms] Error
+[  598231ms] Error
+[  598312ms] Error
+[  601810ms] Error
+[  629423ms] Error
+[  629663ms] Error
+[  629850ms] Error
+[  630071ms] Error
+[  689748ms] Error
+[  689944ms] Error
+[  690094ms] Error
+[  690189ms] Error
+[  716581ms] Error
+[  717007ms] Error
+[  717291ms] Error
+[  717507ms] Error
+[  717745ms] Error
+[  718322ms] Error
+[  718938ms] Error
+[  719146ms] Error
+[  719270ms] Error
+[  719366ms] Error
+[  719958ms] Error
+[  747013ms] Error
+[  747217ms] Error
+[  747361ms] Error
+[  748188ms] Error
+[  799773ms] Error
+[  799995ms] Error
+[  800158ms] Error
+[  800320ms] Error
+[  828136ms] Error
+[  828451ms] Error
+[  828749ms] Error
+[  829011ms] Error
+[  829279ms] Error
+[  829903ms] Error
+[  829997ms] Error
+[  830255ms] Error
+[  833312ms] Error
+[  833588ms] Error
+[  833816ms] Error
+[  834148ms] Error
+[  834270ms] Error
+[  834410ms] Error
+[  834467ms] Error
+[  834805ms] Error
+[  861212ms] [LOG] LateInitializationError: Field '' has not been initialized. @ https://admin-test.noscura.net/main.dart.js:202334
+[  861213ms] [LOG] at Object.throwUnnamedLateFieldNI (https://admin-test.noscura.net/main.dart.js:9722:67) @ https://admin-test.noscura.net/main.dart.js:202334
+[  861213ms] [LOG]     at HealthDetailsUpadteModel.dispose$0 (https://admin-test.noscura.net/main.dart.js:651166:21) @ https://admin-test.noscura.net/main.dart.js:202334
+[  861214ms] [LOG]     at AppointmentFlowModel.dispose$0 (https://admin-test.noscura.net/main.dart.js:585723:10) @ https://admin-test.noscura.net/main.dart.js:202334
+[  861214ms] [LOG]     at AppointmentHostHAdminModel.dispose$0 (https://admin-test.noscura.net/main.dart.js:845067:10) @ https://admin-test.noscura.net/main.dart.js:202334
+[  861214ms] [LOG]     at _AppointmentHostHAdminWidgetState.dispose$0 (https://admin-test.noscura.net/main.dart.js:845357:10) @ https://admin-test.noscura.net/main.dart.js:202334
+[  861214ms] [LOG]     at StatefulElement.unmount$0 (https://admin-test.noscura.net/main.dart.js:380010:31) @ https://admin-test.noscura.net/main.dart.js:202334
+[  861214ms] [LOG]     at Object._InactiveElements__unmount (https://admin-test.noscura.net/main.dart.js:58515:15) @ https://admin-test.noscura.net/main.dart.js:202334
+[  861214ms] [LOG]     at _InactiveElements__unmount_closure.call$1 (https://admin-test.noscura.net/main.dart.js:379104:9) @ https://admin-test.noscura.net/main.dart.js:202334
+[  861214ms] [LOG]     at SingleChildRenderObjectElement.visitChildren$1 (https://admin-test.noscura.net/main.dart.js:380210:17) @ https://admin-test.noscura.net/main.dart.js:202334
+[  861214ms] [LOG]     at Object._InactiveElements__unmount (https://admin-test.noscura.net/main.dart.js:58514:15) @ https://admin-test.noscura.net/main.dart.js:202334
+[ 1111992ms] Error
+    at Object.GoRouterHelper_pushNamed (https://admin-test.noscura.net/main.dart.js:204182:24)
+    at https://admin-test.noscura.net/main.dart.js:657437:17
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:241918:12)
+    at Object._asyncStartSync (https://admin-test.noscura.net/main.dart.js:11494:20)
+    at _HospitalTagBarWidgetState_build___closure0.call$0 (https://admin-test.noscura.net/main.dart.js:657442:16)
+    at _InternetListenerState__initializeWebListener_closure0.call$1 (https://admin-test.noscura.net/main.dart.js:780416:37)
+    at _EventStreamSubscription_closure.call$1 (https://admin-test.noscura.net/main.dart.js:254620:26)
+[ 1112228ms] Error
+[ 1124266ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1126785ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&RID=46557&CVER=22&X-HTTP-Session-Id=gsessionid&zx=trr2tcunkvva&t=1:0
+[ 1126786ms] [WARNING] [2026-09-04T02:04:56.966Z]  @firebase/firestore: Firestore (11.7.0): WebChannelConnection RPC 'Listen' stream 0x43f1a645 transport errored. Name: undefined Message: undefined @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[ 1126787ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&gsessionid=0_kkCCrv4AWjkKV0VXdHB-biGeoy8FmEFOoBYtaiilTQYfG_0g7ZWw&SID=VsHYclJ-MNvPQrxe0SEZgA&RID=44935&TYPE=terminate&zx=rkb0zrs5gm11:0
+[ 1126787ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1126789ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/images/cleardot.gif?zx=ml8wsw0p4gx:0
+[ 1126789ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1126790ms] Error
+[ 1126791ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1126794ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&RID=6528&CVER=22&X-HTTP-Session-Id=gsessionid&zx=cpfsrgb2ar52&t=1:0
+[ 1126794ms] [WARNING] [2026-09-04T02:04:56.974Z]  @firebase/firestore: Firestore (11.7.0): WebChannelConnection RPC 'Listen' stream 0x43f1a646 transport errored. Name: undefined Message: undefined @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[ 1126795ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1126796ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/images/cleardot.gif?zx=lkp00mu5519v:0
+[ 1126796ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1126797ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1126799ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1127366ms] Error
+[ 1127368ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&RID=95530&CVER=22&X-HTTP-Session-Id=gsessionid&zx=c03ai220v7ql&t=1:0
+[ 1127368ms] [WARNING] [2026-09-04T02:04:57.548Z]  @firebase/firestore: Firestore (11.7.0): WebChannelConnection RPC 'Listen' stream 0x43f1a647 transport errored. Name: undefined Message: undefined @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[ 1127369ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1127370ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/images/cleardot.gif?zx=d5bp2fazcbi1:0
+[ 1127370ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1127371ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1127372ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1129463ms] Error
+[ 1129465ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&RID=36928&CVER=22&X-HTTP-Session-Id=gsessionid&zx=pii2o82m43ho&t=1:0
+[ 1129466ms] [WARNING] [2026-09-04T02:04:59.645Z]  @firebase/firestore: Firestore (11.7.0): WebChannelConnection RPC 'Listen' stream 0x43f1a648 transport errored. Name: undefined Message: undefined @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[ 1129466ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1129467ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/images/cleardot.gif?zx=3933ofz3g0nk:0
+[ 1129467ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1129468ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1129469ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1131580ms] Error
+[ 1131583ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&RID=6920&CVER=22&X-HTTP-Session-Id=gsessionid&zx=eq59moil29kg&t=1:0
+[ 1131583ms] [WARNING] [2026-09-04T02:05:01.763Z]  @firebase/firestore: Firestore (11.7.0): WebChannelConnection RPC 'Listen' stream 0x43f1a649 transport errored. Name: undefined Message: undefined @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[ 1131584ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1131585ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/images/cleardot.gif?zx=wiuojux71nmu:0
+[ 1131585ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1131587ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1131588ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[ 1135077ms] Error
+    at Object.GoRouterHelper_pushNamed (https://admin-test.noscura.net/main.dart.js:204182:24)
+    at https://admin-test.noscura.net/main.dart.js:657458:17
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:241918:12)
+    at Object._asyncStartSync (https://admin-test.noscura.net/main.dart.js:11494:20)
+    at _HospitalTagBarWidgetState_build___closure1.call$0 (https://admin-test.noscura.net/main.dart.js:657463:16)
+    at https://admin-test.noscura.net/main.dart.js:780369:47
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:241918:12)
+    at Object._asyncStartSync (https://admin-test.noscura.net/main.dart.js:11494:20)
+[ 1135286ms] Error
+[ 1136864ms] Error
+[ 1137909ms] [WARNING] Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading @ https://maps.googleapis.com/maps/api/js?key=AIzaSyDrMhmHA8NmD_jRci7UQuYWNWsPC4EZgmk:329
+[ 1139154ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://admin-test.noscura.net/newHomeAdmin?selectedOption=1&tabSelected=0:0
+[ 1139565ms] Error
+[ 1139565ms] [WARNING] [2026-09-04T02:05:09.745Z]  @firebase/auth: Auth (11.7.0): Error while retrieving App Check token: FirebaseError: AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error). @ https://www.gstatic.com/firebasejs/11.7.0/firebase-auth.js:0
+[ 1140032ms] Error
+[ 1140045ms] Error
+[ 1141803ms] Error
+[ 1141999ms] Error
+[ 1143574ms] Error
+[ 1143869ms] Error
+[ 3281602ms] Error
+[ 3281601ms] [WARNING] [2026-09-04T02:40:51.781Z]  @firebase/auth: Auth (11.7.0): Error while retrieving App Check token: FirebaseError: AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error). @ https://www.gstatic.com/firebasejs/11.7.0/firebase-auth.js:0
+[ 3282464ms] Error

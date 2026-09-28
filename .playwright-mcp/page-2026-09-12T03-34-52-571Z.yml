@@ -1,0 +1,17 @@
+- generic [ref=e7] [cursor=pointer]:
+  - iframe [ref=e4]:
+    - generic [ref=f1e2]:
+      - generic [ref=f1e3]: ERROR for site owner:Invalid domain for site key
+      - generic [ref=f1e7]: reCAPTCHA
+  - generic [ref=e8]:
+    - generic:
+      - generic:
+        - generic:
+          - generic "Popup menu":
+            - generic:
+              - group:
+                - button "Female Ward" [ref=e497]
+                - button "AC- Rooms" [ref=e498]
+                - button "ICU" [ref=e499]
+                - button "Male Ward" [ref=e500]
+                - button "Non AC Room" [ref=e501]

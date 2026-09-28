@@ -1,0 +1,11 @@
+- generic [ref=e5]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - alertdialog:
+            - generic "Alert":
+              - generic [ref=e38]:
+                - generic [active]: Alert
+              - generic: Please provide details in the report summary field.
+              - button "Ok" [ref=e40]

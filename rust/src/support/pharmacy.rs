@@ -1,5 +1,7 @@
-use crate::support::flutter::{click_center, text_matching_within, type_into, wait_for_url_matching};
-use anyhow::{anyhow, Result};
+use crate::support::flutter::{
+    click_center, text_matching_within, type_into, wait_for_url_matching,
+};
+use anyhow::{Result, anyhow};
 use playwright_rs::expect;
 use playwright_rs::protocol::locator::{AriaRole, GetByRoleOptions};
 use playwright_rs::protocol::page::Page;
@@ -12,24 +14,48 @@ use std::time::Duration;
 // staleness issue as other search boxes in this app, so it's targeted positionally rather
 // than by placeholder text.
 async fn open_pharmacy_billing_for_patient(page: &Page, patient_name: &str) -> Result<()> {
-    let pharmacy_tab = page.get_by_role(AriaRole::Button, Some(GetByRoleOptions::default().name("Pharmacy").exact(true))).first();
-    expect(pharmacy_tab.clone()).with_timeout(Duration::from_secs(15)).to_be_visible().await?;
+    let pharmacy_tab = page
+        .get_by_role(
+            AriaRole::Button,
+            Some(GetByRoleOptions::default().name("Pharmacy").exact(true)),
+        )
+        .first();
+    expect(pharmacy_tab.clone())
+        .with_timeout(Duration::from_secs(15))
+        .to_be_visible()
+        .await?;
     click_center(page, &pharmacy_tab).await?;
     eprintln!("[pharmacy] clicked Pharmacy tab");
 
     let search_box = page.get_by_role(AriaRole::Textbox, None).first();
-    expect(search_box.clone()).with_timeout(Duration::from_secs(15)).to_be_visible().await?;
+    expect(search_box.clone())
+        .with_timeout(Duration::from_secs(15))
+        .to_be_visible()
+        .await?;
     crate::support::flutter::type_into_verified(page, &search_box, patient_name).await?;
     eprintln!("[pharmacy] typed patient name");
 
     // The search result card takes a few seconds to debounce in.
-    let proceed_button = page.get_by_role(AriaRole::Button, Some(GetByRoleOptions::default().name("Proceed").exact(true))).first();
-    expect(proceed_button.clone()).with_timeout(Duration::from_secs(20)).to_be_visible().await?;
+    let proceed_button = page
+        .get_by_role(
+            AriaRole::Button,
+            Some(GetByRoleOptions::default().name("Proceed").exact(true)),
+        )
+        .first();
+    expect(proceed_button.clone())
+        .with_timeout(Duration::from_secs(20))
+        .to_be_visible()
+        .await?;
     eprintln!("[pharmacy] proceed button visible");
     click_center(page, &proceed_button).await?;
     eprintln!("[pharmacy] clicked proceed");
 
-    wait_for_url_matching(page, &Regex::new(r"billingPagePharma").unwrap(), Duration::from_secs(15)).await?;
+    wait_for_url_matching(
+        page,
+        &Regex::new(r"billingPagePharma").unwrap(),
+        Duration::from_secs(15),
+    )
+    .await?;
     eprintln!("[pharmacy] on billing page");
     Ok(())
 }
@@ -43,9 +69,19 @@ async fn open_pharmacy_billing_for_patient(page: &Page, patient_name: &str) -> R
 // identical -- clicking an out-of-stock one pops an "Out of Stock" alert instead of adding it.
 async fn add_medicine_to_cart(page: &Page, search_term: &str) -> Result<()> {
     let medicine_search = page
-        .get_by_role(AriaRole::Textbox, Some(GetByRoleOptions::default().name("Search Medicine by name").exact(false)))
+        .get_by_role(
+            AriaRole::Textbox,
+            Some(
+                GetByRoleOptions::default()
+                    .name("Search Medicine by name")
+                    .exact(false),
+            ),
+        )
         .first();
-    expect(medicine_search.clone()).with_timeout(Duration::from_secs(10)).to_be_visible().await?;
+    expect(medicine_search.clone())
+        .with_timeout(Duration::from_secs(10))
+        .to_be_visible()
+        .await?;
     eprintln!("[pharmacy] medicine search box visible");
     let search_box_box = medicine_search
         .bounding_box()
@@ -86,7 +122,12 @@ async fn add_medicine_to_cart(page: &Page, search_term: &str) -> Result<()> {
         // A still-rendering page can shift the DOM mid-iteration, leaving `nth(i)` pointing
         // at a since-detached node -- give each individual call its own short timeout and
         // skip it on failure rather than let one stale node wedge the whole scan.
-        let text = match tokio::time::timeout(Duration::from_millis(800), groups.nth(i).inner_text()).await {
+        let text = match tokio::time::timeout(
+            Duration::from_millis(800),
+            groups.nth(i).inner_text(),
+        )
+        .await
+        {
             Ok(Ok(t)) => t,
             _ => continue,
         };
@@ -94,10 +135,17 @@ async fn add_medicine_to_cart(page: &Page, search_term: &str) -> Result<()> {
             merged_text = Some(text);
         }
     }
-    let merged_text = merged_text.ok_or_else(|| anyhow!("Medicine search results have not rendered yet."))?;
-    eprintln!("[pharmacy] groups scan done, merged_text len = {}", merged_text.len());
+    let merged_text =
+        merged_text.ok_or_else(|| anyhow!("Medicine search results have not rendered yet."))?;
+    eprintln!(
+        "[pharmacy] groups scan done, merged_text len = {}",
+        merged_text.len()
+    );
 
-    let stocks: Vec<i64> = stock_regex.captures_iter(&merged_text).map(|c| c[1].parse().unwrap_or(0)).collect();
+    let stocks: Vec<i64> = stock_regex
+        .captures_iter(&merged_text)
+        .map(|c| c[1].parse().unwrap_or(0))
+        .collect();
     let target_occurrence = stocks
         .iter()
         .position(|&s| s > 0)
@@ -110,10 +158,13 @@ async fn add_medicine_to_cart(page: &Page, search_term: &str) -> Result<()> {
     let mut plus_button_indices = Vec::new();
     for i in 0..count as i32 {
         // Same class of stale-node risk as the groups scan above.
-        let box_ = match tokio::time::timeout(Duration::from_millis(800), buttons.nth(i).bounding_box()).await {
-            Ok(Ok(Some(b))) => b,
-            _ => continue,
-        };
+        let box_ =
+            match tokio::time::timeout(Duration::from_millis(800), buttons.nth(i).bounding_box())
+                .await
+            {
+                Ok(Ok(Some(b))) => b,
+                _ => continue,
+            };
         if box_.y < search_box_box.y + search_box_box.height {
             continue;
         }
@@ -134,15 +185,30 @@ async fn add_medicine_to_cart(page: &Page, search_term: &str) -> Result<()> {
     // Accumulated test data keeps shrinking real stock counts, so the row picked above can
     // still turn up empty by the time the click lands -- treat that as a real failure rather
     // than silently leaving the cart empty.
-    let out_of_stock = text_matching_within(page, &Regex::new(r"(?i)out of stock").unwrap(), Duration::from_secs(2)).await;
-    eprintln!("[pharmacy] out_of_stock check done: {}", out_of_stock.is_ok());
+    let out_of_stock = text_matching_within(
+        page,
+        &Regex::new(r"(?i)out of stock").unwrap(),
+        Duration::from_secs(2),
+    )
+    .await;
+    eprintln!(
+        "[pharmacy] out_of_stock check done: {}",
+        out_of_stock.is_ok()
+    );
     if out_of_stock.is_ok() {
-        return Err(anyhow!("\"{search_term}\" result was out of stock by the time it was clicked."));
+        return Err(anyhow!(
+            "\"{search_term}\" result was out of stock by the time it was clicked."
+        ));
     }
 
     // The cart's item table (Batch/Expiry/MRP/Qty/... columns) only renders once it holds at
     // least one item -- a reliable, order-independent signal that the add actually landed.
-    let batch_header = text_matching_within(page, &Regex::new(r"(?i)^Batch$").unwrap(), Duration::from_secs(20)).await?;
+    let batch_header = text_matching_within(
+        page,
+        &Regex::new(r"(?i)^Batch$").unwrap(),
+        Duration::from_secs(20),
+    )
+    .await?;
     eprintln!("[pharmacy] batch header found");
     expect(batch_header).to_be_visible().await?;
     eprintln!("[pharmacy] add_medicine_to_cart done");
@@ -153,7 +219,11 @@ async fn add_medicine_to_cart(page: &Page, search_term: &str) -> Result<()> {
 // in a permanent loading spinner on this environment and never actually completes -- the same
 // known limitation as "Finish Appointment" in the outpatient consultation flow. Everything up
 // to and including adding the medicine to the cart works reliably.
-pub async fn book_medicine(page: &Page, patient_name: &str, medicine_search_term: &str) -> Result<()> {
+pub async fn book_medicine(
+    page: &Page,
+    patient_name: &str,
+    medicine_search_term: &str,
+) -> Result<()> {
     open_pharmacy_billing_for_patient(page, patient_name).await?;
     add_medicine_to_cart(page, medicine_search_term).await?;
     Ok(())

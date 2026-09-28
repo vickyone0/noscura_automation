@@ -1,0 +1,72 @@
+- generic [active] [ref=f8e5]:
+  - generic:
+    - generic:
+      - group "Proceed":
+        - 'group "To make healthcare accessible to all Offline Appointment Appointment Time: 4/9/2026 on 2:00 PM" [ref=f8e222]':
+          - button [ref=f8e223]
+          - button "Narayana hospital" [ref=f8e224]
+          - group:
+            - generic [ref=f8e226]: Brad Pitt
+            - generic [ref=f8e227]: 20Y 1M
+            - generic [ref=f8e228]: "UHID : NCH000001"
+            - generic [ref=f8e229]: Male
+            - generic [ref=f8e230]: B+
+            - generic [ref=f8e231]: Blood Group
+            - generic [ref=f8e232]: Height / Weight
+            - generic [ref=f8e233]: 160 cm / 68 kg
+            - generic [ref=f8e234]: BMI
+            - generic [ref=f8e235]: "25.9"
+            - generic [ref=f8e236]: BP
+            - generic [ref=f8e237]: 120/80 mmHg
+            - generic [ref=f8e238]: Allergies
+            - generic [ref=f8e239]: Pencillian,pollen
+            - generic [ref=f8e240]: Last Visit
+            - generic [ref=f8e241]: 22/06/2023
+            - button "View History" [ref=f8e242]
+            - button "Contact Care Manager" [ref=f8e243]
+            - generic [ref=f8e245]: Dr.Kishan D
+            - generic [ref=f8e246]: MBBS, MS
+          - button [ref=f8e247]
+          - group "Consultation Room" [ref=f8e248]:
+            - button [ref=f8e249]
+          - group "Health Records New" [ref=f8e250]:
+            - button [ref=f8e251]
+          - group:
+            - generic [ref=f8e252]: Symptoms
+            - textbox [ref=f8e254]
+            - generic [ref=f8e255]: Allergies
+            - textbox [ref=f8e257]
+            - group:
+              - generic [ref=f8e258]: Vitals
+              - button "Edit" [ref=f8e452]
+              - generic [ref=f8e260]: BP
+              - generic [ref=f8e261]: "-/- mmHg"
+              - generic [ref=f8e262]: Pulse
+              - generic [ref=f8e263]: "-/min"
+              - generic [ref=f8e264]: Temp
+              - generic [ref=f8e265]: "- F"
+              - generic [ref=f8e266]: spO2
+              - generic [ref=f8e267]: "- %"
+            - generic [ref=f8e268]: Case Notes
+            - button [ref=f8e453]
+            - button "Template" [ref=f8e270]
+            - textbox "Write case record" [ref=f8e272]
+            - generic [ref=f8e273]: Auto Saved
+            - generic [ref=f8e274]: Timeline
+            - generic:
+              - group:
+                - group "4/9/2026 Prescription":
+                  - button "View" [ref=f8e275]
+                - group "2/9/2026 Prescription":
+                  - button "View" [ref=f8e276]
+                - group "2/9/2026 Lab Report":
+                  - button "View" [ref=f8e277]
+                - group "2/9/2026 Lab Report":
+                  - button "View" [ref=f8e278]
+                - group "2/9/2026 Prescription":
+                  - button "View" [ref=f8e279]
+            - group:
+              - generic [ref=f8e473]: The prescription has been uploaded successfully. You may now press the "Pause Consultation" or "Finish Appointment" button.
+              - generic [ref=f8e474]: Test report will be available once it is uploaded by the laboratory.
+          - button "Pause Consultation" [ref=f8e316]
+          - button "Finish Appointment" [ref=f8e317]

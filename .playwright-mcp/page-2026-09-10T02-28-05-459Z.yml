@@ -1,0 +1,12 @@
+- generic [active] [ref=e5]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - dialog:
+            - group:
+              - generic [ref=e958]: Bed Manager
+              - button [ref=e959]
+              - button "AC - 2" [ref=e960]
+              - generic [ref=e961]: Room Properties
+              - generic [ref=e962]: "Room Charges : 2500"

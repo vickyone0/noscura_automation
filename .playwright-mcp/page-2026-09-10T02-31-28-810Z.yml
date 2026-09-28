@@ -1,0 +1,110 @@
+- generic [ref=f7e5] [cursor=pointer]:
+  - generic:
+    - generic:
+      - group "Details":
+        - group "To make healthcare accessible to all" [ref=f7e237]:
+          - button [ref=f7e238]
+          - button "Narayana hospital" [ref=f7e239]
+          - group:
+            - generic [ref=f7e241]: Brad Pitt
+            - generic [ref=f7e242]: 20Y 2M
+            - generic [ref=f7e243]: "UHID : NC1009"
+            - generic [ref=f7e244]: Male
+            - generic [ref=f7e245]: Bed/Room
+            - generic [ref=f7e246]: AC - 2
+            - generic [ref=f7e247]: Day
+            - generic [ref=f7e248]: "1"
+            - generic [ref=f7e249]: Adm. Ref
+            - generic [ref=f7e250]: IP1789007339
+            - generic [ref=f7e251]: Adm. Date
+            - generic [ref=f7e252]: 10/9/2026, 7:58 AM
+            - generic [ref=f7e253]: Consultanat
+            - generic [ref=f7e254]: Dr.Kishan D
+            - generic [ref=f7e255]: General Medicine
+            - generic [ref=f7e256]: NA
+            - generic [ref=f7e257]: Diagnosis
+            - generic [ref=f7e258]: Allergies
+            - generic [ref=f7e259]: need to find
+            - generic [ref=f7e260]: Code Status
+            - generic [ref=f7e261]: NA
+          - group:
+            - button "Task" [ref=f7e262]
+            - button "Nurse's Note" [ref=f7e263]
+            - button "Doctor's Note" [active] [ref=f7e264]
+            - button "Treatment Plan" [ref=f7e265]
+            - button "IP Records" [ref=f7e266]
+            - button "Diet Plan" [ref=f7e267]
+            - button "Billing" [ref=f7e268]
+            - button "Discharge" [ref=f7e269]
+          - group:
+            - group:
+              - group:
+                - button [ref=f7e298]
+                - button "Add Consultant" [ref=f7e299]
+              - button "1 Subjectives" [ref=f7e300]
+              - button "2 Objectives" [ref=f7e301]
+              - button "3 Assessments" [ref=f7e302]
+              - button "4 Plans" [ref=f7e303]
+              - generic [ref=f7e304]: Subjective
+              - generic [ref=f7e305]: Chief Complaints
+              - textbox [ref=f7e307]
+              - generic [ref=f7e308]: Select Templates
+              - button [ref=f7e309]:
+                - group "Interval History/Overnight Events" [ref=f7e310]
+              - generic:
+                - group:
+                  - generic:
+                    - group:
+                      - generic [ref=f7e311]: No acute events
+                      - button "Please select..." [ref=f7e312]
+                  - generic:
+                    - group:
+                      - generic [ref=f7e313]: Fever
+                      - button "Please select..." [ref=f7e314]
+                  - generic:
+                    - group:
+                      - generic [ref=f7e315]: SOB
+                      - button "Please select..." [ref=f7e316]
+                  - generic:
+                    - group:
+                      - generic [ref=f7e317]: Pain
+                      - button "Please select..." [ref=f7e318]
+                  - generic:
+                    - group:
+                      - generic [ref=f7e319]: Nausea/Vomiting
+                      - button "Please select..." [ref=f7e320]
+                  - generic:
+                    - group:
+                      - generic [ref=f7e321]: Other
+                      - textbox [ref=f7e323]
+              - button "Save" [ref=f7e324]
+              - generic [ref=f7e325]: Today's Vitals
+              - generic [ref=f7e326]: BP
+              - generic [ref=f7e327]: HR
+              - generic [ref=f7e328]: TEMP
+              - generic [ref=f7e329]: Weight
+              - generic [ref=f7e330]: "-"
+              - generic [ref=f7e331]: "-"
+              - generic [ref=f7e332]: "-"
+              - generic [ref=f7e333]: "-"
+              - generic [ref=f7e334]: Health Records
+              - button "View All" [ref=f7e335]
+              - generic:
+                - group:
+                  - group "10/9/2026 Lab Report":
+                    - button "View" [ref=f7e336]
+                  - group "9/9/2026 Lab Report":
+                    - button "View" [ref=f7e337]
+                  - group "8/9/2026 Lab Report":
+                    - button "View" [ref=f7e338]
+                  - group "8/9/2026 Lab Report":
+                    - button "View" [ref=f7e339]
+                  - group "7/9/2026 Lab Report":
+                    - button "View" [ref=f7e340]
+              - generic [ref=f7e341]: Timeline (Today)
+              - generic:
+                - group:
+                  - generic [ref=f7e342]: 7:59 AM New Admission
+              - generic [ref=f7e343]: Previous SOAP Notes
+              - button "View All" [ref=f7e344]
+              - generic [ref=f7e345]: No data available.

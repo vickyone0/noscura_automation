@@ -1,0 +1,66 @@
+- group "To make healthcare accessible to all" [ref=e12] [cursor=pointer]:
+  - button [ref=e13]
+  - button [ref=e14]:
+    - group "Narayana hospital" [ref=e15]
+  - button "Admin" [ref=e16]
+  - button "Outpatient" [ref=e17]
+  - button "Laboratory" [ref=e18]
+  - button "Pharmacy" [ref=e19]
+  - button "Inpatient" [ref=e20]
+  - button "Home Care" [ref=e21]
+  - group:
+    - group:
+      - generic [ref=e122]: Today's Tasks
+      - generic [ref=e123]: Completed Tasks
+      - generic [ref=e124]: Pending Tasks
+      - generic [ref=e125]: Revenue
+      - generic [ref=e126]: "1"
+      - generic [ref=e127]: "0"
+      - generic [ref=e128]: "1"
+      - generic [ref=e129]: "250"
+      - group:
+        - generic [ref=e130]: Patient Search
+        - textbox "Enter the patient's name or phone number." [ref=e132]
+        - button [ref=e133]
+        - button "New Patient" [ref=e134]
+      - generic [ref=e135]: List of Tasks
+      - textbox "Search tasks by Transaction ID, Contact number or Patient name." [ref=e137]
+      - button [ref=e138]
+      - group:
+        - table:
+          - row "Patinet Name Date & Time Mob. No Transaction ID Origin Action":
+            - cell:
+              - generic:
+                - button [ref=e161]
+                - button [ref=e162]
+            - cell "Patinet Name"
+            - cell "Date & Time"
+            - cell "Mob. No"
+            - cell "Transaction ID"
+            - cell "Origin"
+            - cell "Action"
+      - group:
+        - group:
+          - table:
+            - row "Brad Pitt 7/9/2026,8:08 AM +918590393383 LS1788748707 Lab":
+              - cell:
+                - button [ref=e146]
+              - cell "Brad Pitt"
+              - cell "7/9/2026,8:08 AM"
+              - cell "+918590393383"
+              - cell "LS1788748707"
+              - cell "Lab"
+              - cell:
+                - button [ref=e152]
+                - button [ref=e153]
+                - button [ref=e163]
+      - group:
+        - generic [ref=e154]: "Rows per page:"
+        - button "5" [ref=e155]
+        - generic [ref=e156]: 1–1 of 1
+        - button "First page" [disabled] [ref=e157]
+        - button "Previous page" [disabled] [ref=e158]
+        - button "Next page" [disabled] [ref=e159]
+        - button "Last page" [disabled] [ref=e160]
+      - button "Clear Task" [ref=e164]
+  - button "0" [ref=e121]

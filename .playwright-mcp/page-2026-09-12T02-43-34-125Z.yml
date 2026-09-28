@@ -1,0 +1,19 @@
+- generic [ref=f6e7]:
+  - iframe [ref=f6e4]:
+    - generic [ref=f7e2]:
+      - generic [ref=f7e3]: ERROR for site owner:Invalid domain for site key
+      - generic [ref=f7e7]: reCAPTCHA
+  - generic [active] [ref=f6e8]:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - dialog:
+              - group:
+                - generic [ref=f6e1025]: Bed Manager
+                - button [ref=f6e1026]
+                - button "AC - 102" [ref=f6e1027]
+                - button "AC - 103" [ref=f6e1028]
+                - button "AC - 105" [ref=f6e1029]
+                - generic [ref=f6e1030]: Room Properties
+                - generic [ref=f6e1031]: "Room Charges : 2500"

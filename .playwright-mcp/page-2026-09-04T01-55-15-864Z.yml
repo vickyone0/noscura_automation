@@ -1,0 +1,119 @@
+- generic [ref=f8e5]:
+  - generic:
+    - generic:
+      - group "Proceed":
+        - 'group "To make healthcare accessible to all Offline Appointment Appointment Time: 4/9/2026 on 2:00 PM" [ref=f8e222]':
+          - button [ref=f8e223]
+          - button "Narayana hospital" [ref=f8e224]
+          - group:
+            - generic [ref=f8e226]: Brad Pitt
+            - generic [ref=f8e227]: 20Y 1M
+            - generic [ref=f8e228]: "UHID : NCH000001"
+            - generic [ref=f8e229]: Male
+            - generic [ref=f8e230]: B+
+            - generic [ref=f8e231]: Blood Group
+            - generic [ref=f8e232]: Height / Weight
+            - generic [ref=f8e233]: 160 cm / 68 kg
+            - generic [ref=f8e234]: BMI
+            - generic [ref=f8e235]: "25.9"
+            - generic [ref=f8e236]: BP
+            - generic [ref=f8e237]: 120/80 mmHg
+            - generic [ref=f8e238]: Allergies
+            - generic [ref=f8e239]: Pencillian,pollen
+            - generic [ref=f8e240]: Last Visit
+            - generic [ref=f8e241]: 22/06/2023
+            - button "View History" [ref=f8e242]
+            - button "Contact Care Manager" [ref=f8e243]
+            - generic [ref=f8e245]: Dr.Kishan D
+            - generic [ref=f8e246]: MBBS, MS
+          - button [ref=f8e247]
+          - group "Consultation Room" [ref=f8e248]:
+            - button [ref=f8e249]
+          - group "Health Records New" [ref=f8e250]:
+            - button [ref=f8e251]
+          - group:
+            - generic [ref=f8e252]: Symptoms
+            - textbox [ref=f8e254]
+            - generic [ref=f8e255]: Allergies
+            - textbox [ref=f8e257]
+            - group:
+              - generic [ref=f8e258]: Vitals
+              - button "Edit" [ref=f8e342]
+              - generic [ref=f8e260]: BP
+              - generic [ref=f8e261]: "-/- mmHg"
+              - generic [ref=f8e262]: Pulse
+              - generic [ref=f8e263]: "-/min"
+              - generic [ref=f8e264]: Temp
+              - generic [ref=f8e265]: "- F"
+              - generic [ref=f8e266]: spO2
+              - generic [ref=f8e267]: "- %"
+            - generic [ref=f8e268]: Case Notes
+            - button [ref=f8e343]
+            - button "Template" [ref=f8e270]
+            - textbox "Write case record" [ref=f8e272]
+            - generic [ref=f8e273]: Auto Saved
+            - generic [ref=f8e274]: Timeline
+            - generic:
+              - group:
+                - group "2/9/2026 Prescription":
+                  - button "View" [ref=f8e275]
+                - group "2/9/2026 Lab Report":
+                  - button "View" [ref=f8e276]
+                - group "2/9/2026 Lab Report":
+                  - button "View" [ref=f8e277]
+                - group "2/9/2026 Prescription":
+                  - button "View" [ref=f8e278]
+                - group "2/9/2026 Lab Report":
+                  - button "View" [ref=f8e279]
+            - group:
+              - button "Template" [ref=f8e280]
+              - button [ref=f8e344]
+              - button [ref=f8e345]
+              - generic [ref=f8e283]: "Date:"
+              - generic [ref=f8e284]: 4/9/2026
+              - generic [ref=f8e285]: Diagnosis
+              - textbox "Enter diagnosis (e.g., Acute gastroenteritis)" [ref=f8e287]
+              - generic [ref=f8e288]: Treatment Plan
+              - textbox "Enter treatment plan" [ref=f8e290]
+              - button "Medications" [active] [ref=f8e346]
+              - generic [ref=f8e318]: Enter Medicine
+              - button "Dolo 500 Tablet" [ref=f8e368]
+              - generic [ref=f8e369]: "*No stock available in the pharmacy. Please prescribe an alternate medicine."
+              - generic [ref=f8e321]: Dosage
+              - generic [ref=f8e322]: Morning
+              - generic [ref=f8e323]: Afternoon
+              - generic [ref=f8e324]: Evening
+              - generic [ref=f8e325]: Night
+              - textbox "½ tablet" [ref=f8e327]
+              - textbox "½ tablet" [ref=f8e329]
+              - textbox "½ tablet" [ref=f8e331]
+              - textbox "½ tablet" [ref=f8e333]
+              - generic [ref=f8e334]: Duration (in Days)
+              - 'textbox "e.g.: 5" [ref=f8e336]'
+              - generic [ref=f8e337]: Instructions
+              - textbox "e.g., take after food and avoid driving" [ref=f8e339]
+              - button "Add Med" [ref=f8e366]
+              - button "Cancel" [ref=f8e367]
+              - button "Investigations" [ref=f8e349]
+              - button "Imaging Orders" [ref=f8e350]
+              - button "Procedures" [ref=f8e351]
+              - generic [ref=f8e296]: Follow-up
+              - generic [ref=f8e297]: Follow-up after
+              - textbox "0" [ref=f8e299]
+              - generic [ref=f8e300]: Days
+              - generic [ref=f8e301]: or Follow-up on
+              - button "Select Date" [ref=f8e302]
+              - textbox "Notes (Optional )" [ref=f8e304]
+              - generic [ref=f8e305]: Prescription Language
+              - button "Select language" [ref=f8e306]
+              - generic [ref=f8e307]: Print Prescription
+              - group "Yes" [ref=f8e352]:
+                - radio [ref=f8e353]
+              - group "No" [ref=f8e354]:
+                - radio [checked] [ref=f8e355]
+              - button "Save" [ref=f8e312]
+              - button "Cancel" [ref=f8e313]
+          - button "Reschedule" [ref=f8e314]
+          - button "Cancel Appointment" [ref=f8e315]
+          - button "Pause Consultation" [ref=f8e316]
+          - button "Finish Appointment" [ref=f8e317]

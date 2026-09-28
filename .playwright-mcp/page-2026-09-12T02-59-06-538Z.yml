@@ -1,0 +1,116 @@
+- generic [ref=e7]:
+  - iframe [ref=e4]:
+    - generic [ref=f1e2]:
+      - generic [ref=f1e3]: ERROR for site owner:Invalid domain for site key
+      - generic [ref=f1e7]: reCAPTCHA
+  - generic [active] [ref=e8]:
+    - generic:
+      - generic:
+        - group:
+          - group "To make healthcare accessible to all" [ref=e332]:
+            - button [ref=e333]
+            - button [ref=e334]:
+              - group "Narayana hospital" [ref=e335]
+            - button "Admin" [ref=e336]
+            - button "Outpatient" [ref=e337]
+            - button "Laboratory 2 new" [ref=e338]
+            - button "Pharmacy" [ref=e339]
+            - button "Inpatient" [ref=e340]
+            - button "Home Care" [ref=e341]
+            - group:
+              - generic [ref=e342]: Welcome Back, Admin!
+              - generic [ref=e343]: Here's what's happening in your hospital today.
+              - generic [ref=e344]: Live Dashboard
+              - generic [ref=e345]: Op Visits
+              - generic [ref=e346]: Lab Tests
+              - generic [ref=e347]: Pharmacy Sales
+              - generic [ref=e348]: IP Status
+              - generic [ref=e349]: "0"
+              - generic [ref=e350]: Completed
+              - generic [ref=e351]: "0"
+              - generic [ref=e352]: Pending
+              - generic [ref=e353]: "0"
+              - generic [ref=e354]: Completed
+              - generic [ref=e355]: "0"
+              - generic [ref=e356]: Pending
+              - generic [ref=e357]: "0"
+              - generic [ref=e358]: Completed
+              - generic [ref=e359]: "0"
+              - generic [ref=e360]: Pending
+              - generic [ref=e361]: "3"
+              - generic [ref=e362]: New Admission
+              - generic [ref=e363]: "3"
+              - generic [ref=e364]: Discharges
+              - group:
+                - generic [ref=e365]: Revenue
+                - generic [ref=e366]: Department
+                - generic [ref=e367]: Bills
+                - generic [ref=e368]: Gross Amount
+                - generic [ref=e369]: Discount
+                - generic [ref=e370]: Refund
+                - generic [ref=e371]: Net Collection
+                - generic [ref=e372]: Total Amount
+                - generic [ref=e373]: OP - Consultations
+                - generic [ref=e374]: "0"
+                - generic [ref=e375]: "0"
+                - generic [ref=e376]: "0"
+                - generic [ref=e377]: "0"
+                - generic [ref=e378]: "0"
+                - generic [ref=e379]: "0"
+                - generic [ref=e380]: OP - Procedures
+                - generic [ref=e381]: "0"
+                - generic [ref=e382]: "0"
+                - generic [ref=e383]: "0"
+                - generic [ref=e384]: "0"
+                - generic [ref=e385]: "0"
+                - generic [ref=e386]: "0"
+                - generic [ref=e387]: Inpatient
+                - generic [ref=e388]: "0"
+                - generic [ref=e389]: "0"
+                - generic [ref=e390]: "0"
+                - generic [ref=e391]: "0"
+                - generic [ref=e392]: "0"
+                - generic [ref=e393]: "0"
+                - generic [ref=e394]: Pharmacy
+                - generic [ref=e395]: "0"
+                - generic [ref=e396]: "0"
+                - generic [ref=e397]: "0"
+                - generic [ref=e398]: "0"
+                - generic [ref=e399]: "0"
+                - generic [ref=e400]: "0"
+                - generic [ref=e401]: Laboratory
+                - generic [ref=e402]: "0"
+                - generic [ref=e403]: "0"
+                - generic [ref=e404]: "0"
+                - generic [ref=e405]: "0"
+                - generic [ref=e406]: "0"
+                - generic [ref=e407]: "0"
+                - generic [ref=e408]: Trends & Analytics
+                - generic [ref=e409]: Monitor hospital perfomance and activity over time.
+                - generic [ref=e410]: Select Period
+                - button [ref=e411]:
+                  - group "Daily" [ref=e412]
+                - generic [ref=e413]: Revenue Overview
+                - group:
+                  - generic [ref=e414]: OP
+                  - generic [ref=e416]: IP
+                  - generic [ref=e418]: Lab
+                  - generic [ref=e420]: Pharmacy
+                  - generic [ref=e422]: Procedures
+                - generic [ref=e424]: OP - Consultations
+                - group:
+                  - generic [ref=e425]: OP
+                - generic [ref=e427]: OP - Procedures
+                - group:
+                  - generic [ref=e428]: Procedures
+                - generic [ref=e430]: Lab Tests
+                - group:
+                  - generic [ref=e431]: Lab
+                - generic [ref=e433]: Pharmacy Bills
+                - group:
+                  - generic [ref=e434]: Pharmacy
+                - generic [ref=e436]: IP Bed Occupancy
+                - group:
+                  - generic [ref=e437]: Occupied beds
+                  - generic [ref=e439]: Total beds
+            - button "0" [ref=e441]

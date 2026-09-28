@@ -1,0 +1,14 @@
+- generic [active] [ref=e5]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - dialog:
+            - group:
+              - generic [ref=e685]: Bed Manager
+              - button [ref=e686]
+              - generic [ref=e687]: All beds are full.
+              - generic [ref=e688]: Room Properties
+              - generic [ref=e689]: "Room Charges : 500"
+              - generic [ref=e690]: Oxygen
+              - generic [ref=e691]: 24X7 Hot Water

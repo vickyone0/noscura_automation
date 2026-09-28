@@ -1,0 +1,135 @@
+[     200ms] [WARNING] Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading @ https://maps.googleapis.com/maps/api/js?key=AIzaSyDrMhmHA8NmD_jRci7UQuYWNWsPC4EZgmk:329
+[     687ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://admin-test.noscura.net/newHomeAdmin?selectedOption=1:0
+[    1066ms] Error
+[    1066ms] [WARNING] [2026-09-11T04:03:32.910Z]  @firebase/auth: Auth (11.7.0): Error while retrieving App Check token: FirebaseError: AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error). @ https://www.gstatic.com/firebasejs/11.7.0/firebase-auth.js:0
+[    1418ms] Error
+[    1419ms] [LOG] CRITICAL WARNING: Firebase App Check initialization failed. @ https://admin-test.noscura.net/main.dart.js:203774
+[    1419ms] [LOG] Error: [app-check/recaptcha-error] AppCheck: ReCAPTCHA error. . @ https://admin-test.noscura.net/main.dart.js:203774
+[    1509ms] Error
+[    1530ms] Error
+[   57284ms] Error
+[  196002ms] Error
+[  196416ms] Error
+    at https://admin-test.noscura.net/main.dart.js:668273:92
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:243495:12)
+    at _awaitOnObject_closure.call$1 (https://admin-test.noscura.net/main.dart.js:243483:32)
+    at _RootZone.runUnary$2$2 (https://admin-test.noscura.net/main.dart.js:246560:18)
+    at _Future__propagateToListeners_handleValueCallback.call$0 (https://admin-test.noscura.net/main.dart.js:244578:51)
+    at Object._Future__propagateToListeners (https://admin-test.noscura.net/main.dart.js:11868:93)
+    at _Future._completeWithValue$1 (https://admin-test.noscura.net/main.dart.js:244395:9)
+    at _AsyncAwaitCompleter.complete$1 (https://admin-test.noscura.net/main.dart.js:243463:14)
+    at Object._asyncReturn (https://admin-test.noscura.net/main.dart.js:11502:17)
+[  272974ms] [LOG] LateInitializationError: Field '' has not been initialized. @ https://admin-test.noscura.net/main.dart.js:203774
+[  272975ms] [LOG] at Object.throwUnnamedLateFieldNI (https://admin-test.noscura.net/main.dart.js:9722:67) @ https://admin-test.noscura.net/main.dart.js:203774
+[  272975ms] [LOG]     at RxAfterWhatsappCopyModel.dispose$0 (https://admin-test.noscura.net/main.dart.js:735779:21) @ https://admin-test.noscura.net/main.dart.js:203774
+[  272976ms] [LOG]     at ConsultationCompoModel.dispose$0 (https://admin-test.noscura.net/main.dart.js:620230:10) @ https://admin-test.noscura.net/main.dart.js:203774
+[  272976ms] [LOG]     at ServiceDetailsIPModel.dispose$0 (https://admin-test.noscura.net/main.dart.js:1025312:10) @ https://admin-test.noscura.net/main.dart.js:203774
+[  272976ms] [LOG]     at _ServiceDetailsIPWidgetState.dispose$0 (https://admin-test.noscura.net/main.dart.js:1025446:10) @ https://admin-test.noscura.net/main.dart.js:203774
+[  272976ms] [LOG]     at StatefulElement.unmount$0 (https://admin-test.noscura.net/main.dart.js:381747:31) @ https://admin-test.noscura.net/main.dart.js:203774
+[  272976ms] [LOG]     at Object._InactiveElements__unmount (https://admin-test.noscura.net/main.dart.js:58521:15) @ https://admin-test.noscura.net/main.dart.js:203774
+[  272976ms] [LOG]     at _InactiveElements__unmount_closure.call$1 (https://admin-test.noscura.net/main.dart.js:380841:9) @ https://admin-test.noscura.net/main.dart.js:203774
+[  272977ms] [LOG]     at SingleChildRenderObjectElement.visitChildren$1 (https://admin-test.noscura.net/main.dart.js:381947:17) @ https://admin-test.noscura.net/main.dart.js:203774
+[  272977ms] [LOG]     at Object._InactiveElements__unmount (https://admin-test.noscura.net/main.dart.js:58520:15) @ https://admin-test.noscura.net/main.dart.js:203774
+[  348098ms] Error
+    at Object.GoRouterHelper_pushNamed (https://admin-test.noscura.net/main.dart.js:205624:24)
+    at https://admin-test.noscura.net/main.dart.js:661559:17
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:243495:12)
+    at Object._asyncStartSync (https://admin-test.noscura.net/main.dart.js:11494:20)
+    at _HospitalTagBarWidgetState_build___closure1.call$0 (https://admin-test.noscura.net/main.dart.js:661564:16)
+    at _InternetListenerState__initializeWebListener_closure0.call$1 (https://admin-test.noscura.net/main.dart.js:785066:37)
+    at _EventStreamSubscription_closure.call$1 (https://admin-test.noscura.net/main.dart.js:256197:26)
+[  348193ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&gsessionid=8mjDucz2clQuXVvglmAy0aUYf31xGFT6beoR6hROj4jXvlWVfcz6sA&SID=YFXSyrJ0OTN8RwFEFbC4ug&RID=8897&TYPE=terminate&zx=gvr3ec6nqf76:0
+[  348193ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://admin-test.noscura.net/assets/AssetManifest.bin.json:0
+[  348195ms] [WARNING] Error while trying to load an asset: Flutter Web engine failed to complete HTTP request to fetch "assets/AssetManifest.bin.json": TypeError: Failed to fetch @ https://admin-test.noscura.net/main.dart.js:225250
+[17017228ms] Error
+[17017230ms] [LOG] Error: google_fonts was unable to load font Sora-SemiBold because the following exception occurred:
+Unable to load asset: "AssetManifest.bin.json".
+The asset does not exist or has empty data. @ https://admin-test.noscura.net/main.dart.js:203774
+[17017231ms] [LOG] If troubleshooting doesn't solve the problem, please file an issue at https://github.com/flutter/flutter/issues/new/choose.
+ @ https://admin-test.noscura.net/main.dart.js:203774
+[17017234ms] Error
+    at Object.wrapException (https://admin-test.noscura.net/main.dart.js:8544:47)
+    at PlatformAssetBundle_load_closure.call$1 (https://admin-test.noscura.net/main.dart.js:364824:17)
+    at _RootZone.runUnary$2$2 (https://admin-test.noscura.net/main.dart.js:246560:18)
+    at _Future__propagateToListeners_handleValueCallback.call$0 (https://admin-test.noscura.net/main.dart.js:244578:51)
+    at Object._Future__propagateToListeners (https://admin-test.noscura.net/main.dart.js:11868:93)
+    at _Future._completeWithValue$1 (https://admin-test.noscura.net/main.dart.js:244395:9)
+    at _Future__asyncCompleteWithValue_closure.call$0 (https://admin-test.noscura.net/main.dart.js:244506:18)
+    at Object._microtaskLoop (https://admin-test.noscura.net/main.dart.js:11929:24)
+    at StaticClosure._startMicrotaskLoop (https://admin-test.noscura.net/main.dart.js:11935:11)
+    at _AsyncRun__initializeScheduleImmediate_internalCallback.call$1 (https://admin-test.noscura.net/main.dart.js:243368:9)
+[17017592ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&RID=13886&CVER=22&X-HTTP-Session-Id=gsessionid&zx=ngxnykm91y51&t=1:0
+[17017594ms] [WARNING] [2026-09-11T08:47:09.437Z]  @firebase/firestore: Firestore (11.7.0): WebChannelConnection RPC 'Listen' stream 0x634d65bf transport errored. Name: undefined Message: undefined @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[17017596ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/images/cleardot.gif?zx=zfkaqfviqzsh:0
+[17017599ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://admin-test.noscura.net/assets/AssetManifest.bin.json:0
+[17017599ms] [WARNING] Error while trying to load an asset: Flutter Web engine failed to complete HTTP request to fetch "assets/AssetManifest.bin.json": TypeError: Failed to fetch @ https://admin-test.noscura.net/main.dart.js:225250
+[17017623ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[17017692ms] [LOG] Error: google_fonts was unable to load font Sora-SemiBold because the following exception occurred:
+Unable to load asset: "AssetManifest.bin.json".
+The asset does not exist or has empty data. @ https://admin-test.noscura.net/main.dart.js:203774
+[17017692ms] [LOG] If troubleshooting doesn't solve the problem, please file an issue at https://github.com/flutter/flutter/issues/new/choose.
+ @ https://admin-test.noscura.net/main.dart.js:203774
+[17017693ms] Error
+    at Object.wrapException (https://admin-test.noscura.net/main.dart.js:8544:47)
+    at PlatformAssetBundle_load_closure.call$1 (https://admin-test.noscura.net/main.dart.js:364824:17)
+    at _RootZone.runUnary$2$2 (https://admin-test.noscura.net/main.dart.js:246560:18)
+    at _Future__propagateToListeners_handleValueCallback.call$0 (https://admin-test.noscura.net/main.dart.js:244578:51)
+    at Object._Future__propagateToListeners (https://admin-test.noscura.net/main.dart.js:11868:93)
+    at _Future._completeWithValue$1 (https://admin-test.noscura.net/main.dart.js:244395:9)
+    at _Future__asyncCompleteWithValue_closure.call$0 (https://admin-test.noscura.net/main.dart.js:244506:18)
+    at Object._microtaskLoop (https://admin-test.noscura.net/main.dart.js:11929:24)
+    at StaticClosure._startMicrotaskLoop (https://admin-test.noscura.net/main.dart.js:11935:11)
+    at _AsyncRun__initializeScheduleImmediate_internalCallback.call$1 (https://admin-test.noscura.net/main.dart.js:243368:9)
+[17017693ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[17017701ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[17017703ms] Error
+[17017703ms] [WARNING] [2026-09-11T08:47:09.546Z]  @firebase/auth: Auth (11.7.0): Error while retrieving App Check token: FirebaseError: AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error). @ https://www.gstatic.com/firebasejs/11.7.0/firebase-auth.js:0
+[17017704ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[17017707ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://securetoken.googleapis.com/v1/token?key=AIzaSyA60TnweDGD4Q3Aw14LiqTik2BW7tQT75k:0
+[17017708ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[17017709ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[17017710ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[17017711ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[17018609ms] Error
+[17018609ms] [WARNING] [2026-09-11T08:47:10.452Z]  @firebase/auth: Auth (11.7.0): Error while retrieving App Check token: FirebaseError: AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error). @ https://www.gstatic.com/firebasejs/11.7.0/firebase-auth.js:0
+[17018610ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://securetoken.googleapis.com/v1/token?key=AIzaSyA60TnweDGD4Q3Aw14LiqTik2BW7tQT75k:0
+[17018610ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[17018612ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[17018613ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[17018613ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[17020290ms] Error
+    at Object.GoRouterHelper_pushNamed (https://admin-test.noscura.net/main.dart.js:205624:24)
+    at https://admin-test.noscura.net/main.dart.js:661580:17
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:243495:12)
+    at Object._asyncStartSync (https://admin-test.noscura.net/main.dart.js:11494:20)
+    at _HospitalTagBarWidgetState_build___closure2.call$0 (https://admin-test.noscura.net/main.dart.js:661585:16)
+    at https://admin-test.noscura.net/main.dart.js:785019:47
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:243495:12)
+    at Object._asyncStartSync (https://admin-test.noscura.net/main.dart.js:11494:20)
+[17020370ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://admin-test.noscura.net/assets/AssetManifest.bin.json:0
+[17020371ms] [WARNING] Error while trying to load an asset: Flutter Web engine failed to complete HTTP request to fetch "assets/AssetManifest.bin.json": TypeError: Failed to fetch @ https://admin-test.noscura.net/main.dart.js:225250
+[17020517ms] [LOG] Error: google_fonts was unable to load font Sora-SemiBold because the following exception occurred:
+Unable to load asset: "AssetManifest.bin.json".
+The asset does not exist or has empty data. @ https://admin-test.noscura.net/main.dart.js:203774
+[17020517ms] [LOG] If troubleshooting doesn't solve the problem, please file an issue at https://github.com/flutter/flutter/issues/new/choose.
+ @ https://admin-test.noscura.net/main.dart.js:203774
+[17020518ms] Error
+    at Object.wrapException (https://admin-test.noscura.net/main.dart.js:8544:47)
+    at PlatformAssetBundle_load_closure.call$1 (https://admin-test.noscura.net/main.dart.js:364824:17)
+    at _RootZone.runUnary$2$2 (https://admin-test.noscura.net/main.dart.js:246560:18)
+    at _Future__propagateToListeners_handleValueCallback.call$0 (https://admin-test.noscura.net/main.dart.js:244578:51)
+    at Object._Future__propagateToListeners (https://admin-test.noscura.net/main.dart.js:11868:93)
+    at _Future._completeWithValue$1 (https://admin-test.noscura.net/main.dart.js:244395:9)
+    at _Future__asyncCompleteWithValue_closure.call$0 (https://admin-test.noscura.net/main.dart.js:244506:18)
+    at Object._microtaskLoop (https://admin-test.noscura.net/main.dart.js:11929:24)
+    at StaticClosure._startMicrotaskLoop (https://admin-test.noscura.net/main.dart.js:11935:11)
+    at _AsyncRun__initializeScheduleImmediate_internalCallback.call$1 (https://admin-test.noscura.net/main.dart.js:243368:9)
+[17020518ms] Error
+[17020518ms] [WARNING] [2026-09-11T08:47:12.362Z]  @firebase/auth: Auth (11.7.0): Error while retrieving App Check token: FirebaseError: AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error). @ https://www.gstatic.com/firebasejs/11.7.0/firebase-auth.js:0
+[17021204ms] Error
+[17023657ms] [WARNING] Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading @ https://maps.googleapis.com/maps/api/js?key=AIzaSyDrMhmHA8NmD_jRci7UQuYWNWsPC4EZgmk:329
+[17031480ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://admin-test.noscura.net/newHomeAdmin?selectedOption=1&tabSelected=0:0

@@ -1,0 +1,33 @@
+[     235ms] [WARNING] Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading @ https://maps.googleapis.com/maps/api/js?key=AIzaSyDrMhmHA8NmD_jRci7UQuYWNWsPC4EZgmk:329
+[     820ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://admin-test.noscura.net/serviceDetailsIP?ipTask=9pyLBz2NpI2BoMKlBDRv&billing=false:0
+[    1268ms] Error
+[    1268ms] [WARNING] [2026-09-11T03:49:25.802Z]  @firebase/auth: Auth (11.7.0): Error while retrieving App Check token: FirebaseError: AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error). @ https://www.gstatic.com/firebasejs/11.7.0/firebase-auth.js:0
+[    1655ms] Error
+[    1656ms] [LOG] CRITICAL WARNING: Firebase App Check initialization failed. @ https://admin-test.noscura.net/main.dart.js:203774
+[    1656ms] [LOG] Error: [app-check/recaptcha-error] AppCheck: ReCAPTCHA error. . @ https://admin-test.noscura.net/main.dart.js:203774
+[    1725ms] Error
+[    1732ms] Error
+[   28139ms] Error
+[  108764ms] Error
+[  109459ms] Error
+    at https://admin-test.noscura.net/main.dart.js:668273:92
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:243495:12)
+    at _awaitOnObject_closure.call$1 (https://admin-test.noscura.net/main.dart.js:243483:32)
+    at _RootZone.runUnary$2$2 (https://admin-test.noscura.net/main.dart.js:246560:18)
+    at _Future__propagateToListeners_handleValueCallback.call$0 (https://admin-test.noscura.net/main.dart.js:244578:51)
+    at Object._Future__propagateToListeners (https://admin-test.noscura.net/main.dart.js:11868:93)
+    at _Future._completeWithValue$1 (https://admin-test.noscura.net/main.dart.js:244395:9)
+    at _AsyncAwaitCompleter.complete$1 (https://admin-test.noscura.net/main.dart.js:243463:14)
+    at Object._asyncReturn (https://admin-test.noscura.net/main.dart.js:11502:17)
+[  193676ms] [LOG] LateInitializationError: Field '' has not been initialized. @ https://admin-test.noscura.net/main.dart.js:203774
+[  193677ms] [LOG] at Object.throwUnnamedLateFieldNI (https://admin-test.noscura.net/main.dart.js:9722:67) @ https://admin-test.noscura.net/main.dart.js:203774
+[  193678ms] [LOG]     at RxAfterWhatsappCopyModel.dispose$0 (https://admin-test.noscura.net/main.dart.js:735779:21) @ https://admin-test.noscura.net/main.dart.js:203774
+[  193678ms] [LOG]     at ConsultationCompoModel.dispose$0 (https://admin-test.noscura.net/main.dart.js:620230:10) @ https://admin-test.noscura.net/main.dart.js:203774
+[  193678ms] [LOG]     at ServiceDetailsIPModel.dispose$0 (https://admin-test.noscura.net/main.dart.js:1025312:10) @ https://admin-test.noscura.net/main.dart.js:203774
+[  193678ms] [LOG]     at _ServiceDetailsIPWidgetState.dispose$0 (https://admin-test.noscura.net/main.dart.js:1025446:10) @ https://admin-test.noscura.net/main.dart.js:203774
+[  193678ms] [LOG]     at StatefulElement.unmount$0 (https://admin-test.noscura.net/main.dart.js:381747:31) @ https://admin-test.noscura.net/main.dart.js:203774
+[  193678ms] [LOG]     at Object._InactiveElements__unmount (https://admin-test.noscura.net/main.dart.js:58521:15) @ https://admin-test.noscura.net/main.dart.js:203774
+[  193678ms] [LOG]     at _InactiveElements__unmount_closure.call$1 (https://admin-test.noscura.net/main.dart.js:380841:9) @ https://admin-test.noscura.net/main.dart.js:203774
+[  193678ms] [LOG]     at SingleChildRenderObjectElement.visitChildren$1 (https://admin-test.noscura.net/main.dart.js:381947:17) @ https://admin-test.noscura.net/main.dart.js:203774
+[  193678ms] [LOG]     at Object._InactiveElements__unmount (https://admin-test.noscura.net/main.dart.js:58520:15) @ https://admin-test.noscura.net/main.dart.js:203774

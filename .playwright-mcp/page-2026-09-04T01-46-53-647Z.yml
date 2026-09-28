@@ -1,0 +1,134 @@
+- generic [ref=f4e5]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - dialog:
+            - group:
+              - generic [ref=f4e264]: Book Appointments
+              - generic [ref=f4e265]: Schedule a consultation with our healthcare professionals
+              - button [ref=f4e266]
+              - generic [ref=f4e267]: Appointment Mode*
+              - button [ref=f4e268]:
+                - group "Offline" [ref=f4e269]
+              - generic [ref=f4e270]: Centre*
+              - button [ref=f4e271]:
+                - group "Narayana hospital" [ref=f4e272]
+              - generic [ref=f4e273]: Department*
+              - button [ref=f4e274]:
+                - group "General Medicine" [ref=f4e275]
+              - generic [ref=f4e276]: Doctor
+              - button [ref=f4e277]:
+                - group "Kishan D" [ref=f4e278]
+              - generic [ref=f4e279]: Any Symptoms
+              - 'textbox "e.g.: Feeling very tired, weak, or low energy." [active] [ref=f4e281]'
+              - generic [ref=f4e282]: Any Allergies
+              - textbox [ref=f4e284]
+              - generic [ref=f4e285]: September 2026
+              - button [ref=f4e286]
+              - button [ref=f4e287]
+              - button [ref=f4e288]
+              - generic:
+                - generic:
+                  - generic:
+                    - table:
+                      - row [ref=f4e289]
+                      - row "Sunday, August 30, 2026 Monday, August 31, 2026 Tuesday, September 1, 2026 Wednesday, September 2, 2026 Thursday, September 3, 2026 Friday, September 4, 2026 Saturday, September 5, 2026":
+                        - cell "Sunday, August 30, 2026":
+                          - button "Sunday, August 30, 2026" [ref=f4e290]
+                        - cell "Monday, August 31, 2026":
+                          - button "Monday, August 31, 2026" [ref=f4e291]
+                        - cell "Tuesday, September 1, 2026":
+                          - button "Tuesday, September 1, 2026" [ref=f4e292]
+                        - cell "Wednesday, September 2, 2026":
+                          - button "Wednesday, September 2, 2026" [ref=f4e293]
+                        - cell "Thursday, September 3, 2026":
+                          - button "Thursday, September 3, 2026" [ref=f4e294]
+                        - cell "Friday, September 4, 2026":
+                          - button "Friday, September 4, 2026" [ref=f4e295]
+                        - cell "Saturday, September 5, 2026":
+                          - button "Saturday, September 5, 2026" [ref=f4e296]
+                      - row "Sunday, September 6, 2026 Monday, September 7, 2026 Tuesday, September 8, 2026 Wednesday, September 9, 2026 Thursday, September 10, 2026 Friday, September 11, 2026 Saturday, September 12, 2026":
+                        - cell "Sunday, September 6, 2026":
+                          - button "Sunday, September 6, 2026" [ref=f4e297]
+                        - cell "Monday, September 7, 2026":
+                          - button "Monday, September 7, 2026" [ref=f4e298]
+                        - cell "Tuesday, September 8, 2026":
+                          - button "Tuesday, September 8, 2026" [ref=f4e299]
+                        - cell "Wednesday, September 9, 2026":
+                          - button "Wednesday, September 9, 2026" [ref=f4e300]
+                        - cell "Thursday, September 10, 2026":
+                          - button "Thursday, September 10, 2026" [ref=f4e301]
+                        - cell "Friday, September 11, 2026":
+                          - button "Friday, September 11, 2026" [ref=f4e302]
+                        - cell "Saturday, September 12, 2026":
+                          - button "Saturday, September 12, 2026" [ref=f4e303]
+                      - row "Sunday, September 13, 2026 Monday, September 14, 2026 Tuesday, September 15, 2026 Wednesday, September 16, 2026 Thursday, September 17, 2026 Friday, September 18, 2026 Saturday, September 19, 2026":
+                        - cell "Sunday, September 13, 2026":
+                          - button "Sunday, September 13, 2026" [ref=f4e304]
+                        - cell "Monday, September 14, 2026":
+                          - button "Monday, September 14, 2026" [ref=f4e305]
+                        - cell "Tuesday, September 15, 2026":
+                          - button "Tuesday, September 15, 2026" [ref=f4e306]
+                        - cell "Wednesday, September 16, 2026":
+                          - button "Wednesday, September 16, 2026" [ref=f4e307]
+                        - cell "Thursday, September 17, 2026":
+                          - button "Thursday, September 17, 2026" [ref=f4e308]
+                        - cell "Friday, September 18, 2026":
+                          - button "Friday, September 18, 2026" [ref=f4e309]
+                        - cell "Saturday, September 19, 2026":
+                          - button "Saturday, September 19, 2026" [ref=f4e310]
+                      - row "Sunday, September 20, 2026 Monday, September 21, 2026 Tuesday, September 22, 2026 Wednesday, September 23, 2026 Thursday, September 24, 2026 Friday, September 25, 2026 Saturday, September 26, 2026":
+                        - cell "Sunday, September 20, 2026":
+                          - button "Sunday, September 20, 2026" [ref=f4e311]
+                        - cell "Monday, September 21, 2026":
+                          - button "Monday, September 21, 2026" [ref=f4e312]
+                        - cell "Tuesday, September 22, 2026":
+                          - button "Tuesday, September 22, 2026" [ref=f4e313]
+                        - cell "Wednesday, September 23, 2026":
+                          - button "Wednesday, September 23, 2026" [ref=f4e314]
+                        - cell "Thursday, September 24, 2026":
+                          - button "Thursday, September 24, 2026" [ref=f4e315]
+                        - cell "Friday, September 25, 2026":
+                          - button "Friday, September 25, 2026" [ref=f4e316]
+                        - cell "Saturday, September 26, 2026":
+                          - button "Saturday, September 26, 2026" [ref=f4e317]
+                      - row "Sunday, September 27, 2026 Monday, September 28, 2026 Tuesday, September 29, 2026 Wednesday, September 30, 2026 Thursday, October 1, 2026 Friday, October 2, 2026 Saturday, October 3, 2026":
+                        - cell "Sunday, September 27, 2026":
+                          - button "Sunday, September 27, 2026" [ref=f4e318]
+                        - cell "Monday, September 28, 2026":
+                          - button "Monday, September 28, 2026" [ref=f4e319]
+                        - cell "Tuesday, September 29, 2026":
+                          - button "Tuesday, September 29, 2026" [ref=f4e320]
+                        - cell "Wednesday, September 30, 2026":
+                          - button "Wednesday, September 30, 2026" [ref=f4e321]
+                        - cell "Thursday, October 1, 2026":
+                          - button "Thursday, October 1, 2026" [ref=f4e322]
+                        - cell "Friday, October 2, 2026":
+                          - button "Friday, October 2, 2026" [ref=f4e323]
+                        - cell "Saturday, October 3, 2026":
+                          - button "Saturday, October 3, 2026" [ref=f4e324]
+              - generic:
+                - group:
+                  - button "1:00 PM" [ref=f4e325]
+                  - button "1:30 PM" [ref=f4e326]
+                  - button "2:00 PM" [ref=f4e327]
+                  - button "2:30 PM" [ref=f4e328]
+                  - button "3:00 PM" [ref=f4e329]
+                  - button "3:30 PM" [ref=f4e330]
+                  - button "4:00 PM" [ref=f4e331]
+                  - button "4:30 PM" [ref=f4e332]
+                  - button "5:00 PM" [ref=f4e333]
+                  - button "5:30 PM" [ref=f4e334]
+                  - button "6:00 PM" [ref=f4e335]
+                  - button "6:30 PM" [ref=f4e336]
+                  - button "7:00 PM" [ref=f4e337]
+                  - button "7:30 PM" [ref=f4e338]
+                  - button "8:00 PM" [ref=f4e339]
+                  - button "8:30 PM" [ref=f4e340]
+                  - button "9:00 PM" [ref=f4e341]
+                  - button "9:30 PM" [ref=f4e342]
+                  - button "10:00 PM" [ref=f4e343]
+                  - button "10:30 PM" [ref=f4e344]
+                  - button "11:00 PM" [ref=f4e345]
+                  - button "11:30 PM" [ref=f4e346]

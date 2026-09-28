@@ -1,0 +1,56 @@
+- generic [ref=f7e5] [cursor=pointer]:
+  - generic:
+    - generic:
+      - group "Details":
+        - group "To make healthcare accessible to all" [ref=f7e237]:
+          - button [ref=f7e238]
+          - button "Narayana hospital" [ref=f7e239]
+          - group:
+            - generic [ref=f7e241]: Brad Pitt
+            - generic [ref=f7e242]: 20Y 2M
+            - generic [ref=f7e243]: "UHID : NC1009"
+            - generic [ref=f7e244]: Male
+            - generic [ref=f7e245]: Bed/Room
+            - generic [ref=f7e246]: AC - 2
+            - generic [ref=f7e247]: Day
+            - generic [ref=f7e248]: "1"
+            - generic [ref=f7e249]: Adm. Ref
+            - generic [ref=f7e250]: IP1789007339
+            - generic [ref=f7e251]: Adm. Date
+            - generic [ref=f7e252]: 10/9/2026, 7:58 AM
+            - generic [ref=f7e253]: Consultanat
+            - generic [ref=f7e254]: Dr.Kishan D
+            - generic [ref=f7e255]: General Medicine
+            - generic [ref=f7e256]: NA
+            - generic [ref=f7e257]: Diagnosis
+            - generic [ref=f7e258]: Allergies
+            - generic [ref=f7e259]: need to find
+            - generic [ref=f7e260]: Code Status
+            - generic [ref=f7e261]: NA
+          - group:
+            - button "Task" [ref=f7e262]
+            - button "Nurse's Note" [ref=f7e263]
+            - button "Doctor's Note" [ref=f7e264]
+            - button "Treatment Plan" [ref=f7e265]
+            - button "IP Records" [ref=f7e266]
+            - button "Diet Plan" [ref=f7e267]
+            - button "Billing" [ref=f7e268]
+            - button "Discharge" [active] [ref=f7e269]
+          - group:
+            - group:
+              - button [ref=f7e398]
+              - button "Add Consultant" [ref=f7e399]
+            - button [ref=f7e667]
+            - generic [ref=f7e668]: Date of Admission
+            - generic [ref=f7e669]: 10/9/2026 , 7:58 AM
+            - button [ref=f7e670]
+            - generic [ref=f7e671]: Date of Discharge
+            - generic [ref=f7e672]: 10/9/2026 , 8:06 AM
+            - generic [ref=f7e673]: "0"
+            - generic [ref=f7e674]: Pending Amount
+            - button "Generate AI Summary" [ref=f7e675]
+            - group:
+              - generic [ref=f7e676]: Discharge Patient
+              - button "Discharge" [ref=f7e677]
+              - generic [ref=f7e679]: Patient billing pending.
+              - button "Print Discharge Summary" [ref=f7e680]

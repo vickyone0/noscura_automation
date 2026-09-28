@@ -1,0 +1,92 @@
+- group "6282387569 admin@noscura.in To make healthcare accessible to all" [ref=f4e12] [cursor=pointer]:
+  - button [ref=f4e13]
+  - button [ref=f4e14]
+  - button [ref=f4e15]:
+    - group "Narayana hospital" [ref=f4e16]
+  - button "Admin" [ref=f4e17]
+  - button "Outpatient" [ref=f4e18]
+  - button "Laboratory" [active] [ref=f4e19]
+  - button "Pharmacy" [ref=f4e20]
+  - button "Inpatient" [ref=f4e21]
+  - button "Home Care" [ref=f4e22]
+  - group:
+    - button "Dashboard" [ref=f4e134]
+    - button "Catalog" [ref=f4e135]
+    - button "Transactions" [ref=f4e136]
+    - button "Settings" [ref=f4e137]
+    - button "Inventory" [ref=f4e138]
+    - button "Logout" [ref=f4e139]
+  - group:
+    - group:
+      - generic [ref=f4e140]: Today's Tasks
+      - generic [ref=f4e141]: Completed Tasks
+      - generic [ref=f4e142]: Pending Tasks
+      - generic [ref=f4e143]: Revenue
+      - generic [ref=f4e144]: "3"
+      - generic [ref=f4e145]: "0"
+      - generic [ref=f4e146]: "3"
+      - generic [ref=f4e147]: "750"
+      - group:
+        - generic [ref=f4e148]: Patient Search
+        - textbox "Enter the patient's name or phone number." [ref=f4e150]
+        - button [ref=f4e151]
+        - button "New Patient" [ref=f4e152]
+      - generic [ref=f4e153]: List of Tasks
+      - textbox "Search tasks by Transaction ID, Contact number or Patient name." [ref=f4e155]
+      - button [ref=f4e156]
+      - group:
+        - table:
+          - row "Patinet Name Date & Time Mob. No Transaction ID Origin Action":
+            - cell:
+              - button [ref=f4e157]
+            - cell "Patinet Name"
+            - cell "Date & Time"
+            - cell "Mob. No"
+            - cell "Transaction ID"
+            - cell "Origin"
+            - cell "Action"
+      - group:
+        - group:
+          - table:
+            - row "Brad Pitt 7/9/2026,8:08 AM +918590393383 LS1788748707 Lab":
+              - cell:
+                - button [ref=f4e164]
+              - cell "Brad Pitt"
+              - cell "7/9/2026,8:08 AM"
+              - cell "+918590393383"
+              - cell "LS1788748707"
+              - cell "Lab"
+              - cell:
+                - button [ref=f4e170]
+                - button [ref=f4e171]
+            - row "Brad Pitt 7/9/2026,8:30 AM +918590393383 LS1788750013 Lab":
+              - cell:
+                - button [ref=f4e172]
+              - cell "Brad Pitt"
+              - cell "7/9/2026,8:30 AM"
+              - cell "+918590393383"
+              - cell "LS1788750013"
+              - cell "Lab"
+              - cell:
+                - button [ref=f4e178]
+                - button [ref=f4e179]
+            - row "Brad Pitt 7/9/2026,8:34 AM +918590393383 LS1788750278 Lab":
+              - cell:
+                - button [ref=f4e180]
+              - cell "Brad Pitt"
+              - cell "7/9/2026,8:34 AM"
+              - cell "+918590393383"
+              - cell "LS1788750278"
+              - cell "Lab"
+              - cell:
+                - button [ref=f4e186]
+                - button [ref=f4e187]
+      - group:
+        - generic [ref=f4e188]: "Rows per page:"
+        - button "5" [ref=f4e189]
+        - generic [ref=f4e190]: 1–3 of 3
+        - button "First page" [disabled] [ref=f4e191]
+        - button "Previous page" [disabled] [ref=f4e192]
+        - button "Next page" [disabled] [ref=f4e193]
+        - button "Last page" [disabled] [ref=f4e194]
+  - button "0" [ref=f4e133]

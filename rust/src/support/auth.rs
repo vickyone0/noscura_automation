@@ -1,9 +1,9 @@
 use crate::support::config;
 use crate::support::flutter::{click_center, enable_flutter_accessibility, type_into};
-use anyhow::{anyhow, Result};
+use anyhow::{Result, anyhow};
+use playwright_rs::expect;
 use playwright_rs::protocol::locator::{AriaRole, GetByRoleOptions, Locator};
 use playwright_rs::protocol::page::Page;
-use playwright_rs::expect;
 use std::time::Duration;
 
 pub struct LoginForm {
@@ -18,7 +18,11 @@ pub async fn open_login_form(page: &Page) -> Result<LoginForm> {
 
     let email_input = page.get_by_role(
         AriaRole::Textbox,
-        Some(GetByRoleOptions::default().name("Enter your email").exact(false)),
+        Some(
+            GetByRoleOptions::default()
+                .name("Enter your email")
+                .exact(false),
+        ),
     );
     let password_input = page.locator("input[type=\"password\"]");
     let submit_button = page.get_by_role(
@@ -26,10 +30,20 @@ pub async fn open_login_form(page: &Page) -> Result<LoginForm> {
         Some(GetByRoleOptions::default().name("Log In").exact(true)),
     );
 
-    expect(email_input.clone()).with_timeout(Duration::from_secs(15)).to_be_visible().await?;
-    expect(password_input.clone()).with_timeout(Duration::from_secs(15)).to_be_visible().await?;
+    expect(email_input.clone())
+        .with_timeout(Duration::from_secs(15))
+        .to_be_visible()
+        .await?;
+    expect(password_input.clone())
+        .with_timeout(Duration::from_secs(15))
+        .to_be_visible()
+        .await?;
 
-    Ok(LoginForm { email_input, password_input, submit_button })
+    Ok(LoginForm {
+        email_input,
+        password_input,
+        submit_button,
+    })
 }
 
 // Against the live site, a submit click occasionally lands a frame before the button is
@@ -62,7 +76,9 @@ pub async fn submit_and_wait_for_navigation(page: &Page, submit_button: &Locator
             return Ok(());
         }
         if attempt == 3 {
-            return Err(anyhow!("Did not navigate away from /login after submitting."));
+            return Err(anyhow!(
+                "Did not navigate away from /login after submitting."
+            ));
         }
     }
     Ok(())

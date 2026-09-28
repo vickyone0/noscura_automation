@@ -1,0 +1,97 @@
+- 'group "To make healthcare accessible to all Offline Appointment Appointment Time: 4/9/2026 on 2:00 PM" [ref=f4e651]':
+  - button [ref=f4e652]
+  - button "Narayana hospital" [ref=f4e653]
+  - group:
+    - generic [ref=f4e655]: Brad Pitt
+    - generic [ref=f4e656]: 20Y 1M
+    - generic [ref=f4e657]: "UHID : NCH000001"
+    - generic [ref=f4e658]: Male
+    - generic [ref=f4e659]: B+
+    - generic [ref=f4e660]: Blood Group
+    - generic [ref=f4e661]: Height / Weight
+    - generic [ref=f4e662]: 160 cm / 68 kg
+    - generic [ref=f4e663]: BMI
+    - generic [ref=f4e664]: "25.9"
+    - generic [ref=f4e665]: BP
+    - generic [ref=f4e666]: 120/80 mmHg
+    - generic [ref=f4e667]: Allergies
+    - generic [ref=f4e668]: Pencillian,pollen
+    - generic [ref=f4e669]: Last Visit
+    - generic [ref=f4e670]: 22/06/2023
+    - button "View History" [ref=f4e671]
+    - button "Contact Care Manager" [ref=f4e672]
+    - generic [ref=f4e674]: Dr.Kishan D
+    - generic [ref=f4e675]: MBBS, MS
+  - button [ref=f4e676]
+  - group "Consultation Room" [ref=f4e677]:
+    - button [ref=f4e678]
+  - group "Health Records New" [ref=f4e679]:
+    - button [ref=f4e680]
+  - group:
+    - generic [ref=f4e681]: Symptoms
+    - textbox [ref=f4e683]
+    - generic [ref=f4e684]: Allergies
+    - textbox [ref=f4e686]
+    - group:
+      - generic [ref=f4e687]: Vitals
+      - button "Edit" [ref=f4e688]
+      - generic [ref=f4e689]: BP
+      - generic [ref=f4e690]: "-/- mmHg"
+      - generic [ref=f4e691]: Pulse
+      - generic [ref=f4e692]: "-/min"
+      - generic [ref=f4e693]: Temp
+      - generic [ref=f4e694]: "- F"
+      - generic [ref=f4e695]: spO2
+      - generic [ref=f4e696]: "- %"
+    - generic [ref=f4e697]: Case Notes
+    - button [ref=f4e698]
+    - button "Template" [ref=f4e699]
+    - textbox "Write case record" [ref=f4e701]
+    - generic [ref=f4e702]: Auto Saved
+    - generic [ref=f4e703]: Timeline
+    - generic:
+      - group:
+        - group "2/9/2026 Prescription":
+          - button "View" [ref=f4e704]
+        - group "2/9/2026 Lab Report":
+          - button "View" [ref=f4e705]
+        - group "2/9/2026 Lab Report":
+          - button "View" [ref=f4e706]
+        - group "2/9/2026 Prescription":
+          - button "View" [ref=f4e707]
+        - group "2/9/2026 Lab Report":
+          - button "View" [ref=f4e708]
+    - group:
+      - button "Template" [ref=f4e709]
+      - button [ref=f4e710]
+      - button [ref=f4e711]
+      - generic [ref=f4e712]: "Date:"
+      - generic [ref=f4e713]: 4/9/2026
+      - generic [ref=f4e714]: Diagnosis
+      - textbox "Enter diagnosis (e.g., Acute gastroenteritis)" [ref=f4e716]
+      - generic [ref=f4e717]: Treatment Plan
+      - textbox "Enter treatment plan" [ref=f4e719]
+      - button "Medications" [ref=f4e720]
+      - button "Investigations" [ref=f4e722]
+      - button "Imaging Orders" [ref=f4e723]
+      - button "Procedures" [ref=f4e724]
+      - generic [ref=f4e725]: Follow-up
+      - generic [ref=f4e726]: Follow-up after
+      - textbox "0" [ref=f4e728]
+      - generic [ref=f4e729]: Days
+      - generic [ref=f4e730]: or Follow-up on
+      - button "Select Date" [ref=f4e731]
+      - textbox "Notes (Optional )" [ref=f4e733]
+      - generic [ref=f4e734]: Prescription Language
+      - button "Select language" [ref=f4e735]
+      - generic [ref=f4e736]: Print Prescription
+      - group "Yes" [ref=f4e737]:
+        - radio [ref=f4e738]
+      - group "No" [ref=f4e739]:
+        - radio [checked] [ref=f4e740]
+      - button "Save" [ref=f4e741]
+      - button "Cancel" [ref=f4e742]
+  - button "Reschedule" [ref=f4e743]
+  - button "Cancel Appointment" [ref=f4e744]
+  - button "Pause Consultation" [ref=f4e745]
+  - button "Finish Appointment" [ref=f4e746]

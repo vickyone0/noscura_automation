@@ -1,0 +1,122 @@
+- generic [ref=f24e7] [cursor=pointer]:
+  - iframe [ref=f24e4]:
+    - generic [ref=f25e2]:
+      - generic [ref=f25e3]: ERROR for site owner:Invalid domain for site key
+      - generic [ref=f25e7]: reCAPTCHA
+  - group "To make healthcare accessible to all" [ref=f24e12]:
+    - button [ref=f24e13]
+    - button "Narayana hospital" [ref=f24e14]
+    - group:
+      - generic [ref=f24e16]: Brad Pitt
+      - generic [ref=f24e17]: 20Y 2M
+      - generic [ref=f24e18]: "UHID : NC1009"
+      - generic [ref=f24e19]: Male
+      - generic [ref=f24e20]: Bed/Room
+      - generic [ref=f24e21]: WARD-F - 3 - BED3
+      - generic [ref=f24e22]: Day
+      - generic [ref=f24e23]: "1"
+      - generic [ref=f24e24]: Adm. Ref
+      - generic [ref=f24e25]: IP1789065614
+      - generic [ref=f24e26]: Adm. Date
+      - generic [ref=f24e27]: 11/9/2026, 12:10 AM
+      - generic [ref=f24e28]: Consultanat
+      - generic [ref=f24e29]: Dr.Kishan D
+      - generic [ref=f24e30]: General Medicine
+      - generic [ref=f24e31]: NA
+      - generic [ref=f24e32]: Diagnosis
+      - generic [ref=f24e33]: Allergies
+      - generic [ref=f24e34]: need to find
+      - generic [ref=f24e35]: Code Status
+      - generic [ref=f24e36]: NA
+    - group:
+      - button "Task" [ref=f24e37]
+      - button "Nurse's Note" [ref=f24e38]
+      - button "Doctor's Note" [ref=f24e39]
+      - button "Treatment Plan" [ref=f24e40]
+      - button "IP Records" [ref=f24e41]
+      - button "Diet Plan" [ref=f24e42]
+      - button "Billing" [active] [ref=f24e43]
+      - button "Discharge" [ref=f24e44]
+    - group:
+      - group:
+        - button [ref=f24e70]
+        - button "Add Consultant" [ref=f24e46]
+      - group:
+        - button "Billing" [ref=f24e71]
+        - button "Payment" [ref=f24e72]
+        - button "Estimate Bill" [ref=f24e73]
+        - button "Final Bill" [ref=f24e74]
+        - group:
+          - generic [ref=f24e75]: Add Items to Bill
+          - generic [ref=f24e76]: "Advance Paid:"
+          - generic [ref=f24e77]: Rs.
+          - generic [ref=f24e78]: "500"
+          - generic [ref=f24e79]: Item Name
+          - generic [ref=f24e80]: "Subtotal (Before Discount):"
+          - generic [ref=f24e81]: Rs.
+          - generic [ref=f24e82]: 5,000
+          - textbox "Find the item" [ref=f24e84]
+          - generic [ref=f24e85]: Net Amount Payable (After Discount)
+          - generic [ref=f24e86]: Rs.
+          - generic [ref=f24e87]: 4,500
+          - generic [ref=f24e88]: Quantity
+          - textbox "00" [ref=f24e90]
+          - generic [ref=f24e91]: Amount (Per Qty)
+          - textbox "00" [ref=f24e93]
+          - generic [ref=f24e94]: Total Amount
+          - textbox "00" [ref=f24e96]
+          - button "Add" [ref=f24e97]
+          - generic:
+            - group:
+              - group "DOCTOR CONSULTATION FEES Quantity Unit Price Amount 500 Billed Amount 500":
+                - button [ref=f24e98]
+                - button [ref=f24e99]
+                - textbox [ref=f24e101]
+                - textbox [ref=f24e103]
+              - group "DOCTOR CONSULTATION FEES Quantity Unit Price Amount 500 Billed Amount 500":
+                - button [ref=f24e104]
+                - button [ref=f24e105]
+                - textbox [ref=f24e107]
+                - textbox [ref=f24e109]
+              - group "DOCTOR CONSULTATION FEES Quantity Unit Price Amount 500 Billed Amount 500":
+                - button [ref=f24e110]
+                - button [ref=f24e111]
+                - textbox [ref=f24e113]
+                - textbox [ref=f24e115]
+              - group "DOCTOR CONSULTATION FEES Quantity Unit Price Amount 500 Billed Amount 500":
+                - button [ref=f24e116]
+                - button [ref=f24e117]
+                - textbox [ref=f24e119]
+                - textbox [ref=f24e121]
+              - group "DOCTOR CONSULTATION FEES Quantity Unit Price Amount 500 Billed Amount 500":
+                - button [ref=f24e122]
+                - button [ref=f24e123]
+                - textbox [ref=f24e125]
+                - textbox [ref=f24e127]
+              - group "DOCTOR CONSULTATION FEES Quantity Unit Price Amount 500 Billed Amount 500":
+                - button [ref=f24e128]
+                - button [ref=f24e129]
+                - textbox [ref=f24e131]
+                - textbox [ref=f24e133]
+              - group "DOCTOR CONSULTATION FEES Quantity Unit Price Amount 500 Billed Amount 500":
+                - button [ref=f24e134]
+                - button [ref=f24e135]
+                - textbox [ref=f24e137]
+                - textbox [ref=f24e139]
+              - group "DOCTOR CONSULTATION FEES Quantity Unit Price Amount 500 Billed Amount 500":
+                - button [ref=f24e140]
+                - button [ref=f24e141]
+                - textbox [ref=f24e143]
+                - textbox [ref=f24e145]
+              - group "DOCTOR CONSULTATION FEES Quantity Unit Price Amount 500 Billed Amount 500":
+                - button [ref=f24e146]
+                - button [ref=f24e147]
+                - textbox [ref=f24e149]
+                - textbox [ref=f24e151]
+          - generic [ref=f24e152]: Room Charges
+          - textbox [ref=f24e154]
+          - generic [ref=f24e155]: "500"
+          - generic [ref=f24e156]: "500"
+          - button [ref=f24e157]
+          - generic [ref=f24e158]: "500"
+          - button "Print Summary" [ref=f24e159]

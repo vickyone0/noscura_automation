@@ -1,7 +1,7 @@
-use anyhow::{anyhow, Result};
+use anyhow::{Result, anyhow};
+use playwright_rs::expect;
 use playwright_rs::protocol::locator::{AriaRole, BoundingBox, GetByRoleOptions, Locator};
 use playwright_rs::protocol::page::Page;
-use playwright_rs::expect;
 use regex::Regex;
 use std::time::Duration;
 
@@ -47,7 +47,9 @@ pub async fn bounding_box_when_stable(locator: &Locator) -> Result<BoundingBox> 
             }
         }
         if !appeared {
-            last_err = Some(anyhow!("Element never had a nonzero bounding box (not visible)."));
+            last_err = Some(anyhow!(
+                "Element never had a nonzero bounding box (not visible)."
+            ));
             continue;
         }
         // A "visible" element can still sit below the fold on a page taller than the viewport --
@@ -55,7 +57,9 @@ pub async fn bounding_box_when_stable(locator: &Locator) -> Result<BoundingBox> 
         // center coordinates lands nowhere and is silently a no-op. Scroll it into view first.
         // This call can also, confirmed live, hang indefinitely rather than error -- a plain
         // Err retry never fires on a genuine stall, so wrap it in its own timeout too.
-        match tokio::time::timeout(Duration::from_secs(5), locator.scroll_into_view_if_needed()).await {
+        match tokio::time::timeout(Duration::from_secs(5), locator.scroll_into_view_if_needed())
+            .await
+        {
             Ok(Ok(())) => {
                 last_err = None;
                 break;
@@ -132,13 +136,19 @@ pub async fn type_into_verified(page: &Page, locator: &Locator, text: &str) -> R
             tokio::time::sleep(Duration::from_millis(150)).await;
         }
     }
-    Err(anyhow!("Typed \"{text}\" but the field's value never matched after 3 attempts."))
+    Err(anyhow!(
+        "Typed \"{text}\" but the field's value never matched after 3 attempts."
+    ))
 }
 
 pub async fn enable_flutter_accessibility(page: &Page) -> Result<()> {
     let toggle = page.get_by_role(
         AriaRole::Button,
-        Some(GetByRoleOptions::default().name("Enable accessibility").exact(false)),
+        Some(
+            GetByRoleOptions::default()
+                .name("Enable accessibility")
+                .exact(false),
+        ),
     );
     let visible = expect(toggle.clone())
         .with_timeout(Duration::from_secs(15))
@@ -166,7 +176,17 @@ pub async fn first_matching(candidates: &Locator, pattern: &Regex) -> Result<Opt
     // entire scan (count + every item) as one unit; a scan that doesn't finish in time is
     // treated as "no match found this pass" rather than an error, so a polling caller just
     // retries on its next iteration instead of the whole call failing outright.
-    let scan: Result<Option<Locator>> = tokio::time::timeout(Duration::from_secs(8), async {
+    //
+    // Confirmed live: 8s was too tight against a busy page -- a reused test patient's
+    // appointment (medicines, lab tests, timeline entries, an "AI" summary section all added up
+    // over the course of one consultation flow) grew `candidates` large enough that not even one
+    // pass finished within 8s, so a caller polling this in a loop (e.g. text_matching_within)
+    // could spin until its own much longer outer deadline without ever completing a single real
+    // scan -- indistinguishable from "text genuinely never appeared" even though a debug
+    // screenshot confirmed it was on screen the whole time. Callers already budget generously
+    // for their overall wait (30-40s is typical), so widening this per-pass allowance only costs
+    // a slower failure mode on a page that's actually missing the target, not correctness.
+    let scan: Result<Option<Locator>> = tokio::time::timeout(Duration::from_secs(25), async {
         let count = candidates.count().await?;
         for i in 0..count as i32 {
             let item = candidates.nth(i);
@@ -192,7 +212,10 @@ pub async fn first_matching(candidates: &Locator, pattern: &Regex) -> Result<Opt
                 if name.is_empty() {
                     if let Ok(snapshot) = item.aria_snapshot(None).await {
                         let quoted = Regex::new(r#""([^"]*)""#).unwrap();
-                        if quoted.captures_iter(&snapshot).any(|c| pattern.is_match(&c[1])) {
+                        if quoted
+                            .captures_iter(&snapshot)
+                            .any(|c| pattern.is_match(&c[1]))
+                        {
                             return true;
                         }
                     }
@@ -224,7 +247,11 @@ pub async fn button_matching(page: &Page, pattern: &Regex) -> Result<Locator> {
 /// enough here -- the text this looks for (an error toast, a validation message) often
 /// hasn't rendered yet right after the action that triggers it, so this polls for up to
 /// `timeout` rather than checking once and giving up.
-pub async fn text_matching_any(page: &Page, candidates: &[&str], timeout: Duration) -> Result<Locator> {
+pub async fn text_matching_any(
+    page: &Page,
+    candidates: &[&str],
+    timeout: Duration,
+) -> Result<Locator> {
     let deadline = tokio::time::Instant::now() + timeout;
     loop {
         for candidate in candidates {
@@ -238,7 +265,9 @@ pub async fn text_matching_any(page: &Page, candidates: &[&str], timeout: Durati
             }
         }
         if tokio::time::Instant::now() >= deadline {
-            return Err(anyhow!("Could not find text matching any of {candidates:?} within {timeout:?}."));
+            return Err(anyhow!(
+                "Could not find text matching any of {candidates:?} within {timeout:?}."
+            ));
         }
         tokio::time::sleep(Duration::from_millis(200)).await;
     }
@@ -279,14 +308,20 @@ pub async fn text_matching(page: &Page, pattern: &Regex) -> Result<Locator> {
     text_matching_within(page, pattern, Duration::from_secs(10)).await
 }
 
-pub async fn text_matching_within(page: &Page, pattern: &Regex, timeout: Duration) -> Result<Locator> {
+pub async fn text_matching_within(
+    page: &Page,
+    pattern: &Regex,
+    timeout: Duration,
+) -> Result<Locator> {
     let deadline = tokio::time::Instant::now() + timeout;
     loop {
         if let Some(found) = first_matching(&all_text(page), pattern).await? {
             return Ok(found);
         }
         if tokio::time::Instant::now() >= deadline {
-            return Err(anyhow!("Could not find text matching {pattern} within {timeout:?}."));
+            return Err(anyhow!(
+                "Could not find text matching {pattern} within {timeout:?}."
+            ));
         }
         tokio::time::sleep(Duration::from_millis(200)).await;
     }
@@ -306,16 +341,22 @@ pub async fn textbox_near_label(page: &Page, label_pattern: &Regex) -> Result<Lo
 // both have an "Instructions" field) and the caller has already disambiguated which one via
 // some other means (e.g. text_below anchored to a nearby unique landmark).
 pub async fn textbox_near_locator(page: &Page, label: &Locator) -> Result<Locator> {
-    let label_box = label.bounding_box().await?.ok_or_else(|| anyhow!("Could not read a bounding box for the label."))?;
+    let label_box = label
+        .bounding_box()
+        .await?
+        .ok_or_else(|| anyhow!("Could not read a bounding box for the label."))?;
 
     let textboxes = page.get_by_role(AriaRole::Textbox, None);
     let count = textboxes.count().await?;
     let mut best: Option<(i32, f64)> = None;
     for i in 0..count as i32 {
-        let box_ = match tokio::time::timeout(Duration::from_millis(800), textboxes.nth(i).bounding_box()).await {
-            Ok(Ok(Some(b))) => b,
-            _ => continue,
-        };
+        let box_ =
+            match tokio::time::timeout(Duration::from_millis(800), textboxes.nth(i).bounding_box())
+                .await
+            {
+                Ok(Ok(Some(b))) => b,
+                _ => continue,
+            };
         let vertical_gap = box_.y - label_box.y;
         if !(0.0..=120.0).contains(&vertical_gap) {
             continue; // must sit just below the label
@@ -328,14 +369,20 @@ pub async fn textbox_near_locator(page: &Page, label: &Locator) -> Result<Locato
             best = Some((i, distance));
         }
     }
-    let (index, _) = best.ok_or_else(|| anyhow!("Could not find an input near the given label."))?;
+    let (index, _) =
+        best.ok_or_else(|| anyhow!("Could not find an input near the given label."))?;
     Ok(textboxes.nth(index))
 }
 
 // `getByText(pattern).first()` picks whichever DOM-order match comes first -- fine when a
 // pattern is unique on the page, wrong once it isn't. Same "nearest below an anchor"
 // approach as textbox_near_label, generalized to any text pattern.
-pub async fn text_below(page: &Page, anchor: &Locator, pattern: &Regex, max_gap: f64) -> Result<Locator> {
+pub async fn text_below(
+    page: &Page,
+    anchor: &Locator,
+    pattern: &Regex,
+    max_gap: f64,
+) -> Result<Locator> {
     // Confirmed live: an anchor that was on-screen when the caller captured it can have
     // scrolled out of view by the time this runs (e.g. after filling in fields further up the
     // same form) -- bounding_box() then returns None since the element isn't currently
@@ -358,7 +405,9 @@ pub async fn text_below(page: &Page, anchor: &Locator, pattern: &Regex, max_gap:
         if !pattern.is_match(&name) {
             continue;
         }
-        let Some(box_) = item.bounding_box().await? else { continue };
+        let Some(box_) = item.bounding_box().await? else {
+            continue;
+        };
         let gap = box_.y - anchor_box.y;
         if !(0.0..=max_gap).contains(&gap) {
             continue;
@@ -367,7 +416,9 @@ pub async fn text_below(page: &Page, anchor: &Locator, pattern: &Regex, max_gap:
             best = Some((i, gap));
         }
     }
-    let (index, _) = best.ok_or_else(|| anyhow!("Could not find text matching {pattern} below the anchor element."))?;
+    let (index, _) = best.ok_or_else(|| {
+        anyhow!("Could not find text matching {pattern} below the anchor element.")
+    })?;
     Ok(candidates.nth(index))
 }
 
@@ -379,7 +430,9 @@ pub async fn button_right_of(page: &Page, anchor_box: &BoundingBox) -> Result<Lo
     let count = buttons.count().await?;
     let mut best: Option<(i32, f64)> = None;
     for i in 0..count as i32 {
-        let Some(box_) = buttons.nth(i).bounding_box().await? else { continue };
+        let Some(box_) = buttons.nth(i).bounding_box().await? else {
+            continue;
+        };
         let vertical_gap = (box_.y - anchor_box.y).abs();
         if vertical_gap > 40.0 {
             continue; // same row only
@@ -392,7 +445,8 @@ pub async fn button_right_of(page: &Page, anchor_box: &BoundingBox) -> Result<Lo
             best = Some((i, distance));
         }
     }
-    let (index, _) = best.ok_or_else(|| anyhow!("Could not find a button to the right of the anchor element."))?;
+    let (index, _) =
+        best.ok_or_else(|| anyhow!("Could not find a button to the right of the anchor element."))?;
     Ok(buttons.nth(index))
 }
 
@@ -419,7 +473,9 @@ pub async fn dropdown_near_label(page: &Page, label_pattern: &Regex) -> Result<L
         if !please_select.is_match(&name) {
             continue;
         }
-        let Some(box_) = item.bounding_box().await? else { continue };
+        let Some(box_) = item.bounding_box().await? else {
+            continue;
+        };
         let vertical_gap = box_.y - label_box.y;
         if !(0.0..=100.0).contains(&vertical_gap) {
             continue;
@@ -435,7 +491,9 @@ pub async fn dropdown_near_label(page: &Page, label_pattern: &Regex) -> Result<L
             best = Some((i, distance));
         }
     }
-    let (index, _) = best.ok_or_else(|| anyhow!("Could not find a dropdown near a label matching {label_pattern}."))?;
+    let (index, _) = best.ok_or_else(|| {
+        anyhow!("Could not find a dropdown near a label matching {label_pattern}.")
+    })?;
     Ok(dropdowns.nth(index))
 }
 
@@ -445,7 +503,11 @@ pub async fn dropdown_near_label(page: &Page, label_pattern: &Regex) -> Result<L
 // name, never plain text. Opening the overlay can also silently fail to render on the first
 // click with no visible difference from normal render latency, so this waits generously for
 // the option rather than retrying the click itself.
-pub async fn select_dropdown_option(page: &Page, dropdown: &Locator, option_pattern: &Regex) -> Result<()> {
+pub async fn select_dropdown_option(
+    page: &Page,
+    dropdown: &Locator,
+    option_pattern: &Regex,
+) -> Result<()> {
     click_center(page, dropdown).await?;
     let deadline = tokio::time::Instant::now() + Duration::from_secs(8);
     loop {
@@ -457,7 +519,9 @@ pub async fn select_dropdown_option(page: &Page, dropdown: &Locator, option_patt
             }
         }
         if tokio::time::Instant::now() >= deadline {
-            return Err(anyhow!("Dropdown option matching {option_pattern} never appeared."));
+            return Err(anyhow!(
+                "Dropdown option matching {option_pattern} never appeared."
+            ));
         }
         tokio::time::sleep(Duration::from_millis(200)).await;
     }
@@ -479,8 +543,11 @@ pub async fn select_first_dropdown_option(page: &Page, dropdown: &Locator) -> Re
         let count = buttons.count().await?;
         let mut best: Option<(i32, f64)> = None;
         for i in 0..count as i32 {
-            let Some(box_) = buttons.nth(i).bounding_box().await? else { continue };
-            if box_.x < dropdown_box.x - 10.0 || box_.x > dropdown_box.x + dropdown_box.width + 10.0 {
+            let Some(box_) = buttons.nth(i).bounding_box().await? else {
+                continue;
+            };
+            if box_.x < dropdown_box.x - 10.0 || box_.x > dropdown_box.x + dropdown_box.width + 10.0
+            {
                 continue;
             }
             if box_.y < dropdown_box.y || box_.y > dropdown_box.y + 300.0 {

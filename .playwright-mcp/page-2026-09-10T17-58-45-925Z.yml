@@ -1,0 +1,11 @@
+- generic [active] [ref=e5]:
+  - generic:
+    - generic:
+      - generic:
+        - generic "Dialog":
+          - group "Cancel this service? Are you sure you want to cancel this service and refund the payment? Amount Reason for cancellation:" [ref=e429]:
+            - button [ref=e430]
+            - textbox [ref=e432]
+            - textbox "Please write your comment" [ref=e434]
+            - button "Yes" [ref=e435]
+            - button "No" [ref=e436]

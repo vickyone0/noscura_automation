@@ -1,0 +1,72 @@
+- group "To make healthcare accessible to all" [ref=f24e9] [cursor=pointer]:
+  - button [ref=f24e10]
+  - button "Narayana hospital" [ref=f24e11]
+  - group:
+    - generic [ref=f24e13]: Brad Pitt
+    - generic [ref=f24e14]: 20Y 2M
+    - generic [ref=f24e15]: "UHID : NC1009"
+    - generic [ref=f24e16]: Male
+    - generic [ref=f24e17]: Bed/Room
+    - generic [ref=f24e18]: WARD-F - 3 - BED3
+    - generic [ref=f24e19]: Day
+    - generic [ref=f24e20]: "1"
+    - generic [ref=f24e21]: Adm. Ref
+    - generic [ref=f24e22]: IP1789038351
+    - generic [ref=f24e23]: Adm. Date
+    - generic [ref=f24e24]: 10/9/2026, 4:35 PM
+    - generic [ref=f24e25]: Consultanat
+    - generic [ref=f24e26]: Dr.Kishan D
+    - generic [ref=f24e27]: General Medicine
+    - generic [ref=f24e28]: NA
+    - generic [ref=f24e29]: Diagnosis
+    - generic [ref=f24e30]: Allergies
+    - generic [ref=f24e31]: need to find
+    - generic [ref=f24e32]: Code Status
+    - generic [ref=f24e33]: NA
+  - group:
+    - button "Task" [ref=f24e34]
+    - button "Nurse's Note" [ref=f24e35]
+    - button "Doctor's Note" [ref=f24e36]
+    - button "Treatment Plan" [ref=f24e37]
+    - button "IP Records" [ref=f24e38]
+    - button "Diet Plan" [ref=f24e39]
+    - button "Billing" [ref=f24e40]
+    - button "Discharge" [ref=f24e41]
+  - group:
+    - group:
+      - button [ref=f24e67]
+      - button "Add Consultant" [ref=f24e43]
+    - group:
+      - button "Billing" [ref=f24e68]
+      - button "Payment" [ref=f24e69]
+      - button "Estimate Bill" [ref=f24e70]
+      - button "Final Bill" [ref=f24e71]
+      - group:
+        - generic [ref=f24e72]: Add Items to Bill
+        - generic [ref=f24e73]: "Advance Paid:"
+        - generic [ref=f24e74]: Rs.
+        - generic [ref=f24e75]: "500"
+        - generic [ref=f24e76]: Item Name
+        - generic [ref=f24e77]: "Subtotal (Before Discount):"
+        - generic [ref=f24e78]: Rs.
+        - generic [ref=f24e79]: "0"
+        - textbox [active] [ref=f24e102]: DOCTOR CONSULTATION FEES
+        - generic [ref=f24e82]: "Advance Amount Remaining (After Discount):"
+        - generic [ref=f24e83]: Rs.
+        - generic [ref=f24e84]: "500"
+        - generic:
+          - group:
+            - button "DOCTOR CONSULTATION FEES" [ref=f24e103]
+        - generic [ref=f24e85]: Quantity
+        - textbox "00" [ref=f24e87]
+        - generic [ref=f24e88]: Amount (Per Qty)
+        - textbox "00" [ref=f24e90]
+        - generic [ref=f24e91]: Total Amount
+        - textbox "00" [ref=f24e93]
+        - button "Add" [ref=f24e94]
+        - generic [ref=f24e95]: Room Charges
+        - textbox [ref=f24e97]
+        - generic [ref=f24e98]: "500"
+        - generic [ref=f24e99]: "500"
+        - button [ref=f24e100]
+        - button "Print Summary" [ref=f24e101]

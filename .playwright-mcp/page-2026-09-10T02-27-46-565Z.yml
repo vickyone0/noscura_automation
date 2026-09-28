@@ -1,0 +1,9 @@
+- generic [ref=e5]:
+  - generic:
+    - generic:
+      - generic:
+        - generic "Popup menu":
+          - generic:
+            - group:
+              - button "Economy Block" [ref=e874]
+              - button "1" [ref=e875]

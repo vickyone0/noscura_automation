@@ -1,0 +1,148 @@
+- group "To make healthcare accessible to all" [ref=f19e12] [cursor=pointer]:
+  - button [ref=f19e13]
+  - button [ref=f19e14]:
+    - group "Narayana hospital" [ref=f19e15]
+  - button "Admin" [ref=f19e16]
+  - button "Outpatient" [ref=f19e17]
+  - button "Laboratory" [ref=f19e18]
+  - button "Pharmacy 1 new" [ref=f19e19]
+  - button "Inpatient" [active] [ref=f19e20]
+  - button "Home Care" [ref=f19e21]
+  - group:
+    - generic [ref=f19e122]: Total Admissions
+    - generic [ref=f19e123]: "30"
+    - generic [ref=f19e124]: New Admissions
+    - generic [ref=f19e125]: "1"
+    - button "Bed Occupancy 31.25% 30/96" [ref=f19e126]
+    - generic [ref=f19e127]: N/A
+    - generic [ref=f19e128]: Revenue
+    - generic [ref=f19e129]: Patient Search
+    - textbox "Enter the Patient's name or Phone number." [ref=f19e131]
+    - button [ref=f19e132]
+    - button "New Patient" [ref=f19e133]
+    - generic [ref=f19e134]: Patient List
+    - textbox "Search tasks by Patient name, Admission number or Phone number." [ref=f19e136]
+    - button [ref=f19e137]
+    - group:
+      - table:
+        - row "Patient Name Age Mob. No Admission No Primary Doctor Room/Bed Admission Time Action":
+          - cell "Patient Name"
+          - cell "Age"
+          - cell "Mob. No"
+          - cell "Admission No"
+          - cell "Primary Doctor"
+          - cell "Room/Bed"
+          - cell "Admission Time"
+          - cell "Action"
+    - group:
+      - group:
+        - table:
+          - row "Brad Pitt 20Y 2M 8590393383 IP1789009349 Kishan D WARD-F - 3 - BED3 10/9/2026,8:32 AM":
+            - cell "Brad Pitt"
+            - cell "20Y 2M"
+            - cell "8590393383"
+            - cell "IP1789009349"
+            - cell "Kishan D"
+            - cell "WARD-F - 3 - BED3"
+            - cell "10/9/2026,8:32 AM"
+            - cell:
+              - button [ref=f19e153]
+          - row "Automation Inpatient Vkgxraag 30Y 0M 7892766721 IP1787892808 Kishan D WARD-F - 3 - BED2 28/8/2026,10:23 AM":
+            - cell "Automation Inpatient Vkgxraag"
+            - cell "30Y 0M"
+            - cell "7892766721"
+            - cell "IP1787892808"
+            - cell "Kishan D"
+            - cell "WARD-F - 3 - BED2"
+            - cell "28/8/2026,10:23 AM"
+            - cell:
+              - button [ref=f19e161]
+          - row "Automation Inpatient Zewdvhui 30Y 0M 7889656995 IP1787889698 Kishan D WARD-F - 2 - BED4 28/8/2026,9:31 AM":
+            - cell "Automation Inpatient Zewdvhui"
+            - cell "30Y 0M"
+            - cell "7889656995"
+            - cell "IP1787889698"
+            - cell "Kishan D"
+            - cell "WARD-F - 2 - BED4"
+            - cell "28/8/2026,9:31 AM"
+            - cell:
+              - button [ref=f19e169]
+          - row "Automation Inpatient Uiycxgvb 30Y 0M 7881201264 IP1787881242 Kishan D WARD-F - 2 - BED3 28/8/2026,7:10 AM":
+            - cell "Automation Inpatient Uiycxgvb"
+            - cell "30Y 0M"
+            - cell "7881201264"
+            - cell "IP1787881242"
+            - cell "Kishan D"
+            - cell "WARD-F - 2 - BED3"
+            - cell "28/8/2026,7:10 AM"
+            - cell:
+              - button [ref=f19e177]
+          - row "Automation Inpatient Ndpmysin 30Y 0M 7800915061 IP1787800973 Kishan D WARD-F - 2 - BED2 27/8/2026,8:52 AM":
+            - cell "Automation Inpatient Ndpmysin"
+            - cell "30Y 0M"
+            - cell "7800915061"
+            - cell "IP1787800973"
+            - cell "Kishan D"
+            - cell "WARD-F - 2 - BED2"
+            - cell "27/8/2026,8:52 AM"
+            - cell:
+              - button [ref=f19e185]
+          - row "Automation Inpatient Pxpkxpxj 30Y 0M 7800799830 IP1787800857 Kishan D WARD-F - 2 - BED1 27/8/2026,8:50 AM":
+            - cell "Automation Inpatient Pxpkxpxj"
+            - cell "30Y 0M"
+            - cell "7800799830"
+            - cell "IP1787800857"
+            - cell "Kishan D"
+            - cell "WARD-F - 2 - BED1"
+            - cell "27/8/2026,8:50 AM"
+            - cell:
+              - button [ref=f19e193]
+          - row "Automation Inpatient Fxhyqzju 30Y 0M 7630640617 IP1787630708 Kishan D WARD-F - 1 - BED4 25/8/2026,9:35 AM":
+            - cell "Automation Inpatient Fxhyqzju"
+            - cell "30Y 0M"
+            - cell "7630640617"
+            - cell "IP1787630708"
+            - cell "Kishan D"
+            - cell "WARD-F - 1 - BED4"
+            - cell "25/8/2026,9:35 AM"
+            - cell:
+              - button [ref=f19e201]
+          - row "Automation Inpatient Jesicdcp 30Y 0M 7628080818 IP1787628186 Kishan D WARD-F - 1 - BED3 25/8/2026,8:53 AM":
+            - cell "Automation Inpatient Jesicdcp"
+            - cell "30Y 0M"
+            - cell "7628080818"
+            - cell "IP1787628186"
+            - cell "Kishan D"
+            - cell "WARD-F - 1 - BED3"
+            - cell "25/8/2026,8:53 AM"
+            - cell:
+              - button [ref=f19e209]
+          - row "Automation Inpatient Dqxfvpbi 30Y 0M 7627960660 IP1787628041 Kishan D WARD-F - 1 - BED2 25/8/2026,8:50 AM":
+            - cell "Automation Inpatient Dqxfvpbi"
+            - cell "30Y 0M"
+            - cell "7627960660"
+            - cell "IP1787628041"
+            - cell "Kishan D"
+            - cell "WARD-F - 1 - BED2"
+            - cell "25/8/2026,8:50 AM"
+            - cell:
+              - button [ref=f19e217]
+          - row "Automation Inpatient Ufngglbu 30Y 0M 7625385831 IP1787625421 Kishan D WARD-M - 205 - BED6 25/8/2026,8:07 AM":
+            - cell "Automation Inpatient Ufngglbu"
+            - cell "30Y 0M"
+            - cell "7625385831"
+            - cell "IP1787625421"
+            - cell "Kishan D"
+            - cell "WARD-M - 205 - BED6"
+            - cell "25/8/2026,8:07 AM"
+            - cell:
+              - button [ref=f19e225]
+    - group:
+      - generic [ref=f19e226]: "Rows per page:"
+      - button "10" [ref=f19e227]
+      - generic [ref=f19e228]: 1–10 of 30
+      - button "First page" [disabled] [ref=f19e229]
+      - button "Previous page" [disabled] [ref=f19e230]
+      - button "Next page" [ref=f19e231]
+      - button "Last page" [ref=f19e232]
+  - button "0" [ref=f19e121]

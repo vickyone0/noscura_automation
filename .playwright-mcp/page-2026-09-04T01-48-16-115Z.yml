@@ -1,0 +1,33 @@
+- generic [active] [ref=f4e5]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - dialog:
+            - group:
+              - generic [ref=f4e505]: Symptoms
+              - textbox "Enter symptoms (e.g., fever, cough, headache)" [ref=f4e507]
+              - generic [ref=f4e508]: Allergies
+              - textbox [ref=f4e510]
+              - button "Vitals Updates ( optional )" [ref=f4e511]
+              - generic [ref=f4e512]: Blood Pressure (in mmHg)
+              - textbox "Systolic" [ref=f4e514]
+              - textbox "Diastolic" [ref=f4e516]
+              - generic [ref=f4e517]: Temperature (in F)
+              - generic [ref=f4e518]: SpO2 (in %)
+              - textbox "Body Temperature (in F)" [ref=f4e520]
+              - textbox "SpO2 (in %)" [ref=f4e522]
+              - generic [ref=f4e523]: Height (in cm)
+              - generic [ref=f4e524]: Body Weight (in kg)
+              - textbox "Height (in cm)" [ref=f4e526]
+              - textbox "Body Weight" [ref=f4e528]
+              - group "RBS" [ref=f4e529]:
+                - radio [ref=f4e530]
+              - group "FBS" [ref=f4e531]:
+                - radio [ref=f4e532]
+              - generic [ref=f4e533]: Blood Sugar (mg/dL)
+              - generic [ref=f4e534]: Pulse Rate (in bpm)
+              - textbox "Blood Sugar" [ref=f4e536]
+              - textbox "Pulse Rate" [ref=f4e538]
+            - button "Save" [ref=f4e539]
+            - button "Cancel" [ref=f4e540]

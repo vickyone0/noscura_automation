@@ -1,0 +1,133 @@
+- generic [ref=e4]:
+  - generic [ref=e3]:
+    - generic [ref=e165]: Final diagnosis is required
+    - generic [ref=e166]: Final diagnosis is required
+    - generic [ref=e167]: Final diagnosis is required
+    - generic [ref=e168]: Final diagnosis is required
+  - group "To make healthcare accessible to all" [ref=e169]:
+    - button [ref=e170]
+    - button "Narayana hospital" [ref=e171]
+    - group:
+      - generic [ref=e173]: Brad Pitt
+      - generic [ref=e174]: 20Y 2M
+      - generic [ref=e175]: "UHID : NC1009"
+      - generic [ref=e176]: Male
+      - generic [ref=e177]: Bed/Room
+      - generic [ref=e178]: WARD-F - 3 - BED3
+      - generic [ref=e179]: Day
+      - generic [ref=e180]: "1"
+      - generic [ref=e181]: Adm. Ref
+      - generic [ref=e182]: IP1789038351
+      - generic [ref=e183]: Adm. Date
+      - generic [ref=e184]: 10/9/2026, 4:35 PM
+      - generic [ref=e185]: Consultanat
+      - generic [ref=e186]: Dr.Kishan D
+      - generic [ref=e187]: General Medicine
+      - generic [ref=e188]: NA
+      - generic [ref=e189]: Diagnosis
+      - generic [ref=e190]: Allergies
+      - generic [ref=e191]: need to find
+      - generic [ref=e192]: Code Status
+      - generic [ref=e193]: NA
+    - group:
+      - button "Task" [ref=e194]
+      - button "Nurse's Note" [ref=e195]
+      - button "Doctor's Note" [ref=e196]
+      - button "Treatment Plan" [ref=e197]
+      - button "IP Records" [ref=e198]
+      - button "Diet Plan" [ref=e199]
+      - button "Billing" [ref=e200]
+      - button "Discharge" [ref=e201]
+    - group:
+      - group:
+        - button [ref=e202]
+        - button "Add Consultant" [ref=e203]
+      - button [ref=e204]
+      - generic [ref=e205]: Date of Admission
+      - generic [ref=e206]: 10/9/2026 , 4:35 PM
+      - button [ref=e207]
+      - generic [ref=e208]: Date of Discharge
+      - generic [ref=e209]: 10/9/2026 , 4:51 PM
+      - generic [ref=e210]: "0"
+      - generic [ref=e211]: Pending Amount
+      - button "Generate AI Summary" [ref=e212]
+      - button [active] [ref=e213]
+      - group:
+        - generic [ref=e214]: Discharge Patient
+        - button "Discharge" [ref=e215]
+        - group:
+          - generic:
+            - group:
+              - generic:
+                - group:
+                  - generic [ref=e216]: Add Consultants
+                  - generic [ref=e217]: Doctor Name
+                  - generic [ref=e218]: Qualification
+                  - generic [ref=e219]: Department
+                  - textbox "Doctor Name" [ref=e221]
+                  - textbox "Qualification" [ref=e223]
+                  - textbox "Department" [ref=e225]
+                  - button [ref=e226]
+                  - group:
+                    - table:
+                      - row "Doctor Name Qualification Department Action":
+                        - cell "Doctor Name"
+                        - cell "Qualification"
+                        - cell "Department"
+                        - cell "Action"
+                  - group:
+                    - group:
+                      - table:
+                        - row "Dr.Kishan D MBBS, MS General Medicine":
+                          - cell "Dr.Kishan D"
+                          - cell "MBBS, MS"
+                          - cell "General Medicine"
+                          - cell:
+                            - button [ref=e234]
+              - generic [ref=e235]: Final Diagnosis:*
+              - generic [ref=e236]:
+                - textbox "Final diagnosis (e.g., Acute viral fever, Type 2 Diabetes)" [invalid] [ref=e237]
+                - generic [ref=e238]: Final diagnosis is required
+              - generic [ref=e239]: History:*
+              - generic [ref=e240]:
+                - textbox "History" [invalid] [ref=e241]
+                - generic [ref=e242]: History is required
+              - generic [ref=e243]: Investigations*
+              - generic [ref=e244]:
+                - textbox "Investigation (e.g., Complete Blood Count – Hb 11.2 g/dL, WBC 9,800)" [invalid] [ref=e245]
+                - generic [ref=e246]: Investigations is required
+              - generic [ref=e247]: Treatment Given:*
+              - generic [ref=e248]:
+                - textbox "Treatment given (e.g., IV fluids, Paracetamol 650 mg, Antibiotics)" [invalid] [ref=e249]
+                - generic [ref=e250]: Treatment given is required
+              - generic [ref=e251]: Course in Hospital:*
+              - generic [ref=e252]:
+                - textbox "Course in hospital (e.g., patient improved with treatment, vitals stabilized, no complications)" [invalid] [ref=e253]
+                - generic [ref=e254]: Course in hospital is required
+              - generic [ref=e255]: "Procedures Done:"
+              - generic [ref=e256]: "Date Of Procedure:"
+              - button "Select Date" [ref=e257]
+              - textbox "Procedure done (e.g., wound suturing under local anesthesia)" [ref=e259]
+              - generic [ref=e260]: Clinical Examination
+              - generic [ref=e261]: Examination Parameter
+              - textbox "eg:TEMP, PR, CVS etc.." [ref=e263]
+              - generic [ref=e264]: Observed Value
+              - 'textbox "eg: 98.8F" [ref=e266]'
+              - button "Add" [ref=e267]
+              - generic [ref=e268]: "Advice On Discharge:"
+              - generic [ref=e269]: Medicine Name
+              - textbox "Eg. Ascoril" [ref=e271]
+              - generic [ref=e272]: "Dosage:"
+              - textbox "Eg. 1 Tab / 5ml X morning..." [ref=e274]
+              - generic [ref=e275]: "Duration (in days):"
+              - textbox "Eg. 5 days" [ref=e277]
+              - button "Add" [ref=e278]
+              - generic [ref=e279]: Review:*
+              - generic [ref=e280]:
+                - textbox "Review (e.g., review after 7 days or earlier if symptoms worsen)" [invalid] [ref=e281]
+                - generic [ref=e282]: Review is required
+          - generic [ref=e283]: Print/View discharge summary
+          - checkbox [checked] [ref=e284]
+          - button "Save Summary" [ref=e285]
+        - generic [ref=e286]: Patient billing pending.
+        - button "Print Discharge Summary" [ref=e287]

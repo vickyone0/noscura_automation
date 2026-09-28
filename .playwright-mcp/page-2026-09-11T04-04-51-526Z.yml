@@ -1,0 +1,86 @@
+- generic [ref=f36e7] [cursor=pointer]:
+  - iframe [ref=f36e4]:
+    - generic [ref=f37e2]:
+      - generic [ref=f37e3]: ERROR for site owner:Invalid domain for site key
+      - generic [ref=f37e7]: reCAPTCHA
+  - generic [ref=f36e8]:
+    - generic:
+      - generic:
+        - group "Details":
+          - group "To make healthcare accessible to all" [ref=f36e240]:
+            - button [ref=f36e241]
+            - button "Narayana hospital" [ref=f36e242]
+            - group:
+              - generic [ref=f36e244]: Brad Pitt
+              - generic [ref=f36e245]: 20Y 2M
+              - generic [ref=f36e246]: "UHID : NC1009"
+              - generic [ref=f36e247]: Male
+              - generic [ref=f36e248]: Bed/Room
+              - generic [ref=f36e249]: WARD-F - 3 - BED3
+              - generic [ref=f36e250]: Day
+              - generic [ref=f36e251]: "1"
+              - generic [ref=f36e252]: Adm. Ref
+              - generic [ref=f36e253]: IP1789099339
+              - generic [ref=f36e254]: Adm. Date
+              - generic [ref=f36e255]: 11/9/2026, 9:32 AM
+              - generic [ref=f36e256]: Consultanat
+              - generic [ref=f36e257]: Dr.Kishan D
+              - generic [ref=f36e258]: General Medicine
+              - generic [ref=f36e259]: NA
+              - generic [ref=f36e260]: Diagnosis
+              - generic [ref=f36e261]: Allergies
+              - generic [ref=f36e262]: need to find
+              - generic [ref=f36e263]: Code Status
+              - generic [ref=f36e264]: NA
+            - group:
+              - button "Task" [ref=f36e265]
+              - button "Nurse's Note" [ref=f36e266]
+              - button "Doctor's Note" [ref=f36e267]
+              - button "Treatment Plan" [ref=f36e268]
+              - button "IP Records" [ref=f36e269]
+              - button "Diet Plan" [ref=f36e270]
+              - button "Billing" [active] [ref=f36e271]
+              - button "Discharge" [ref=f36e272]
+            - group:
+              - group:
+                - button [ref=f36e273]
+                - button "Add Consultant" [ref=f36e274]
+              - group:
+                - button "Billing" [ref=f36e299]
+                - button "Payment" [ref=f36e300]
+                - button "Estimate Bill" [ref=f36e301]
+                - button "Final Bill" [ref=f36e302]
+                - group:
+                  - generic [ref=f36e303]: Add Items to Bill
+                  - generic [ref=f36e304]: "Advance Paid:"
+                  - generic [ref=f36e305]: Rs.
+                  - generic [ref=f36e306]: "500"
+                  - generic [ref=f36e307]: Item Name
+                  - generic [ref=f36e308]: "Subtotal (Before Discount):"
+                  - generic [ref=f36e309]: Rs.
+                  - generic [ref=f36e310]: 1,000
+                  - textbox "Find the item" [ref=f36e312]
+                  - generic [ref=f36e313]: Net Amount Payable (After Discount)
+                  - generic [ref=f36e314]: Rs.
+                  - generic [ref=f36e315]: "500"
+                  - generic [ref=f36e316]: Quantity
+                  - textbox "00" [ref=f36e318]
+                  - generic [ref=f36e319]: Amount (Per Qty)
+                  - textbox "00" [ref=f36e321]
+                  - generic [ref=f36e322]: Total Amount
+                  - textbox "00" [ref=f36e324]
+                  - button "Add" [ref=f36e325]
+                  - generic:
+                    - group:
+                      - group "DOCTOR CONSULTATION FEES Quantity Unit Price Amount 500 Billed Amount 500":
+                        - button [ref=f36e326]
+                        - button [ref=f36e327]
+                        - textbox [ref=f36e329]
+                        - textbox [ref=f36e331]
+                  - generic [ref=f36e332]: Room Charges
+                  - textbox [ref=f36e334]
+                  - generic [ref=f36e335]: "500"
+                  - generic [ref=f36e336]: "500"
+                  - button [ref=f36e337]
+                  - generic [ref=f36e338]: "500"
+                  - button "Print Summary" [ref=f36e339]

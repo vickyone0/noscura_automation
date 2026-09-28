@@ -1,0 +1,131 @@
+- generic [ref=f15e5] [cursor=pointer]:
+  - generic:
+    - generic:
+      - group "Details":
+        - group "To make healthcare accessible to all" [ref=f15e237]:
+          - button [ref=f15e238]
+          - button "Narayana hospital" [ref=f15e239]
+          - group:
+            - generic [ref=f15e241]: Brad Pitt
+            - generic [ref=f15e242]: 20Y 2M
+            - generic [ref=f15e243]: "UHID : NC1009"
+            - generic [ref=f15e244]: Male
+            - generic [ref=f15e245]: Bed/Room
+            - generic [ref=f15e246]: WARD-F - 3 - BED3
+            - generic [ref=f15e247]: Day
+            - generic [ref=f15e248]: "1"
+            - generic [ref=f15e249]: Adm. Ref
+            - generic [ref=f15e250]: IP1789008704
+            - generic [ref=f15e251]: Adm. Date
+            - generic [ref=f15e252]: 10/9/2026, 8:21 AM
+            - generic [ref=f15e253]: Consultanat
+            - generic [ref=f15e254]: Dr.Kishan D
+            - generic [ref=f15e255]: General Medicine
+            - generic [ref=f15e256]: NA
+            - generic [ref=f15e257]: Diagnosis
+            - generic [ref=f15e258]: Allergies
+            - generic [ref=f15e259]: need to find
+            - generic [ref=f15e260]: Code Status
+            - generic [ref=f15e261]: NA
+          - group:
+            - button "Task" [ref=f15e262]
+            - button "Nurse's Note" [ref=f15e263]
+            - button "Doctor's Note" [ref=f15e264]
+            - button "Treatment Plan" [ref=f15e265]
+            - button "IP Records" [ref=f15e266]
+            - button "Diet Plan" [ref=f15e267]
+            - button "Billing" [ref=f15e268]
+            - button "Discharge" [active] [ref=f15e269]
+          - group:
+            - group:
+              - button [ref=f15e522]
+              - button "Add Consultant" [ref=f15e523]
+            - button [ref=f15e588]
+            - generic [ref=f15e589]: Date of Admission
+            - generic [ref=f15e590]: 10/9/2026 , 8:21 AM
+            - button [ref=f15e591]
+            - generic [ref=f15e592]: Date of Discharge
+            - generic [ref=f15e593]: 10/9/2026 , 8:27 AM
+            - generic [ref=f15e594]: "0"
+            - generic [ref=f15e595]: Pending Amount
+            - button "Generate AI Summary" [ref=f15e596]
+            - button "Skip Discharge Summary" [ref=f15e597]
+            - group:
+              - generic [ref=f15e598]: Discharge Patient
+              - button "Discharge" [ref=f15e599]
+              - group:
+                - generic:
+                  - group:
+                    - generic:
+                      - group:
+                        - generic [ref=f15e600]: Add Consultants
+                        - generic [ref=f15e601]: Doctor Name
+                        - generic [ref=f15e602]: Qualification
+                        - generic [ref=f15e603]: Department
+                        - textbox "Doctor Name" [ref=f15e605]
+                        - textbox "Qualification" [ref=f15e607]
+                        - textbox "Department" [ref=f15e609]
+                        - button [ref=f15e610]
+                        - group:
+                          - table:
+                            - row "Doctor Name Qualification Department Action":
+                              - cell "Doctor Name"
+                              - cell "Qualification"
+                              - cell "Department"
+                              - cell "Action"
+                        - group:
+                          - group:
+                            - table:
+                              - row "Dr.Kishan D MBBS, MS General Medicine":
+                                - cell "Dr.Kishan D"
+                                - cell "MBBS, MS"
+                                - cell "General Medicine"
+                                - cell:
+                                  - button [ref=f15e618]
+                    - generic [ref=f15e619]: Final Diagnosis:*
+                    - generic [ref=f15e620]:
+                      - textbox "Final diagnosis (e.g., Acute viral fever, Type 2 Diabetes)" [invalid] [ref=f15e621]
+                      - generic [ref=f15e622]: Final diagnosis is required
+                    - generic [ref=f15e623]: History:*
+                    - generic [ref=f15e624]:
+                      - textbox "History" [invalid] [ref=f15e625]
+                      - generic [ref=f15e626]: History is required
+                    - generic [ref=f15e627]: Investigations*
+                    - generic [ref=f15e628]:
+                      - textbox "Investigation (e.g., Complete Blood Count – Hb 11.2 g/dL, WBC 9,800)" [invalid] [ref=f15e629]
+                      - generic [ref=f15e630]: Investigations is required
+                    - generic [ref=f15e631]: Treatment Given:*
+                    - generic [ref=f15e632]:
+                      - textbox "Treatment given (e.g., IV fluids, Paracetamol 650 mg, Antibiotics)" [invalid] [ref=f15e633]
+                      - generic [ref=f15e634]: Treatment given is required
+                    - generic [ref=f15e635]: Course in Hospital:*
+                    - generic [ref=f15e636]:
+                      - textbox "Course in hospital (e.g., patient improved with treatment, vitals stabilized, no complications)" [invalid] [ref=f15e637]
+                      - generic [ref=f15e638]: Course in hospital is required
+                    - generic [ref=f15e639]: "Procedures Done:"
+                    - generic [ref=f15e640]: "Date Of Procedure:"
+                    - button "Select Date" [ref=f15e641]
+                    - textbox "Procedure done (e.g., wound suturing under local anesthesia)" [ref=f15e643]
+                    - generic [ref=f15e644]: Clinical Examination
+                    - generic [ref=f15e645]: Examination Parameter
+                    - textbox "eg:TEMP, PR, CVS etc.." [ref=f15e647]
+                    - generic [ref=f15e648]: Observed Value
+                    - 'textbox "eg: 98.8F" [ref=f15e650]'
+                    - button "Add" [ref=f15e651]
+                    - generic [ref=f15e652]: "Advice On Discharge:"
+                    - generic [ref=f15e653]: Medicine Name
+                    - textbox "Eg. Ascoril" [ref=f15e655]
+                    - generic [ref=f15e656]: "Dosage:"
+                    - textbox "Eg. 1 Tab / 5ml X morning..." [ref=f15e658]
+                    - generic [ref=f15e659]: "Duration (in days):"
+                    - textbox "Eg. 5 days" [ref=f15e661]
+                    - button "Add" [ref=f15e662]
+                    - generic [ref=f15e663]: Review:*
+                    - generic [ref=f15e664]:
+                      - textbox "Review (e.g., review after 7 days or earlier if symptoms worsen)" [invalid] [ref=f15e665]
+                      - generic [ref=f15e666]: Review is required
+                - generic [ref=f15e667]: Print/View discharge summary
+                - checkbox [checked] [ref=f15e668]
+                - button "Save Summary" [ref=f15e669]
+              - generic [ref=f15e670]: Patient billing pending.
+              - button "Print Discharge Summary" [ref=f15e671]

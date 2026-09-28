@@ -1,0 +1,33 @@
+- generic [ref=f4e5] [cursor=pointer]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - dialog:
+            - group:
+              - generic [ref=f4e350]: Booking Confirmation
+              - button [ref=f4e351]
+              - generic [ref=f4e352]: Appointment Date & Time
+              - generic [ref=f4e353]: 4/9/2026
+              - generic [ref=f4e354]: 2:00 PM
+              - generic [ref=f4e355]: Consultation Fees
+              - generic [ref=f4e356]: Follow Up Appointment
+              - checkbox [checked] [ref=f4e357]
+              - generic [ref=f4e358]: Rs.
+              - textbox [ref=f4e360]
+              - generic [ref=f4e361]: Payment Modes
+              - checkbox [ref=f4e362]
+              - generic [ref=f4e363]: Pay Later
+              - checkbox [checked] [ref=f4e364]
+              - generic [ref=f4e365]: Cash
+              - checkbox [ref=f4e366]
+              - generic [ref=f4e367]: UPI
+              - checkbox [ref=f4e368]
+              - generic [ref=f4e369]: Wallet
+              - generic [ref=f4e370]: Print Receipt
+              - group "Yes" [ref=f4e371]:
+                - radio [ref=f4e372]
+              - group "No" [ref=f4e373]:
+                - radio [checked] [ref=f4e374]
+              - button [active] [ref=f4e377]
+              - button "Cancel" [ref=f4e376]

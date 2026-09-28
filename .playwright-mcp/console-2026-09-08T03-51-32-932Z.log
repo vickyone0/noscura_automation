@@ -1,0 +1,99 @@
+[     368ms] [WARNING] Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading @ https://maps.googleapis.com/maps/api/js?key=AIzaSyDrMhmHA8NmD_jRci7UQuYWNWsPC4EZgmk:329
+[     830ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://admin-test.noscura.net/appointmentHostHAdmin?appointments=QjCnJbNerJuk67xTAgwi&navigated=home&hospital=xd8Hc26bkkq32z8sD3lK:0
+[    1062ms] Error
+[    1062ms] [WARNING] [2026-09-08T03:51:33.993Z]  @firebase/auth: Auth (11.7.0): Error while retrieving App Check token: FirebaseError: AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error). @ https://www.gstatic.com/firebasejs/11.7.0/firebase-auth.js:0
+[    1455ms] Error
+[    1462ms] Error
+[    2576ms] Error
+[    4811ms] Error
+[    4908ms] Error
+[    5005ms] Error
+[    5065ms] Error
+[    5160ms] Error
+[    5248ms] Error
+[    5283ms] Error
+[    5350ms] Error
+[   31978ms] Error
+[   32145ms] Error
+[   32267ms] Error
+[   32306ms] Error
+[   59939ms] Error
+[   60051ms] Error
+[   60138ms] Error
+[   60211ms] Error
+[   60661ms] Error
+[   60777ms] Error
+[   60868ms] Error
+[   60934ms] Error
+[   87264ms] Error
+[   87416ms] Error
+[   87510ms] Error
+[   87561ms] Error
+[   87580ms] Error
+    at https://admin-test.noscura.net/main.dart.js:735961:23
+    at _wrapJsFunctionForAsync_closure.$protected (https://admin-test.noscura.net/main.dart.js:11530:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (https://admin-test.noscura.net/main.dart.js:242148:12)
+    at _awaitOnObject_closure.call$1 (https://admin-test.noscura.net/main.dart.js:242136:32)
+    at _RootZone.runUnary$2$2 (https://admin-test.noscura.net/main.dart.js:245213:18)
+    at _Future__propagateToListeners_handleValueCallback.call$0 (https://admin-test.noscura.net/main.dart.js:243231:51)
+    at Object._Future__propagateToListeners (https://admin-test.noscura.net/main.dart.js:11868:93)
+    at _Future._completeWithValue$1 (https://admin-test.noscura.net/main.dart.js:243048:9)
+    at _AsyncAwaitCompleter.complete$1 (https://admin-test.noscura.net/main.dart.js:242116:14)
+    at Object._asyncReturn (https://admin-test.noscura.net/main.dart.js:11502:17)
+[  485312ms] Error
+[  485502ms] Error
+[  485665ms] Error
+[  485832ms] Error
+[  485955ms] Error
+[  486062ms] Error
+[  486096ms] Error
+[  486150ms] Error
+[  487159ms] Error
+[  487321ms] Error
+[  487450ms] Error
+[  487564ms] Error
+[  487607ms] Error
+[  487670ms] Error
+[  913683ms] Error
+[  913683ms] [WARNING] [2026-09-08T04:06:46.614Z]  @firebase/auth: Auth (11.7.0): Error while retrieving App Check token: FirebaseError: AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error). @ https://www.gstatic.com/firebasejs/11.7.0/firebase-auth.js:0
+[  914572ms] Error
+[ 1308936ms] Error
+[ 1309122ms] Error
+[ 1309273ms] Error
+[ 1309439ms] Error
+[ 1309558ms] Error
+[ 1309670ms] Error
+[ 1309718ms] Error
+[ 1309793ms] Error
+[ 1310626ms] Error
+[ 1310779ms] Error
+[ 1310906ms] Error
+[ 1311018ms] Error
+[ 1311056ms] Error
+[ 1311411ms] Error
+[ 1671508ms] Error
+[ 1671662ms] Error
+[ 1671779ms] Error
+[ 1671890ms] Error
+[ 1671930ms] Error
+[ 1671987ms] Error
+[ 1672668ms] Error
+[ 1672820ms] Error
+[ 1672941ms] Error
+[ 1673050ms] Error
+[ 1673089ms] Error
+[ 1673146ms] Error
+[ 2023452ms] Error
+[ 2023640ms] Error
+[ 2023798ms] Error
+[ 2023962ms] Error
+[ 2024087ms] Error
+[ 2024201ms] Error
+[ 2024247ms] Error
+[ 2024307ms] Error
+[ 2024925ms] Error
+[ 2025083ms] Error
+[ 2025208ms] Error
+[ 2025320ms] Error
+[ 2025352ms] Error
+[ 2026187ms] Error

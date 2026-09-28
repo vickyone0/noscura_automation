@@ -1,0 +1,77 @@
+- generic [active] [ref=f4e5]:
+  - generic:
+    - generic:
+      - group "Details":
+        - group "To make healthcare accessible to all" [ref=f4e237]:
+          - button [ref=f4e238]
+          - button "Narayana hospital" [ref=f4e239]
+          - group:
+            - generic [ref=f4e241]: Brad Pitt
+            - generic [ref=f4e242]: 20Y 2M
+            - generic [ref=f4e243]: "UHID : NC1009"
+            - generic [ref=f4e244]: Male
+            - generic [ref=f4e245]: Bed/Room
+            - generic [ref=f4e246]: WARD-F - 3 - BED3
+            - generic [ref=f4e247]: Day
+            - generic [ref=f4e248]: "1"
+            - generic [ref=f4e249]: Adm. Ref
+            - generic [ref=f4e250]: IP1789036351
+            - generic [ref=f4e251]: Adm. Date
+            - generic [ref=f4e252]: 10/9/2026, 4:02 PM
+            - generic [ref=f4e253]: Consultanat
+            - generic [ref=f4e254]: Dr.Kishan D
+            - generic [ref=f4e255]: General Medicine
+            - generic [ref=f4e256]: NA
+            - generic [ref=f4e257]: Diagnosis
+            - generic [ref=f4e258]: Allergies
+            - generic [ref=f4e259]: need to find
+            - generic [ref=f4e260]: Code Status
+            - generic [ref=f4e261]: NA
+          - group:
+            - button "Task" [ref=f4e262]
+            - button "Nurse's Note" [ref=f4e263]
+            - button "Doctor's Note" [ref=f4e264]
+            - button "Treatment Plan" [ref=f4e265]
+            - button "IP Records" [ref=f4e266]
+            - button "Diet Plan" [ref=f4e267]
+            - button "Billing" [ref=f4e268]
+            - button "Discharge" [ref=f4e269]
+          - group:
+            - group:
+              - button [ref=f4e270]
+              - button "Add Consultant" [ref=f4e271]
+            - group:
+              - generic [ref=f4e272]: Task Lists
+              - button "Add Task" [ref=f4e273]
+              - group:
+                - table:
+                  - row "Task Date & Time Doctor Urgency Patient Details Action":
+                    - cell:
+                      - button [ref=f4e274]
+                    - cell "Task"
+                    - cell "Date & Time"
+                    - cell "Doctor"
+                    - cell "Urgency"
+                    - cell "Patient Details"
+                    - cell "Action"
+              - group:
+                - group:
+                  - table:
+                    - row "New Admission 10/9/2026 , 4:02 PM Kishan D High Brad Pitt - WARD-F - 3 - BED3":
+                      - cell:
+                        - button [ref=f4e281]
+                      - cell "New Admission"
+                      - cell "10/9/2026 , 4:02 PM"
+                      - cell "Kishan D"
+                      - cell "High"
+                      - cell "Brad Pitt - WARD-F - 3 - BED3"
+                      - cell:
+                        - button [ref=f4e287]
+              - group:
+                - generic [ref=f4e288]: "Rows per page:"
+                - button "5" [ref=f4e289]
+                - generic [ref=f4e290]: 1–1 of 1
+                - button "First page" [disabled] [ref=f4e291]
+                - button "Previous page" [disabled] [ref=f4e292]
+                - button "Next page" [disabled] [ref=f4e293]
+                - button "Last page" [disabled] [ref=f4e295]

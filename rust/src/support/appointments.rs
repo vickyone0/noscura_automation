@@ -1,5 +1,5 @@
 use crate::support::flutter::{click_center, first_matching, text_matching, type_into};
-use anyhow::{anyhow, Result};
+use anyhow::{Result, anyhow};
 use playwright_rs::expect;
 use playwright_rs::protocol::locator::{AriaRole, FilterOptions, GetByRoleOptions, Locator};
 use playwright_rs::protocol::page::Page;
@@ -43,10 +43,15 @@ pub async fn read_task_list_total(page: &Page) -> Result<u32> {
 // near the *current* time rather than "anywhere today". So compute candidate labels directly
 // from the current time plus a buffer, rounded to the grid's slot size, instead of searching
 // blindly.
-pub fn compute_candidate_slot_labels(buffer_minutes: i64, step_minutes: i64, count: i64) -> Vec<String> {
+pub fn compute_candidate_slot_labels(
+    buffer_minutes: i64,
+    step_minutes: i64,
+    count: i64,
+) -> Vec<String> {
     let now = chrono::Local::now();
     let now_minutes = now.hour() as i64 * 60 + now.minute() as i64;
-    let start = ((now_minutes + buffer_minutes) as f64 / step_minutes as f64).ceil() as i64 * step_minutes;
+    let start =
+        ((now_minutes + buffer_minutes) as f64 / step_minutes as f64).ceil() as i64 * step_minutes;
     (0..count)
         .map(|i| {
             let total_minutes = (start + i * step_minutes).rem_euclid(24 * 60);
@@ -62,14 +67,19 @@ pub fn compute_candidate_slot_labels(buffer_minutes: i64, step_minutes: i64, cou
 // any reasonable test timeout. A brand new day is far less likely to already be picked over
 // by this suite's own repeated runs than today is, so a short scan should suffice.
 fn full_day_slot_labels(step_minutes: i64, count: i64) -> Vec<String> {
-    (0..count).map(|i| format_slot_label(8 * 60 + i * step_minutes)).collect()
+    (0..count)
+        .map(|i| format_slot_label(8 * 60 + i * step_minutes))
+        .collect()
 }
 
 fn format_slot_label(total_minutes: i64) -> String {
     let hour24 = total_minutes / 60;
     let minute = total_minutes % 60;
     let hour12 = if hour24 % 12 == 0 { 12 } else { hour24 % 12 };
-    format!("{hour12}:{minute:02} {}", if hour24 < 12 { "AM" } else { "PM" })
+    format!(
+        "{hour12}:{minute:02} {}",
+        if hour24 < 12 { "AM" } else { "PM" }
+    )
 }
 
 use chrono::Timelike;
@@ -80,7 +90,38 @@ enum SlotOutcome {
     Timeout,
 }
 
-async fn try_candidate_slots(page: &Page, dialog: &Locator, candidate_labels: &[String]) -> Result<Option<String>> {
+async fn first_direct_button_matching(
+    buttons: &Locator,
+    pattern: &Regex,
+) -> Result<Option<Locator>> {
+    let scan = tokio::time::timeout(Duration::from_secs(5), async {
+        let count = buttons.count().await?;
+        for i in 0..count as i32 {
+            let item = buttons.nth(i);
+            let matched = tokio::time::timeout(Duration::from_millis(500), async {
+                let name = match item.get_attribute("aria-label").await.ok().flatten() {
+                    Some(label) if !label.is_empty() => label,
+                    _ => item.inner_text().await.unwrap_or_default(),
+                };
+                pattern.is_match(&name)
+            })
+            .await;
+            if matched == Ok(true) {
+                return Ok(Some(item));
+            }
+        }
+        Ok(None)
+    })
+    .await
+    .unwrap_or(Ok(None));
+    scan
+}
+
+async fn try_candidate_slots(
+    page: &Page,
+    dialog: &Locator,
+    candidate_labels: &[String],
+) -> Result<Option<String>> {
     let confirmation_dialog = page
         .get_by_role(AriaRole::Dialog, None)
         .filter(FilterOptions::default().has_text("Booking Confirmation"));
@@ -90,7 +131,12 @@ async fn try_candidate_slots(page: &Page, dialog: &Locator, candidate_labels: &[
 
     for label in candidate_labels {
         let pattern = Regex::new(&format!(r"(?i)^{}$", regex::escape(label))).unwrap();
-        let slot_button = match first_matching(&dialog.get_by_role(AriaRole::Button, None), &pattern).await? {
+        let slot_button = match first_direct_button_matching(
+            &dialog.get_by_role(AriaRole::Button, None),
+            &pattern,
+        )
+        .await?
+        {
             Some(b) => b,
             None => continue,
         };
@@ -99,7 +145,14 @@ async fn try_candidate_slots(page: &Page, dialog: &Locator, candidate_labels: &[
         }
         click_center(page, &slot_button).await?;
 
-        let wait_opts = || Some(WaitForOptions::builder().state(WaitForState::Visible).timeout(3000.0).build());
+        let wait_opts = || {
+            Some(
+                WaitForOptions::builder()
+                    .state(WaitForState::Visible)
+                    .timeout(3000.0)
+                    .build(),
+            )
+        };
         let outcome = tokio::select! {
             r = confirmation_dialog.wait_for(wait_opts()) => if r.is_ok() { SlotOutcome::Confirmed } else { SlotOutcome::Timeout },
             r = unavailable_alert.wait_for(wait_opts()) => if r.is_ok() { SlotOutcome::Unavailable } else { SlotOutcome::Timeout },
@@ -108,7 +161,12 @@ async fn try_candidate_slots(page: &Page, dialog: &Locator, candidate_labels: &[
         match outcome {
             SlotOutcome::Confirmed => return Ok(Some(label.clone())),
             SlotOutcome::Unavailable => {
-                let ok_button = page.get_by_role(AriaRole::Button, Some(GetByRoleOptions::default().name("Ok").exact(true))).first();
+                let ok_button = page
+                    .get_by_role(
+                        AriaRole::Button,
+                        Some(GetByRoleOptions::default().name("Ok").exact(true)),
+                    )
+                    .first();
                 click_center(page, &ok_button).await?;
             }
             SlotOutcome::Timeout => {}
@@ -144,7 +202,10 @@ async fn wait_for_slot_grid_ready(page: &Page, dialog: &Locator) -> Result<()> {
     // measure, but headed mode is the more reliable way to run this for now.
     let deadline = tokio::time::Instant::now() + Duration::from_secs(40);
     loop {
-        if first_matching(&dialog.get_by_role(AriaRole::Button, None), &pattern).await?.is_some() {
+        if first_direct_button_matching(&dialog.get_by_role(AriaRole::Button, None), &pattern)
+            .await?
+            .is_some()
+        {
             return Ok(());
         }
         if tokio::time::Instant::now() >= deadline {
@@ -161,8 +222,16 @@ async fn wait_for_slot_grid_ready(page: &Page, dialog: &Locator) -> Result<()> {
 // the same time-of-day (e.g. "9:00 AM") as some earlier run's stale, still-open appointment
 // from an *different* day. A caller matching on patient name + time alone can't tell those
 // apart and may silently re-enter the wrong (stale) appointment instead of the one just booked.
-pub async fn select_available_time_slot(page: &Page, dialog: &Locator, mode: AppointmentMode) -> Result<(String, String)> {
-    let step_minutes = if mode == AppointmentMode::Online { 15 } else { 30 };
+pub async fn select_available_time_slot(
+    page: &Page,
+    dialog: &Locator,
+    mode: AppointmentMode,
+) -> Result<(String, String)> {
+    let step_minutes = if mode == AppointmentMode::Online {
+        15
+    } else {
+        30
+    };
 
     wait_for_slot_grid_ready(page, dialog).await?;
     let today_labels = compute_candidate_slot_labels(15, step_minutes, TODAY_CANDIDATE_COUNT);
@@ -174,7 +243,12 @@ pub async fn select_available_time_slot(page: &Page, dialog: &Locator, mode: App
         let date = chrono::Local::now() + chrono::Duration::days(days_ahead);
         let date_label = format_date_label(date);
 
-        let date_button = page.get_by_role(AriaRole::Button, Some(GetByRoleOptions::default().name(&date_label).exact(true))).first();
+        let date_button = page
+            .get_by_role(
+                AriaRole::Button,
+                Some(GetByRoleOptions::default().name(&date_label).exact(true)),
+            )
+            .first();
         if date_button.scroll_into_view_if_needed().await.is_err() {
             continue;
         }
@@ -187,7 +261,9 @@ pub async fn select_available_time_slot(page: &Page, dialog: &Locator, mode: App
         }
     }
 
-    Err(anyhow!("Could not find a bookable time slot today or over the next {MAX_DAYS_AHEAD} days."))
+    Err(anyhow!(
+        "Could not find a bookable time slot today or over the next {MAX_DAYS_AHEAD} days."
+    ))
 }
 
 // Matches the task list's own "Date & Time" cell format observed live, e.g. "1/9/2026" (D/M/YYYY,
@@ -230,38 +306,84 @@ fn format_date_label(date: chrono::DateTime<chrono::Local>) -> String {
 // happens to match first -- on a reused fixed patient, that's liable to be some stale
 // appointment from an earlier run, possibly on a different day at the same time) can match on
 // both specifically.
-pub async fn book_appointment(page: &Page, patient_name: &str, mode: AppointmentMode) -> Result<(String, String)> {
-    let outpatient_tab = page.get_by_role(AriaRole::Button, Some(GetByRoleOptions::default().name("Outpatient").exact(false))).first();
-    expect(outpatient_tab.clone()).with_timeout(Duration::from_secs(15)).to_be_visible().await?;
+pub async fn book_appointment(
+    page: &Page,
+    patient_name: &str,
+    mode: AppointmentMode,
+) -> Result<(String, String)> {
+    let outpatient_tab = page
+        .get_by_role(
+            AriaRole::Button,
+            Some(GetByRoleOptions::default().name("Outpatient").exact(false)),
+        )
+        .first();
+    expect(outpatient_tab.clone())
+        .with_timeout(Duration::from_secs(15))
+        .to_be_visible()
+        .await?;
     click_center(page, &outpatient_tab).await?;
 
     // The list renders as two separate tables: a header-only table, and a second table
     // holding the actual data rows.
     let task_table = page.get_by_role(AriaRole::Table, None).nth(1);
-    expect(task_table.clone()).with_timeout(Duration::from_secs(15)).to_be_visible().await?;
+    expect(task_table.clone())
+        .with_timeout(Duration::from_secs(15))
+        .to_be_visible()
+        .await?;
     let total_before = read_task_list_total(page).await?;
 
     let search_box = page
-        .get_by_role(AriaRole::Textbox, Some(GetByRoleOptions::default().name("Enter the patient's name or phone number").exact(false)))
+        .get_by_role(
+            AriaRole::Textbox,
+            Some(
+                GetByRoleOptions::default()
+                    .name("Enter the patient's name or phone number")
+                    .exact(false),
+            ),
+        )
         .first();
-    expect(search_box.clone()).with_timeout(Duration::from_secs(15)).to_be_visible().await?;
+    expect(search_box.clone())
+        .with_timeout(Duration::from_secs(15))
+        .to_be_visible()
+        .await?;
     type_into(page, &search_box, patient_name).await?;
 
-    let proceed_button = page.get_by_role(AriaRole::Button, Some(GetByRoleOptions::default().name("Proceed").exact(true))).first();
-    expect(proceed_button.clone()).with_timeout(Duration::from_secs(15)).to_be_visible().await?;
+    let proceed_button = page
+        .get_by_role(
+            AriaRole::Button,
+            Some(GetByRoleOptions::default().name("Proceed").exact(true)),
+        )
+        .first();
+    expect(proceed_button.clone())
+        .with_timeout(Duration::from_secs(15))
+        .to_be_visible()
+        .await?;
     click_center(page, &proceed_button).await?;
 
-    let booking_dialog = page.get_by_role(AriaRole::Dialog, None).filter(FilterOptions::default().has_text("Book Appointments"));
-    expect(booking_dialog.clone()).with_timeout(Duration::from_secs(15)).to_be_visible().await?;
+    let booking_dialog = page
+        .get_by_role(AriaRole::Dialog, None)
+        .filter(FilterOptions::default().has_text("Book Appointments"));
+    expect(booking_dialog.clone())
+        .with_timeout(Duration::from_secs(15))
+        .to_be_visible()
+        .await?;
 
     // Appointment Mode defaults to Offline. Switching to Online swaps the slot grid to
     // 15-minute intervals across the full day -- everything else in the dialog is identical.
     if mode == AppointmentMode::Online {
-        let offline_toggle = first_matching(&booking_dialog.get_by_role(AriaRole::Button, None), &Regex::new(r"(?i)^offline$").unwrap())
-            .await?
-            .ok_or_else(|| anyhow!("Could not find the Offline mode toggle."))?;
+        let offline_toggle = first_matching(
+            &booking_dialog.get_by_role(AriaRole::Button, None),
+            &Regex::new(r"(?i)^offline$").unwrap(),
+        )
+        .await?
+        .ok_or_else(|| anyhow!("Could not find the Offline mode toggle."))?;
         click_center(page, &offline_toggle).await?;
-        let online_option = page.get_by_role(AriaRole::Button, Some(GetByRoleOptions::default().name("Online").exact(true))).first();
+        let online_option = page
+            .get_by_role(
+                AriaRole::Button,
+                Some(GetByRoleOptions::default().name("Online").exact(true)),
+            )
+            .first();
         click_center(page, &online_option).await?;
 
         // The "Online" label updates before the slot grid finishes reloading, so grabbing a
@@ -269,9 +391,15 @@ pub async fn book_appointment(page: &Page, patient_name: &str, mode: Appointment
         // :15/:45 slot -- only present once the finer-grained Online grid has actually
         // loaded -- before proceeding.
         let fine_grained = Regex::new(r"(?i):(?:15|45) (?:AM|PM)$").unwrap();
-        let deadline = tokio::time::Instant::now() + Duration::from_secs(15);
+        let deadline = tokio::time::Instant::now() + Duration::from_secs(45);
         loop {
-            if first_matching(&booking_dialog.get_by_role(AriaRole::Button, None), &fine_grained).await?.is_some() {
+            if first_direct_button_matching(
+                &booking_dialog.get_by_role(AriaRole::Button, None),
+                &fine_grained,
+            )
+            .await?
+            .is_some()
+            {
                 break;
             }
             if tokio::time::Instant::now() >= deadline {
@@ -288,26 +416,53 @@ pub async fn book_appointment(page: &Page, patient_name: &str, mode: Appointment
     // this simplified check doesn't replicate exactly. The actual booking correctness doesn't
     // depend on this check succeeding, so log rather than fail the whole run over it.
     let mode_pattern = Regex::new(&format!(r"(?i)^{}$", mode.as_str())).unwrap();
-    match first_matching(&booking_dialog.get_by_role(AriaRole::Button, None), &mode_pattern).await? {
+    match first_matching(
+        &booking_dialog.get_by_role(AriaRole::Button, None),
+        &mode_pattern,
+    )
+    .await?
+    {
         Some(mode_confirmed) => {
             if let Err(e) = expect(mode_confirmed).to_be_visible().await {
-                eprintln!("Warning: could not confirm {} mode is visible: {e}", mode.as_str());
+                eprintln!(
+                    "Warning: could not confirm {} mode is visible: {e}",
+                    mode.as_str()
+                );
             }
         }
-        None => eprintln!("Warning: could not locate a {} mode indicator to confirm.", mode.as_str()),
+        None => eprintln!(
+            "Warning: could not locate a {} mode indicator to confirm.",
+            mode.as_str()
+        ),
     }
 
     let (date_label, slot_label) = select_available_time_slot(page, &booking_dialog, mode).await?;
 
-    let confirmation_dialog = page.get_by_role(AriaRole::Dialog, None).filter(FilterOptions::default().has_text("Booking Confirmation"));
-    expect(confirmation_dialog.clone()).to_contain_text(&slot_label).await?;
+    let confirmation_dialog = page
+        .get_by_role(AriaRole::Dialog, None)
+        .filter(FilterOptions::default().has_text("Booking Confirmation"));
+    expect(confirmation_dialog.clone())
+        .to_contain_text(&slot_label)
+        .await?;
 
-    let confirm_button = page.get_by_role(AriaRole::Button, Some(GetByRoleOptions::default().name("Confirm Booking").exact(true))).first();
+    let confirm_button = page
+        .get_by_role(
+            AriaRole::Button,
+            Some(
+                GetByRoleOptions::default()
+                    .name("Confirm Booking")
+                    .exact(true),
+            ),
+        )
+        .first();
     click_center(page, &confirm_button).await?;
 
     // The booking is processed asynchronously; the dialog stays open (its button replaced by
     // a spinner) until the appointment is actually created, then it closes on its own.
-    expect(confirmation_dialog).with_timeout(Duration::from_secs(30)).to_be_hidden().await?;
+    expect(confirmation_dialog)
+        .with_timeout(Duration::from_secs(30))
+        .to_be_hidden()
+        .await?;
 
     // Confirming can return to the Book Appointments dialog (so staff can add another slot)
     // instead of closing everything -- dismiss it via its close button if still open.
@@ -318,7 +473,10 @@ pub async fn book_appointment(page: &Page, patient_name: &str, mode: Appointment
 
     // Closing the dialog triggers a full re-render of the task list, so wait for it to come
     // back first.
-    expect(task_table).with_timeout(Duration::from_secs(15)).to_be_visible().await?;
+    expect(task_table)
+        .with_timeout(Duration::from_secs(15))
+        .to_be_visible()
+        .await?;
     let deadline = tokio::time::Instant::now() + Duration::from_secs(15);
     loop {
         let current = read_task_list_total(page).await?;

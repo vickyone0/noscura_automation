@@ -1,0 +1,17 @@
+- generic [ref=f18e7]:
+  - iframe [ref=f18e4]:
+    - generic [ref=f19e2]:
+      - generic [ref=f19e3]: ERROR for site owner:Invalid domain for site key
+      - generic [ref=f19e7]: reCAPTCHA
+  - generic [ref=f18e8]:
+    - generic:
+      - generic:
+        - group "Details":
+          - generic:
+            - alertdialog:
+              - generic "Alert":
+                - generic [ref=f18e396]:
+                  - generic [active]: "Alert : Final bill is not generated."
+                - generic: Press Confirm to proceed with discharge.
+                - button "Cancel" [ref=f18e398]
+                - button "Confirm" [ref=f18e399]

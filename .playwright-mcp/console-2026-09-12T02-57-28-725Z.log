@@ -1,0 +1,20 @@
+[     199ms] [WARNING] Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading @ https://maps.googleapis.com/maps/api/js?key=AIzaSyDrMhmHA8NmD_jRci7UQuYWNWsPC4EZgmk:329
+[     785ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://admin-test.noscura.net/newHomeAdmin?selectedOption=1:0
+[    1779ms] Error
+[    1779ms] [LOG] CRITICAL WARNING: Firebase App Check initialization failed. @ https://admin-test.noscura.net/main.dart.js:203772
+[    1780ms] [LOG] Error: [app-check/recaptcha-error] AppCheck: ReCAPTCHA error. . @ https://admin-test.noscura.net/main.dart.js:203772
+[    1865ms] Error
+[    1873ms] Error
+[   34277ms] Error
+[   93171ms] [LOG] LateInitializationError: Field '' has not been initialized. @ https://admin-test.noscura.net/main.dart.js:203772
+[   93171ms] [LOG] at Object.throwUnnamedLateFieldNI (https://admin-test.noscura.net/main.dart.js:9722:67) @ https://admin-test.noscura.net/main.dart.js:203772
+[   93171ms] [LOG]     at RxAfterWhatsappCopyModel.dispose$0 (https://admin-test.noscura.net/main.dart.js:735775:21) @ https://admin-test.noscura.net/main.dart.js:203772
+[   93171ms] [LOG]     at ConsultationCompoModel.dispose$0 (https://admin-test.noscura.net/main.dart.js:620226:10) @ https://admin-test.noscura.net/main.dart.js:203772
+[   93171ms] [LOG]     at ServiceDetailsIPModel.dispose$0 (https://admin-test.noscura.net/main.dart.js:1025426:10) @ https://admin-test.noscura.net/main.dart.js:203772
+[   93171ms] [LOG]     at _ServiceDetailsIPWidgetState.dispose$0 (https://admin-test.noscura.net/main.dart.js:1025560:10) @ https://admin-test.noscura.net/main.dart.js:203772
+[   93171ms] [LOG]     at StatefulElement.unmount$0 (https://admin-test.noscura.net/main.dart.js:381745:31) @ https://admin-test.noscura.net/main.dart.js:203772
+[   93171ms] [LOG]     at Object._InactiveElements__unmount (https://admin-test.noscura.net/main.dart.js:58521:15) @ https://admin-test.noscura.net/main.dart.js:203772
+[   93171ms] [LOG]     at _InactiveElements__unmount_closure.call$1 (https://admin-test.noscura.net/main.dart.js:380839:9) @ https://admin-test.noscura.net/main.dart.js:203772
+[   93171ms] [LOG]     at SingleChildRenderObjectElement.visitChildren$1 (https://admin-test.noscura.net/main.dart.js:381945:17) @ https://admin-test.noscura.net/main.dart.js:203772
+[   93172ms] [LOG]     at Object._InactiveElements__unmount (https://admin-test.noscura.net/main.dart.js:58520:15) @ https://admin-test.noscura.net/main.dart.js:203772
+[   93571ms] [WARNING] [2026-09-12T02:59:02.295Z]  @firebase/firestore: Firestore (11.7.0): BloomFilter error:  {"name":"BloomFilterError"} @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0

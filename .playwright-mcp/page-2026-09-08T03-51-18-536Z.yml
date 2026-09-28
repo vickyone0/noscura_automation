@@ -1,0 +1,160 @@
+- group "To make healthcare accessible to all" [ref=f12e9] [cursor=pointer]:
+  - button [ref=f12e10]
+  - button [ref=f12e11]:
+    - group "Narayana hospital" [ref=f12e12]
+  - button "Admin" [ref=f12e13]
+  - button "Outpatient" [active] [ref=f12e131]
+  - button "Laboratory" [ref=f12e15]
+  - button "Pharmacy" [ref=f12e16]
+  - button "Inpatient" [ref=f12e17]
+  - button "Home Care" [ref=f12e18]
+  - group:
+    - generic [ref=f12e132]: Today’s Tasks
+    - generic [ref=f12e133]: Today’s Pending Tasks
+    - generic [ref=f12e134]: Today’s Completed Task
+    - generic [ref=f12e135]: Revenue
+    - generic [ref=f12e136]: "4"
+    - generic [ref=f12e137]: "4"
+    - generic [ref=f12e138]: "2"
+    - generic [ref=f12e139]: "4000"
+    - generic [ref=f12e140]: Patient Search
+    - textbox "Enter the patient's name or phone number." [ref=f12e142]
+    - button [ref=f12e143]
+    - button "New Patient" [ref=f12e144]
+    - generic [ref=f12e145]: List of Tasks
+    - textbox "Search tasks by patient name or doctor name." [ref=f12e147]
+    - button "Mode" [ref=f12e148]
+    - button [ref=f12e149]
+    - group:
+      - table:
+        - row "Patient Name Doctor Date & Time Mob. No Mode Action":
+          - cell:
+            - button [ref=f12e150]
+          - cell "Patient Name"
+          - cell "Doctor"
+          - cell "Date & Time"
+          - cell "Mob. No"
+          - cell "Mode"
+          - cell "Action"
+    - group:
+      - group:
+        - table:
+          - row "Brad Pitt Dr. Kishan D 5/9/2026 , 9:30 AM , 9:30 AM +918590393383 Offline":
+            - cell:
+              - button [ref=f12e157]
+            - cell "Brad Pitt"
+            - cell "Dr. Kishan D"
+            - cell "5/9/2026 , 9:30 AM , 9:30 AM"
+            - cell "+918590393383"
+            - cell "Offline"
+            - cell:
+              - button [ref=f12e163]
+              - button [ref=f12e164]
+          - row "Brad Pitt Dr. Kishan D 5/9/2026 , 10:00 AM , 10:00 AM +918590393383 Offline":
+            - cell:
+              - button [ref=f12e165]
+            - cell "Brad Pitt"
+            - cell "Dr. Kishan D"
+            - cell "5/9/2026 , 10:00 AM , 10:00 AM"
+            - cell "+918590393383"
+            - cell "Offline"
+            - cell:
+              - button [ref=f12e171]
+              - button [ref=f12e172]
+          - row "Brad Pitt Dr. Kishan D 5/9/2026 , 10:30 AM , 10:30 AM +918590393383 Offline":
+            - cell:
+              - button [ref=f12e173]
+            - cell "Brad Pitt"
+            - cell "Dr. Kishan D"
+            - cell "5/9/2026 , 10:30 AM , 10:30 AM"
+            - cell "+918590393383"
+            - cell "Offline"
+            - cell:
+              - button [ref=f12e179]
+              - button [ref=f12e180]
+          - row "Brad Pitt Dr. Kishan D 5/9/2026 , 11:00 AM , 11:00 AM +918590393383 Offline":
+            - cell:
+              - button [ref=f12e181]
+            - cell "Brad Pitt"
+            - cell "Dr. Kishan D"
+            - cell "5/9/2026 , 11:00 AM , 11:00 AM"
+            - cell "+918590393383"
+            - cell "Offline"
+            - cell:
+              - button [ref=f12e187]
+              - button [ref=f12e188]
+          - row "Brad Pitt Dr. Kishan D 5/9/2026 , 11:30 AM , 11:30 AM +918590393383 Offline":
+            - cell:
+              - button [ref=f12e189]
+            - cell "Brad Pitt"
+            - cell "Dr. Kishan D"
+            - cell "5/9/2026 , 11:30 AM , 11:30 AM"
+            - cell "+918590393383"
+            - cell "Offline"
+            - cell:
+              - button [ref=f12e195]
+              - button [ref=f12e196]
+          - row "Brad Pitt Dr. Kishan D 5/9/2026 , 12:00 PM , 12:00 PM +918590393383 Offline":
+            - cell:
+              - button [ref=f12e197]
+            - cell "Brad Pitt"
+            - cell "Dr. Kishan D"
+            - cell "5/9/2026 , 12:00 PM , 12:00 PM"
+            - cell "+918590393383"
+            - cell "Offline"
+            - cell:
+              - button [ref=f12e203]
+              - button [ref=f12e204]
+          - row "Brad Pitt Dr. Kishan D 5/9/2026 , 12:30 PM , 12:30 PM +918590393383 Offline":
+            - cell:
+              - button [ref=f12e205]
+            - cell "Brad Pitt"
+            - cell "Dr. Kishan D"
+            - cell "5/9/2026 , 12:30 PM , 12:30 PM"
+            - cell "+918590393383"
+            - cell "Offline"
+            - cell:
+              - button [ref=f12e211]
+              - button [ref=f12e212]
+          - row "Brad Pitt Dr. Kishan D 6/9/2026 , 8:00 AM , 8:00 AM +918590393383 Offline":
+            - cell:
+              - button [ref=f12e213]
+            - cell "Brad Pitt"
+            - cell "Dr. Kishan D"
+            - cell "6/9/2026 , 8:00 AM , 8:00 AM"
+            - cell "+918590393383"
+            - cell "Offline"
+            - cell:
+              - button [ref=f12e219]
+              - button [ref=f12e220]
+          - row "Brad Pitt Dr. Kishan D 6/9/2026 , 8:00 AM , 8:00 AM +918590393383 Offline":
+            - cell:
+              - button [ref=f12e221]
+            - cell "Brad Pitt"
+            - cell "Dr. Kishan D"
+            - cell "6/9/2026 , 8:00 AM , 8:00 AM"
+            - cell "+918590393383"
+            - cell "Offline"
+            - cell:
+              - button [ref=f12e227]
+              - button [ref=f12e228]
+          - row "Brad Pitt Dr. Kishan D 6/9/2026 , 8:30 AM , 8:30 AM +918590393383 Offline":
+            - cell:
+              - button [ref=f12e229]
+            - cell "Brad Pitt"
+            - cell "Dr. Kishan D"
+            - cell "6/9/2026 , 8:30 AM , 8:30 AM"
+            - cell "+918590393383"
+            - cell "Offline"
+            - cell:
+              - button [ref=f12e235]
+              - button [ref=f12e236]
+    - group:
+      - button "10" [ref=f12e237]
+      - button "First page" [disabled] [ref=f12e238]
+      - button "Previous page" [disabled] [ref=f12e239]
+      - button "Next page" [ref=f12e240]
+      - button "Last page" [ref=f12e241]
+      - generic [ref=f12e242]: "Rows per page:"
+      - generic [ref=f12e243]: 1–10 of 18
+  - button "0" [ref=f12e130]

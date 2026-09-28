@@ -1,0 +1,127 @@
+- group "To make healthcare accessible to all" [ref=f8e9]:
+  - button [ref=f8e10]
+  - button [ref=f8e11]:
+    - group "Narayana hospital" [ref=f8e12]
+  - button "Admin" [ref=f8e13]
+  - button "Outpatient" [active] [ref=f8e131]
+  - button "Laboratory" [ref=f8e15]
+  - button "Pharmacy" [ref=f8e16]
+  - button "Inpatient" [ref=f8e17]
+  - button "Home Care" [ref=f8e18]
+  - group:
+    - generic [ref=f8e132]: Today’s Tasks
+    - generic [ref=f8e133]: Today’s Pending Tasks
+    - generic [ref=f8e134]: Today’s Completed Task
+    - generic [ref=f8e135]: Revenue
+    - generic [ref=f8e136]: "3"
+    - generic [ref=f8e137]: "3"
+    - generic [ref=f8e138]: "2"
+    - generic [ref=f8e139]: "3000"
+    - generic [ref=f8e140]: Patient Search
+    - textbox "Enter the patient's name or phone number." [ref=f8e142]
+    - button [ref=f8e143]
+    - button "New Patient" [ref=f8e144]
+    - generic [ref=f8e145]: List of Tasks
+    - textbox "Search tasks by patient name or doctor name." [ref=f8e147]
+    - button "Mode" [ref=f8e148]
+    - button [ref=f8e149]
+    - group:
+      - table:
+        - row "Patient Name Doctor Date & Time Mob. No Mode Action":
+          - cell:
+            - button [ref=f8e150]
+          - cell "Patient Name"
+          - cell "Doctor"
+          - cell "Date & Time"
+          - cell "Mob. No"
+          - cell "Mode"
+          - cell "Action"
+    - group:
+      - group:
+        - table:
+          - row "Brad Pitt Dr. Kishan D 6/9/2026 , 9:00 AM , 9:00 AM +918590393383 Offline":
+            - cell:
+              - button [ref=f8e157]
+            - cell "Brad Pitt"
+            - cell "Dr. Kishan D"
+            - cell "6/9/2026 , 9:00 AM , 9:00 AM"
+            - cell "+918590393383"
+            - cell "Offline"
+            - cell:
+              - button [ref=f8e163]
+              - button [ref=f8e164]
+          - row "Brad Pitt Dr. Kishan D 7/9/2026 , 8:30 AM , 8:30 AM +918590393383 Offline":
+            - cell:
+              - button [ref=f8e165]
+            - cell "Brad Pitt"
+            - cell "Dr. Kishan D"
+            - cell "7/9/2026 , 8:30 AM , 8:30 AM"
+            - cell "+918590393383"
+            - cell "Offline"
+            - cell:
+              - button [ref=f8e171]
+              - button [ref=f8e172]
+          - row "Brad Pitt Dr. Kishan D 7/9/2026 , 9:00 AM , 9:00 AM +918590393383 Offline":
+            - cell:
+              - button [ref=f8e173]
+            - cell "Brad Pitt"
+            - cell "Dr. Kishan D"
+            - cell "7/9/2026 , 9:00 AM , 9:00 AM"
+            - cell "+918590393383"
+            - cell "Offline"
+            - cell:
+              - button [ref=f8e179]
+              - button [ref=f8e180]
+          - row "Brad Pitt Dr. Kishan D 7/9/2026 , 10:30 AM , 10:30 AM +918590393383 Offline":
+            - cell:
+              - button [ref=f8e181]
+            - cell "Brad Pitt"
+            - cell "Dr. Kishan D"
+            - cell "7/9/2026 , 10:30 AM , 10:30 AM"
+            - cell "+918590393383"
+            - cell "Offline"
+            - cell:
+              - button [ref=f8e187]
+              - button [ref=f8e188]
+          - row "Brad Pitt Dr. Kishan D 8/9/2026 , 8:00 AM , 8:00 AM +918590393383 Offline":
+            - cell:
+              - button [ref=f8e189]
+            - cell "Brad Pitt"
+            - cell "Dr. Kishan D"
+            - cell "8/9/2026 , 8:00 AM , 8:00 AM"
+            - cell "+918590393383"
+            - cell "Offline"
+            - cell:
+              - button [ref=f8e195]
+              - button [ref=f8e196]
+          - row "Brad Pitt Dr. Kishan D 8/9/2026 , 9:00 AM , 9:00 AM +918590393383 Offline":
+            - cell:
+              - button [ref=f8e197]
+            - cell "Brad Pitt"
+            - cell "Dr. Kishan D"
+            - cell "8/9/2026 , 9:00 AM , 9:00 AM"
+            - cell "+918590393383"
+            - cell "Offline"
+            - cell:
+              - button [ref=f8e203]
+              - button [ref=f8e204]
+          - row "Brad Pitt Dr. Kishan D 8/9/2026 , 9:30 AM , 9:30 AM +918590393383 Offline":
+            - cell:
+              - button [ref=f8e205]
+            - cell "Brad Pitt"
+            - cell "Dr. Kishan D"
+            - cell "8/9/2026 , 9:30 AM , 9:30 AM"
+            - cell "+918590393383"
+            - cell "Offline"
+            - cell:
+              - button [ref=f8e211]
+              - button [ref=f8e212]
+    - group:
+      - generic [ref=f8e242]: "Rows per page:"
+      - button "10" [ref=f8e237]
+      - generic [ref=f8e243]: 11–17 of 17
+      - button "First page" [ref=f8e238]
+      - button "Previous page" [ref=f8e239]
+      - button "Next page" [disabled] [ref=f8e240]
+      - button "Last page" [disabled] [ref=f8e241]
+  - button "0" [ref=f8e130]

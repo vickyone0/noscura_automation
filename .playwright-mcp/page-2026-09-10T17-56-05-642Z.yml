@@ -1,0 +1,117 @@
+- group "To make healthcare accessible to all" [ref=e12] [cursor=pointer]:
+  - button [ref=e13]
+  - button [ref=e14]:
+    - group "Narayana hospital" [ref=e15]
+  - button "Admin" [ref=e16]
+  - button "Outpatient" [ref=e17]
+  - button "Laboratory" [active] [ref=e18]
+  - button "Pharmacy" [ref=e19]
+  - button "Inpatient" [ref=e20]
+  - button "Home Care" [ref=e21]
+  - group:
+    - group:
+      - generic [ref=e122]: Today's Tasks
+      - generic [ref=e123]: Completed Tasks
+      - generic [ref=e124]: Pending Tasks
+      - generic [ref=e125]: Revenue
+      - generic [ref=e126]: "13"
+      - generic [ref=e127]: "7"
+      - generic [ref=e128]: "6"
+      - generic [ref=e129]: 3,000
+      - group:
+        - generic [ref=e130]: Patient Search
+        - textbox "Enter the patient's name or phone number." [ref=e132]
+        - button [ref=e133]
+        - button "New Patient" [ref=e134]
+      - generic [ref=e135]: List of Tasks
+      - textbox "Search tasks by Transaction ID, Contact number or Patient name." [ref=e137]
+      - button [ref=e138]
+      - group:
+        - table:
+          - row "Patinet Name Date & Time Mob. No Transaction ID Origin Action":
+            - cell:
+              - button [ref=e139]
+            - cell "Patinet Name"
+            - cell "Date & Time"
+            - cell "Mob. No"
+            - cell "Transaction ID"
+            - cell "Origin"
+            - cell "Action"
+      - group:
+        - group:
+          - table:
+            - row "Brad Pitt 10/9/2026,9:42 AM +918590393383 LS1789013544 Lab":
+              - cell:
+                - button [ref=e146]
+              - cell "Brad Pitt"
+              - cell "10/9/2026,9:42 AM"
+              - cell "+918590393383"
+              - cell "LS1789013544"
+              - cell "Lab"
+              - cell:
+                - button [ref=e152]
+                - button [ref=e153]
+            - row "Brad Pitt 10/9/2026,9:49 AM +918590393383 LS1789013967 Lab":
+              - cell:
+                - button [ref=e154]
+              - cell "Brad Pitt"
+              - cell "10/9/2026,9:49 AM"
+              - cell "+918590393383"
+              - cell "LS1789013967"
+              - cell "Lab"
+              - cell:
+                - button [ref=e160]
+                - button [ref=e161]
+            - row "Brad Pitt 10/9/2026,9:56 AM +918590393383 LS1789014360 Lab":
+              - cell:
+                - button [ref=e162]
+              - cell "Brad Pitt"
+              - cell "10/9/2026,9:56 AM"
+              - cell "+918590393383"
+              - cell "LS1789014360"
+              - cell "Lab"
+              - cell:
+                - button [ref=e168]
+                - button [ref=e169]
+            - row "Brad Pitt 10/9/2026,9:57 AM +918590393383 LS1789014476 Lab":
+              - cell:
+                - button [ref=e170]
+              - cell "Brad Pitt"
+              - cell "10/9/2026,9:57 AM"
+              - cell "+918590393383"
+              - cell "LS1789014476"
+              - cell "Lab"
+              - cell:
+                - button [ref=e176]
+                - button [ref=e177]
+            - row "Brad Pitt 10/9/2026,10:02 AM +918590393383 LS1789014762 Lab":
+              - cell:
+                - button [ref=e178]
+              - cell "Brad Pitt"
+              - cell "10/9/2026,10:02 AM"
+              - cell "+918590393383"
+              - cell "LS1789014762"
+              - cell "Lab"
+              - cell:
+                - button [ref=e184]
+                - button [ref=e185]
+            - row "Brad Pitt 10/9/2026,10:13 AM +918590393383 LS1789015420 Lab":
+              - cell:
+                - button [ref=e186]
+              - cell "Brad Pitt"
+              - cell "10/9/2026,10:13 AM"
+              - cell "+918590393383"
+              - cell "LS1789015420"
+              - cell "Lab"
+              - cell:
+                - button [ref=e192]
+                - button [ref=e193]
+      - group:
+        - generic [ref=e194]: "Rows per page:"
+        - button "10" [ref=e195]
+        - generic [ref=e196]: 1–6 of 6
+        - button "First page" [disabled] [ref=e197]
+        - button "Previous page" [disabled] [ref=e198]
+        - button "Next page" [disabled] [ref=e199]
+        - button "Last page" [disabled] [ref=e200]
+  - button "0" [ref=e121]

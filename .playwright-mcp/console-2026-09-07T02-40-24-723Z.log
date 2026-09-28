@@ -1,0 +1,121 @@
+[    1116ms] [WARNING] Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading @ https://maps.googleapis.com/maps/api/js?key=AIzaSyDrMhmHA8NmD_jRci7UQuYWNWsPC4EZgmk:329
+[    3766ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://admin-test.noscura.net/newHomeAdmin?selectedOption=1:0
+[    5586ms] Error
+[    5588ms] Error
+[   61313ms] Error
+[   91063ms] [LOG] Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[   91064ms] [LOG]     at SemanticsObject._visitDepthFirstInTraversalOrder$1 (https://admin-test.noscura.net/main.dart.js:232524:56) @ https://admin-test.noscura.net/main.dart.js:202564
+[   91064ms] [LOG]     at SemanticsObject._visitDepthFirstInTraversalOrder$1 (https://admin-test.noscura.net/main.dart.js:232524:57) @ https://admin-test.noscura.net/main.dart.js:202564
+[   91064ms] [LOG]     at SemanticsObject._visitDepthFirstInTraversalOrder$1 (https://admin-test.noscura.net/main.dart.js:232524:57) @ https://admin-test.noscura.net/main.dart.js:202564
+[   91065ms] [LOG]     at SemanticsObject._visitDepthFirstInTraversalOrder$1 (https://admin-test.noscura.net/main.dart.js:232524:57) @ https://admin-test.noscura.net/main.dart.js:202564
+[   91065ms] [LOG]     at SemanticsObject._visitDepthFirstInTraversalOrder$1 (https://admin-test.noscura.net/main.dart.js:232524:57) @ https://admin-test.noscura.net/main.dart.js:202564
+[   91065ms] [LOG]     at SemanticsObject._visitDepthFirstInTraversalOrder$1 (https://admin-test.noscura.net/main.dart.js:232524:57) @ https://admin-test.noscura.net/main.dart.js:202564
+[   91065ms] [LOG]     at SemanticsObject._visitDepthFirstInTraversalOrder$1 (https://admin-test.noscura.net/main.dart.js:232524:57) @ https://admin-test.noscura.net/main.dart.js:202564
+[   91065ms] [LOG]     at SemanticsObject._visitDepthFirstInTraversalOrder$1 (https://admin-test.noscura.net/main.dart.js:232524:57) @ https://admin-test.noscura.net/main.dart.js:202564
+[   91065ms] [LOG]     at SemanticsObject._visitDepthFirstInTraversalOrder$1 (https://admin-test.noscura.net/main.dart.js:232524:57) @ https://admin-test.noscura.net/main.dart.js:202564
+[   91065ms] [LOG]     at EngineSemanticsOwner._finalizeTree$0 (https://admin-test.noscura.net/main.dart.js:232628:16) @ https://admin-test.noscura.net/main.dart.js:202564
+[   91171ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[   91357ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[   91400ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[   91424ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[   91496ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[   91558ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[   91780ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  126382ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  126441ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  152266ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  175396ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  175420ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  175437ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  175527ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  175533ms] Error
+[  175605ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  175678ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  231533ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  231657ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  265081ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  265096ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  265182ms] Error
+[  327184ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  327402ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  327461ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  327468ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  344605ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  347351ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  347379ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  347394ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  347411ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  349470ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  349474ms] Error
+[  349540ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  402741ms] [LOG] FloatingActionButton pressed ... @ https://admin-test.noscura.net/main.dart.js:202564
+[  402761ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  402851ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  480655ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  498262ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  498311ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  524542ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  524698ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  524753ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  524801ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  524866ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  524916ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  524963ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  565372ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  565424ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  565470ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  565520ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  565565ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  565616ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  565676ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  717007ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  760123ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  782224ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  789101ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  789125ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  789148ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  791115ms] Error
+[  791205ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  791265ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  791579ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  797890ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  805788ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  812214ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  812240ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  812255ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  812276ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  814344ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  814407ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  815329ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  821478ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  823937ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  830479ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  830503ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  830516ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  832551ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  832610ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  838982ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  845312ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  845340ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  845352ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  845368ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  847439ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  847515ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  847895ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  855965ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  855988ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  856001ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  856017ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  858083ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  858152ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  859819ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  881670ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  884954ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  887372ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  887385ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  889243ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  889265ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  889277ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  891326ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  891399ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564
+[  891745ms] [LOG] Another exception was thrown: Null check operator used on a null value @ https://admin-test.noscura.net/main.dart.js:202564

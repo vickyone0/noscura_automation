@@ -1,0 +1,16 @@
+- generic [ref=e5]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic [ref=e6]: Sign in
+          - generic [ref=e7]: Welcome Back! Please enter your details.
+          - button "Email" [ref=e8]
+          - button "Phone" [ref=e9]
+          - generic [ref=e10]: Email
+          - textbox "Enter your email" [active] [ref=e12]
+          - generic [ref=e13]: Password
+          - textbox "Enter your password" [ref=e15]
+          - button [ref=e16]
+          - button "Forgot password?" [ref=e17]
+          - button "Log In" [ref=e18]

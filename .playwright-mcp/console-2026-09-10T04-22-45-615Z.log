@@ -1,0 +1,78 @@
+[     151ms] [WARNING] Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading @ https://maps.googleapis.com/maps/api/js?key=AIzaSyDrMhmHA8NmD_jRci7UQuYWNWsPC4EZgmk:329
+[     788ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://admin-test.noscura.net/newHomeAdmin?selectedOption=1:0
+[    1241ms] Error
+[    1241ms] [WARNING] [2026-09-10T04:22:46.855Z]  @firebase/auth: Auth (11.7.0): Error while retrieving App Check token: FirebaseError: AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error). @ https://www.gstatic.com/firebasejs/11.7.0/firebase-auth.js:0
+[    1665ms] Error
+[    1672ms] Error
+[   45550ms] Error
+[ 1375357ms] [ERROR] Failed to load resource: net::ERR_QUIC_PROTOCOL_ERROR.QUIC_PACKET_WRITE_ERROR @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?gsessionid=ubrDt2fNZLRP_aqw9dK9hXrnYnbIfwnBV92rDHbk9T8AjC1DeEO3xA&VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&RID=rpc&SID=L6m5UfXTS60cHQHBUGcoiw&AID=6663&CI=0&TYPE=xmlhttp&zx=zc8njh75eged&t=1:0
+[ 1375401ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?gsessionid=ubrDt2fNZLRP_aqw9dK9hXrnYnbIfwnBV92rDHbk9T8AjC1DeEO3xA&VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&RID=rpc&SID=L6m5UfXTS60cHQHBUGcoiw&AID=6862&CI=0&TYPE=xmlhttp&zx=ghr4p5p6v4wi&t=1:0
+[ 1375687ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&gsessionid=ubrDt2fNZLRP_aqw9dK9hXrnYnbIfwnBV92rDHbk9T8AjC1DeEO3xA&SID=L6m5UfXTS60cHQHBUGcoiw&RID=85719&AID=6862&zx=lz22hsxdwm18&t=1:0
+[ 1375692ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&gsessionid=ubrDt2fNZLRP_aqw9dK9hXrnYnbIfwnBV92rDHbk9T8AjC1DeEO3xA&SID=L6m5UfXTS60cHQHBUGcoiw&RID=85720&TYPE=terminate&zx=lqgt9jvhl2p1:0
+[ 1375694ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://admin-test.noscura.net/assets/AssetManifest.bin.json:0
+[ 1375697ms] [WARNING] Error while trying to load an asset: Flutter Web engine failed to complete HTTP request to fetch "assets/AssetManifest.bin.json": TypeError: Failed to fetch @ https://admin-test.noscura.net/main.dart.js:225232
+[19580073ms] [LOG] Error: google_fonts was unable to load font Sora-SemiBold because the following exception occurred:
+Unable to load asset: "AssetManifest.bin.json".
+The asset does not exist or has empty data. @ https://admin-test.noscura.net/main.dart.js:203797
+[19580074ms] [LOG] If troubleshooting doesn't solve the problem, please file an issue at https://github.com/flutter/flutter/issues/new/choose.
+ @ https://admin-test.noscura.net/main.dart.js:203797
+[19580079ms] Error
+    at Object.wrapException (https://admin-test.noscura.net/main.dart.js:8544:47)
+    at PlatformAssetBundle_load_closure.call$1 (https://admin-test.noscura.net/main.dart.js:364810:17)
+    at _RootZone.runUnary$2$2 (https://admin-test.noscura.net/main.dart.js:246542:18)
+    at _Future__propagateToListeners_handleValueCallback.call$0 (https://admin-test.noscura.net/main.dart.js:244560:51)
+    at Object._Future__propagateToListeners (https://admin-test.noscura.net/main.dart.js:11868:93)
+    at _Future._completeWithValue$1 (https://admin-test.noscura.net/main.dart.js:244377:9)
+    at _Future__asyncCompleteWithValue_closure.call$0 (https://admin-test.noscura.net/main.dart.js:244488:18)
+    at Object._microtaskLoop (https://admin-test.noscura.net/main.dart.js:11929:24)
+    at StaticClosure._startMicrotaskLoop (https://admin-test.noscura.net/main.dart.js:11935:11)
+    at _AsyncRun__initializeScheduleImmediate_internalCallback.call$1 (https://admin-test.noscura.net/main.dart.js:243350:9)
+[19580079ms] Error
+[19580431ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://admin-test.noscura.net/assets/AssetManifest.bin.json:0
+[19580432ms] [WARNING] Error while trying to load an asset: Flutter Web engine failed to complete HTTP request to fetch "assets/AssetManifest.bin.json": TypeError: Failed to fetch @ https://admin-test.noscura.net/main.dart.js:225232
+[19580674ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Ftesting-database-pearl%2Fdatabases%2F(default)&RID=94355&CVER=22&X-HTTP-Session-Id=gsessionid&zx=1q9wkn2d5nmn&t=1:0
+[19580676ms] [WARNING] [2026-09-10T09:49:06.289Z]  @firebase/firestore: Firestore (11.7.0): WebChannelConnection RPC 'Listen' stream 0x7fd56191 transport errored. Name: undefined Message: undefined @ https://www.gstatic.com/firebasejs/11.7.0/firebase-firestore.js:0
+[19580679ms] [LOG] Error: google_fonts was unable to load font Sora-SemiBold because the following exception occurred:
+Unable to load asset: "AssetManifest.bin.json".
+The asset does not exist or has empty data. @ https://admin-test.noscura.net/main.dart.js:203797
+[19580680ms] [LOG] If troubleshooting doesn't solve the problem, please file an issue at https://github.com/flutter/flutter/issues/new/choose.
+ @ https://admin-test.noscura.net/main.dart.js:203797
+[19580681ms] Error
+    at Object.wrapException (https://admin-test.noscura.net/main.dart.js:8544:47)
+    at PlatformAssetBundle_load_closure.call$1 (https://admin-test.noscura.net/main.dart.js:364810:17)
+    at _RootZone.runUnary$2$2 (https://admin-test.noscura.net/main.dart.js:246542:18)
+    at _Future__propagateToListeners_handleValueCallback.call$0 (https://admin-test.noscura.net/main.dart.js:244560:51)
+    at Object._Future__propagateToListeners (https://admin-test.noscura.net/main.dart.js:11868:93)
+    at _Future._completeWithValue$1 (https://admin-test.noscura.net/main.dart.js:244377:9)
+    at _Future__asyncCompleteWithValue_closure.call$0 (https://admin-test.noscura.net/main.dart.js:244488:18)
+    at Object._microtaskLoop (https://admin-test.noscura.net/main.dart.js:11929:24)
+    at StaticClosure._startMicrotaskLoop (https://admin-test.noscura.net/main.dart.js:11935:11)
+    at _AsyncRun__initializeScheduleImmediate_internalCallback.call$1 (https://admin-test.noscura.net/main.dart.js:243350:9)
+[19580681ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/images/cleardot.gif?zx=odavvihx5wsj:0
+[19580708ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[19580885ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[19580896ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[19580963ms] Error
+[19580963ms] [WARNING] [2026-09-10T09:49:06.577Z]  @firebase/auth: Auth (11.7.0): Error while retrieving App Check token: FirebaseError: AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error). @ https://www.gstatic.com/firebasejs/11.7.0/firebase-auth.js:0
+[19580964ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[19580971ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://securetoken.googleapis.com/v1/token?key=AIzaSyA60TnweDGD4Q3Aw14LiqTik2BW7tQT75k:0
+[19581033ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[19581036ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[19581040ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[19581044ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[19582006ms] Error
+[19582006ms] [WARNING] [2026-09-10T09:49:07.620Z]  @firebase/auth: Auth (11.7.0): Error while retrieving App Check token: FirebaseError: AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error). @ https://www.gstatic.com/firebasejs/11.7.0/firebase-auth.js:0
+[19582007ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://securetoken.googleapis.com/v1/token?key=AIzaSyA60TnweDGD4Q3Aw14LiqTik2BW7tQT75k:0
+[19582008ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[19582009ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[19582010ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[19582010ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/recaptcha/enterprise/clr?k=6LebS5ktAAAAAE5iRr4bGPt8yoO14g_G4uxCm6DG:0
+[19583538ms] Error
+[19583537ms] [WARNING] [2026-09-10T09:49:09.152Z]  @firebase/auth: Auth (11.7.0): Error while retrieving App Check token: FirebaseError: AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error). @ https://www.gstatic.com/firebasejs/11.7.0/firebase-auth.js:0
+[19585117ms] Error
+[19585778ms] [WARNING] Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading @ https://maps.googleapis.com/maps/api/js?key=AIzaSyDrMhmHA8NmD_jRci7UQuYWNWsPC4EZgmk:329
+[19594879ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://admin-test.noscura.net/newHomeAdmin?selectedOption=1&tabSelected=0:0
+[19595482ms] Error
+[19595482ms] [WARNING] [2026-09-10T09:49:21.096Z]  @firebase/auth: Auth (11.7.0): Error while retrieving App Check token: FirebaseError: AppCheck: ReCAPTCHA error. (appCheck/recaptcha-error). @ https://www.gstatic.com/firebasejs/11.7.0/firebase-auth.js:0
+[19596440ms] Error
+[19596459ms] Error
