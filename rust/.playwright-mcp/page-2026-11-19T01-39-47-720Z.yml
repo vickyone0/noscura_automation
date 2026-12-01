@@ -1,0 +1,7 @@
+- generic [ref=e19]:
+  - alertdialog:
+    - generic "Alert":
+      - generic [ref=e20]:
+        - generic [active]: Unable to Sign In
+      - generic: Please enter your password.
+      - button "OK" [ref=e22]

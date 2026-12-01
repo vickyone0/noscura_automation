@@ -1,0 +1,38 @@
+name: Run Site Tests
+
+on:
+  workflow_dispatch:
+    inputs:
+      base_url:
+        description: "Site URL to test"
+        required: true
+  repository_dispatch:
+    types: [site-deployed]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      BASE_URL: ${{ inputs.base_url || github.event.client_payload.url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2        # caches builds so reruns are fast
+
+      - name: Wait until the site is up
+        run: |
+          for i in $(seq 1 30); do
+            code=$(curl -s -o /dev/null -w "%{http_code}" "$BASE_URL" || true)
+            [ "$code" = "200" ] && echo "Site is up" && exit 0
+            echo "Waiting ($i) status: $code"; sleep 10
+          done
+          echo "Site never became ready"; exit 1
+
+      # Only needed if your tests drive a real browser (see below)
+      - uses: browser-actions/setup-chrome@v1
+        id: chrome
+      - uses: nanasess/setup-chromedriver@v2
+
+      - name: Run tests
+        run: cargo test -- --nocapture

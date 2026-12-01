@@ -1,0 +1,19 @@
+- generic [ref=f5e2062]:
+  - dialog:
+    - group:
+      - generic [ref=f5e2063]: Book Appointments
+      - generic [ref=f5e2064]: Schedule a consultation with our healthcare professionals
+      - button [ref=f5e2065]
+      - generic [ref=f5e2066]: Appointment Mode*
+      - button "Offline":
+        - group "Offline" [ref=f5e2067]
+      - generic [ref=f5e2068]: Centre*
+      - button "Narayana hospital":
+        - group "Narayana hospital" [ref=f5e2069]
+      - generic [ref=f5e2070]: Department*
+      - button "Please select..." [ref=f5e2071]
+      - generic [ref=f5e2072]: Any Symptoms
+      - 'textbox "e.g.: Feeling very tired, weak, or low energy." [active] [ref=f5e2074]'
+      - generic [ref=f5e2075]: Any Allergies
+      - 'textbox "e.g.: Any medicine allergies or other allergies" [ref=f5e2077]'
+      - generic [ref=f5e2078]: Please select doctor.

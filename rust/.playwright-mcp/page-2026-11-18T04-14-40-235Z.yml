@@ -1,0 +1,90 @@
+- generic [ref=f5e4] [cursor=pointer]:
+  - generic: Name is required
+  - group "To make healthcare accessible to all Create New Patient" [ref=f5e451]:
+    - button [ref=f5e353]
+    - button "Narayana hospital"
+    - button [ref=f5e354]
+    - button "Basic Registration" [active] [ref=f5e355]
+    - button "Advanced Registration" [ref=f5e356]
+    - generic:
+      - group:
+        - generic [ref=f5e977]: Patient Information
+        - button "Capture Picture" [ref=f5e979]
+        - generic [ref=f5e980]: Patient Full Name *
+        - generic [ref=f5e981]:
+          - textbox "john doe" [invalid] [ref=f5e982]
+          - generic [ref=f5e983]: Name is required
+        - generic [ref=f5e984]: Gender *
+        - radiogroup:
+          - radio "Male" [ref=f5e985]
+          - radio "Female" [ref=f5e986]
+          - radio "Other" [ref=f5e987]
+        - generic [ref=f5e988]: Patient ID
+        - radiogroup:
+          - radio "Auto" [checked] [ref=f5e989]
+          - radio "Manual" [ref=f5e990]
+        - generic [ref=f5e991]: Age *
+        - radiogroup:
+          - radio "Age" [checked] [ref=f5e992]
+          - radio "Date Of Birth" [ref=f5e993]
+        - textbox [ref=f5e995]
+        - textbox "Age" [ref=f5e997]
+        - textbox "Month" [ref=f5e999]
+        - checkbox [ref=f5e1000]
+        - generic [ref=f5e1001]: Primary Mobile Number *
+        - button "India":
+          - group "India" [ref=f5e1003]
+        - generic [ref=f5e1004]: "+91"
+        - generic [ref=f5e1005]:
+          - textbox "87XXX XXX45" [invalid] [ref=f5e1006]
+          - generic [ref=f5e1007]: Field is required
+        - generic [ref=f5e1008]: Unknown / Unavailable
+        - generic [ref=f5e1009]: Marital Status
+        - radiogroup:
+          - radio "Single" [ref=f5e1010]
+          - radio "Married" [ref=f5e1011]
+          - radio "Widowed" [ref=f5e1012]
+          - radio "Divorced" [ref=f5e1013]
+          - radio "Separated" [ref=f5e1014]
+        - generic [ref=f5e1015]: Blood Group
+        - generic [ref=f5e1016]: Registration Date & Time*
+        - button "Please select..." [ref=f5e1017]
+        - button "18/11/2026,9:44 AM" [ref=f5e1018]
+        - generic [ref=f5e1019]: Contact Information
+        - generic [ref=f5e1020]: Email Address
+        - generic [ref=f5e1021]: WhatsApp Number
+        - textbox "yourmail@mail.com" [ref=f5e1023]
+        - textbox "87XXX XXX45" [ref=f5e1025]
+        - generic [ref=f5e406]: Guardian Name
+        - generic [ref=f5e407]: Guardian Relationship
+        - textbox "john doe" [ref=f5e1027]
+        - button "Please select..." [ref=f5e1028]
+        - generic [ref=f5e1029]: Guardian Contact
+        - generic [ref=f5e1030]: Secondary / Emergency Contact
+        - textbox "87XXX XXX45" [ref=f5e1032]
+        - textbox "87XXX XXX45" [ref=f5e1034]
+        - generic [ref=f5e1035]: Current Address & Location
+        - generic [ref=f5e1036]: Location
+        - generic [ref=f5e1037]: Address
+        - radiogroup:
+          - radio "Coordinates" [ref=f5e1038]
+          - radio "Place Picker" [checked] [ref=f5e1039]
+        - 'textbox "e.g., : hsr layout" [ref=f5e1041]'
+        - textbox "Enter complete address" [ref=f5e1043]
+        - generic [ref=f5e1044]: Current House / Street / Locality
+        - generic [ref=f5e1045]: Current City / District
+        - textbox "Current House / Street / Locality" [ref=f5e1047]
+        - textbox "Current City / District" [ref=f5e1049]
+        - generic [ref=f5e1050]: Current State / Province
+        - generic [ref=f5e1051]: Current Country
+        - textbox "Current State / Province" [ref=f5e1053]
+        - textbox [ref=f5e1055]
+        - generic [ref=f5e1056]: Current Pincode
+        - textbox "Current Pincode" [ref=f5e1058]
+        - generic [ref=f5e1059]: Address Valid From
+        - generic [ref=f5e1060]: Address Valid Until
+        - button "Select Date and Time" [ref=f5e1061]
+        - button "Select Date and Time" [ref=f5e1062]
+    - button "Next Advance Registration" [ref=f5e1063]
+    - button "Save Patient" [ref=f5e446]
+    - button "Cancel" [ref=f5e447]

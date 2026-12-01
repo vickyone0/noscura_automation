@@ -1,0 +1,11 @@
+- group [ref=f5e2116] [cursor=pointer]:
+  - button "Dismiss" [ref=f5e2117]
+  - generic "Navigation menu":
+    - group:
+      - button "Dashboard" [ref=f5e2118]
+      - button "Health Records New" [ref=f5e2119]
+      - button "Template Manager" [ref=f5e2120]
+      - button "Completed" [ref=f5e2121]
+      - button "Profile & Calendar" [ref=f5e2122]
+      - button "Settings" [ref=f5e2123]
+      - button "Logout" [ref=f5e2124]

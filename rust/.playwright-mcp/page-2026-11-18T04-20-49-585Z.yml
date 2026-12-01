@@ -1,0 +1,7 @@
+- generic [ref=f5e1850]:
+  - alertdialog:
+    - generic "Alert":
+      - generic [ref=f5e1851]:
+        - generic [active]: Alert!!
+      - generic: Please enter all mandatory fields.
+      - button "Ok" [ref=f5e1853]

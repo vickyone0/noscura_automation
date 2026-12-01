@@ -1,0 +1,32 @@
+- group "To make healthcare accessible to all Patients" [ref=f5e2277]:
+  - button [ref=f5e2278]
+  - button "Narayana hospital"
+  - button [ref=f5e2279]
+  - group:
+    - generic [ref=f5e2280]: Search & Filter
+    - textbox [ref=f5e2333]: QATestValidation
+    - button [active] [ref=f5e2283]
+    - group:
+      - table:
+        - row "Patient Name Mob. No Health ID Action":
+          - cell "Patient Name"
+          - cell "Mob. No"
+          - cell "Health ID"
+          - cell "Action"
+    - group:
+      - group:
+        - table:
+          - row "QATestValidation +9112345 NC1182":
+            - cell "QATestValidation"
+            - cell "+9112345"
+            - cell "NC1182"
+            - cell:
+              - button [ref=f5e2290]
+    - group:
+      - generic [ref=f5e2326]: "Rows per page:"
+      - button "10" [ref=f5e2327]
+      - generic [ref=f5e2328]: 1–1 of 1
+      - button "First page" [disabled] [ref=f5e2329]
+      - button "Previous page" [disabled] [ref=f5e2330]
+      - button "Next page" [disabled] [ref=f5e2331]
+      - button "Last page" [disabled] [ref=f5e2332]

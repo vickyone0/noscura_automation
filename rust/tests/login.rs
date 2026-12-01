@@ -41,6 +41,9 @@ async fn user_can_log_in_with_a_valid_email_and_password() -> anyhow::Result<()>
         .launch_with_options(noscura_e2e::support::config::launch_options())
         .await?;
     let context = browser.new_context().await?;
+    if let Some(script) = config::app_check_init_script() {
+        context.add_init_script(&script).await?;
+    }
     let page = context.new_page().await?;
 
     let form = open_login_form(&page).await?;
@@ -72,6 +75,9 @@ async fn login_is_rejected_for_a_badly_formatted_email() -> anyhow::Result<()> {
         .launch_with_options(noscura_e2e::support::config::launch_options())
         .await?;
     let context = browser.new_context().await?;
+    if let Some(script) = config::app_check_init_script() {
+        context.add_init_script(&script).await?;
+    }
     let page = context.new_page().await?;
 
     let form = open_login_form(&page).await?;
@@ -109,6 +115,9 @@ async fn login_is_rejected_for_a_well_formed_but_unregistered_email() -> anyhow:
         .launch_with_options(noscura_e2e::support::config::launch_options())
         .await?;
     let context = browser.new_context().await?;
+    if let Some(script) = config::app_check_init_script() {
+        context.add_init_script(&script).await?;
+    }
     let page = context.new_page().await?;
 
     let form = open_login_form(&page).await?;

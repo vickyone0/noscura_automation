@@ -1,0 +1,84 @@
+- group "To make healthcare accessible to all Patients" [ref=f5e2277]:
+  - button [ref=f5e2278]
+  - button "Narayana hospital"
+  - button [ref=f5e2279]
+  - group:
+    - generic [ref=f5e2280]: Search & Filter
+    - textbox "Enter the patient's name or phone number." [ref=f5e2282]
+    - button [ref=f5e2283]
+    - group:
+      - table:
+        - row "Patient Name Mob. No Health ID Action":
+          - cell "Patient Name"
+          - cell "Mob. No"
+          - cell "Health ID"
+          - cell "Action"
+    - group:
+      - group:
+        - table:
+          - row "+91 NC1171":
+            - cell "+91"
+            - cell "NC1171"
+            - cell:
+              - button [ref=f5e2290]
+          - row "+918590393383 NC1165":
+            - cell "+918590393383"
+            - cell "NC1165"
+            - cell:
+              - button [ref=f5e2293]
+          - row "Abhinav +911111111111 36877":
+            - cell "Abhinav"
+            - cell "+911111111111"
+            - cell "36877"
+            - cell:
+              - button [ref=f5e2297]
+          - row "Agent +918590393383 NC1157":
+            - cell "Agent"
+            - cell "+918590393383"
+            - cell "NC1157"
+            - cell:
+              - button [ref=f5e2301]
+          - row "Alan +918590 NC1000":
+            - cell "Alan"
+            - cell "+918590"
+            - cell "NC1000"
+            - cell:
+              - button [ref=f5e2305]
+          - row "Alan Turing +918590393383 NC10000042":
+            - cell "Alan Turing"
+            - cell "+918590393383"
+            - cell "NC10000042"
+            - cell:
+              - button [ref=f5e2309]
+          - row "Alan Walker +918590393383 10000009":
+            - cell "Alan Walker"
+            - cell "+918590393383"
+            - cell "10000009"
+            - cell:
+              - button [ref=f5e2313]
+          - row "Alwyn +918606165457 NC10000064":
+            - cell "Alwyn"
+            - cell "+918606165457"
+            - cell "NC10000064"
+            - cell:
+              - button [ref=f5e2317]
+          - row "Aneesh +91978465132 NC10000018":
+            - cell "Aneesh"
+            - cell "+91978465132"
+            - cell "NC10000018"
+            - cell:
+              - button [ref=f5e2321]
+          - row "Anil +91123654789 NC1159":
+            - cell "Anil"
+            - cell "+91123654789"
+            - cell "NC1159"
+            - cell:
+              - button [ref=f5e2325]
+    - group:
+      - generic [ref=f5e2326]: "Rows per page:"
+      - button "10" [ref=f5e2327]
+      - generic [ref=f5e2328]: 1–10 of 100
+      - button "First page" [disabled] [ref=f5e2329]
+      - button "Previous page" [disabled] [ref=f5e2330]
+      - button "Next page" [ref=f5e2331]
+      - button "Last page" [ref=f5e2332]

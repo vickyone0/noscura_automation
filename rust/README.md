@@ -33,6 +33,21 @@ RUN_NOSCURA_LOGIN_SMOKE=1 LOGIN_EMAIL=<email> LOGIN_PASSWORD=<password> \
 
 Without `RUN_NOSCURA_LOGIN_SMOKE=1` (and credentials), tests report as skipped rather than failing.
 
+## Run in GitHub Actions
+
+The workflow at `.github/workflows/e2e.yml` runs on every push and can also be started from the repository's **Actions** tab with **Run workflow**. It installs Rust and Chromium, then runs the integration tests sequentially.
+
+Before the first run, add these repository Actions secrets under **Settings → Secrets and variables → Actions**:
+
+| Secret | Required for |
+|---|---|
+| `LOGIN_EMAIL` | Admin test account email |
+| `LOGIN_PASSWORD` | Admin test account password |
+| `APPOINTMENT_TEST_PATIENT` | Existing patient name used by the appointment booking tests |
+| `FIREBASE_APPCHECK_DEBUG_TOKEN` | Only if the test app requires an App Check debug token |
+
+These tests use the shared admin-test environment and can create or change records. Use a test account and test patient, and avoid triggering runs concurrently. GitHub does not provide repository secrets to workflows triggered from forked pull requests; the workflow is configured for pushes and manual runs instead.
+
 ### Environment variables
 
 | Variable | Purpose | Default |
@@ -40,10 +55,13 @@ Without `RUN_NOSCURA_LOGIN_SMOKE=1` (and credentials), tests report as skipped r
 | `RUN_NOSCURA_LOGIN_SMOKE` | Set to `1` to enable the smoke tests | unset (skipped) |
 | `LOGIN_EMAIL` | Admin login email | none |
 | `LOGIN_PASSWORD` | Admin login password | none |
+| `FIREBASE_APPCHECK_DEBUG_TOKEN` | Firebase App Check debug token injected into every Playwright browser context | unset |
 | `LOGIN_URL` | Login page URL | `https://admin-test.noscura.net/login` |
 | `NEW_PATIENT_URL` | New patient form URL | `https://admin-test.noscura.net/newHomeAdmin?selectedOption=1` |
 | `HEADED` | Set to `1` to run with a visible browser window instead of headless | unset (headless) |
 | `SLOW_MO_MS` | Delay (ms) padding each action; only applied when set or when `HEADED=1` (defaults to `150`) | `0` |
+
+Put these values in a local `.env` file in the project root (one `NAME=value` per line). The test configuration loads it for every integration-test binary. Keep `.env` private and use only a debug token registered in Firebase App Check for your test app.
 
 ## Layout
 

@@ -1,0 +1,7 @@
+- generic [ref=f5e1955]:
+  - alertdialog:
+    - generic "Alert":
+      - generic [ref=f5e1956]:
+        - generic [active]: Alert!!
+      - generic: Please enter valid email address.
+      - button "Ok" [ref=f5e1958]

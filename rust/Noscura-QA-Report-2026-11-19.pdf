@@ -1,0 +1,332 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 2510 >>
+stream
+BT
+/F1 8 Tf
+42 800 Td
+11 TL
+(Noscura QA Report) Tj T*
+() Tj T*
+(Noscura Release QA Report) Tj T*
+() Tj T*
+(Build under review: Release 26-11-06 \(requested\) | Test environment | QA run: 19 Nov 2026) Tj T*
+() Tj T*
+(Verdict: NOT READY. Three bugs were observed: Advanced profile text values did not reload after save, a) Tj T*
+(    five-digit phone number was accepted, and missing mandatory fields did not all receive inline errors. The) Tj T*
+(    overall test plan is incomplete; unverified checks are identified below.) Tj T*
+() Tj T*
+(Environment observed: https://admin-test.noscura.net. The page showed build label 20261117-235552-ec1ccecc;) Tj T*
+(    correspondence to the requested release label was not confirmed.) Tj T*
+() Tj T*
+(Privacy: Credentials and the App Check debug token are excluded. Only synthetic test data was used. No) Tj T*
+(    appointments were booked and no existing real records were modified.) Tj T*
+() Tj T*
+(1. Summary) Tj T*
+() Tj T*
+(Section | Total | Pass | Fail | Blocked | Not run) Tj T*
+() Tj T*
+(1. Keyboard navigation | 5 | 3* | 0 | 0 | 2) Tj T*
+() Tj T*
+(2. Form entry and saving | 6 | 0 | 1 | 0 | 5) Tj T*
+() Tj T*
+(3. Validation | 4 | 0 | 2 | 0 | 2) Tj T*
+() Tj T*
+(4. Registration navigation | 2 | 0 | 0 | 0 | 2) Tj T*
+() Tj T*
+(5. Edit Profile | 4 | 2* | 2 | 0 | 0) Tj T*
+() Tj T*
+(6. Jira regression tickets | 7 | 0 | 0 | 7 | 0) Tj T*
+() Tj T*
+(Total | 28 | 5* | 5 | 7 | 11) Tj T*
+() Tj T*
+(*Partial pass: see detailed results. Summary counts items with a recorded outcome; "Not run" items are) Tj T*
+(    unverified. Jira items are blocked because ticket descriptions/repro steps were unavailable.) Tj T*
+() Tj T*
+(2. Detailed results) Tj T*
+() Tj T*
+(ID | Result | Action and observed result | Evidence) Tj T*
+() Tj T*
+(1.1 | PASS \(partial\) | Tab and Shift+Tab traversed Advanced controls; focus was visible in a) Tj T*
+(    snapshot/screenshot. Complete traversal of every control was not confirmed. | Earlier QA screenshot:) Tj T*
+(    .playwright-mcp/page-2026-11-18T04-11-58-147Z.png) Tj T*
+() Tj T*
+(1.2 | PASS \(partial\) | Space selected a radio option; snapshot showed it checked. | Browser snapshot) Tj T*
+() Tj T*
+(1.3 | PASS | Space opened Blood Group; ArrowDown highlighted B+; Enter selected it. | Browser snapshot) Tj T*
+() Tj T*
+(1.4 | PASS | ArrowRight switched Basic to Advanced; ArrowLeft switched back. | Browser snapshots) Tj T*
+() Tj T*
+(1.5 | NOT RUN | Complete keyboard-only registration and submission was not verified. | -) Tj T*
+ET
+endstream
+endobj
+3 0 obj
+<< /Length 3167 >>
+stream
+BT
+/F1 8 Tf
+42 800 Td
+11 TL
+() Tj T*
+(2.1 | NOT RUN | Basic-only mandatory-fields submission was not verified. | -) Tj T*
+() Tj T*
+(2.2 | NOT RUN | Submission with optional Basic fields blank was not verified. | -) Tj T*
+() Tj T*
+(2.3 | FAIL | After saving synthetic Advanced values and reopening Edit Profile, Advanced text inputs were) Tj T*
+(    empty. Some radio selections remained selected. Full tab-switch retention sequence was not tested. |) Tj T*
+(    qa-advanced-profile-reopened.png) Tj T*
+() Tj T*
+(2.4 | NOT RUN | New registration saved from Advanced with values on both tabs was not verified. | -) Tj T*
+() Tj T*
+(2.5 | NOT RUN | New registration saved from Basic with values on both tabs was not verified. | -) Tj T*
+() Tj T*
+(2.6 | NOT RUN | Five or more tab toggles with mixed entries was not verified. | -) Tj T*
+() Tj T*
+(3.1 | FAIL | Blank submit was retried once. First response was an email-validity modal. Later a generic) Tj T*
+(    mandatory-fields message appeared; inline errors were seen for name and phone, not all missing mandatory) Tj T*
+(    fields. | .playwright-mcp/page-2026-11-18T04-17-07-511Z.png; ...04-17-49-961Z.png; ...04-20-54-270Z.png) Tj T*
+() Tj T*
+(3.2 | FAIL | A five-digit phone value was accepted and saved. A plus-address test email was rejected; a) Tj T*
+(    no-plus test email passed that check. | .playwright-mcp/page-2026-11-18T04-24-33-377Z.png;) Tj T*
+(    ...04-25-30-540Z.png) Tj T*
+() Tj T*
+(3.3 | NOT RUN | Invalid Advanced value submitted from Basic was not verified. | -) Tj T*
+() Tj T*
+(3.4 | NOT RUN | Fixing all validation errors and then submitting was not verified. | -) Tj T*
+() Tj T*
+(4.1 | NOT RUN | Observed registration flow opened Book Appointments. Expected previous-release destination) Tj T*
+(    was not confirmed. | -) Tj T*
+() Tj T*
+(4.2 | NOT RUN | Back behavior after navigating away from the registration destination was not verified. | -) Tj T*
+() Tj T*
+(5.1 | FAIL | Basic values had loaded in an earlier edit check, but saved Advanced text values were empty) Tj T*
+(    after reopening. Therefore not every saved field loaded. | qa-advanced-profile-reopened.png) Tj T*
+() Tj T*
+(5.2 | FAIL | Saved synthetic Advanced text values did not appear after reopening. |) Tj T*
+(    qa-advanced-profile-reopened.png) Tj T*
+() Tj T*
+(5.3 | PASS \(partial\) | Edit save returned to the patient profile. Equivalence to previous-release destination) Tj T*
+(    was not confirmed. | .playwright-mcp/page-2026-11-19T01-49-32-722Z.png) Tj T*
+() Tj T*
+(5.4 | PASS \(partial\) | Browser Back from Edit Profile returned to the patient profile; no blank page or) Tj T*
+(    redirect loop was observed. | qa-post-edit-back-profile.png) Tj T*
+() Tj T*
+(6.1-6.7 | BLOCKED | Could not access Jira descriptions or repro steps for KAN-1723, KAN-1722, KAN-1719,) Tj T*
+(    KAN-1718, KAN-1721, KAN-1716, KAN-1715. Ticket-specific verification requires those steps. | -) Tj T*
+() Tj T*
+(3. Bugs - 3 observed) Tj T*
+() Tj T*
+(All three bugs below were observed in the TEST environment. Severity is the QA assessment for this run, based) Tj T*
+(    on the behavior and user impact observed.) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+4 0 obj
+<< /Length 3883 >>
+stream
+BT
+/F1 8 Tf
+42 800 Td
+11 TL
+(BUG-1 - Advanced profile text values disappear after save and reopen \(High\)) Tj T*
+() Tj T*
+(Impact: Staff cannot rely on persisted Extended/Advanced patient details being available for later review or) Tj T*
+(    edits. This affected the Advanced text values exercised on the QA record; the test does not establish) Tj T*
+(    that every Advanced field is affected.) Tj T*
+() Tj T*
+(Exact reproduction: \(1\) Open Edit Profile for the QA test patient. \(2\) Open Advanced Information. \(3\) Enter) Tj T*
+(    synthetic values into the Advanced text fields, including address, language, education, occupation, ID,) Tj T*
+(    household, history, officer, and referral fields. \(4\) Save Patient while Advanced is active. \(5\) Reopen) Tj T*
+(    Edit Profile for the same patient and select Advanced Information. \(6\) Inspect the fields.) Tj T*
+() Tj T*
+(Expected: Values saved in Advanced fields are populated when the profile is reopened. Actual: The observed) Tj T*
+(    Advanced text inputs were empty after reopening. Several radio selections, including Urban, Other ID) Tj T*
+(    type, Nuclear Family, and lifestyle Never selections, remained selected.) Tj T*
+() Tj T*
+(URL: https://admin-test.noscura.net/patientprofileAll?user=[redacted]&hospital=[redacted]&selectedOption=12) Tj T*
+(Evidence: qa-advanced-profile-reopened.png \(reopened form\); earlier saved profile screenshot:) Tj T*
+(    .playwright-mcp/page-2026-11-19T01-49-32-722Z.png.) Tj T*
+() Tj T*
+(BUG-2 - Invalid phone length accepted during registration \(Medium\)) Tj T*
+() Tj T*
+(Impact: The registration flow can store a phone number that is too short to pass the expected format) Tj T*
+(    validation, which can leave staff with unusable contact data.) Tj T*
+() Tj T*
+(Exact reproduction: \(1\) Open New Patient registration. \(2\) Enter the other values needed to proceed,) Tj T*
+(    including a syntactically accepted test email and age. \(3\) Enter the five-digit phone value 12345. \(4\)) Tj T*
+(    Submit the form. \(5\) Observe the subsequent Book Appointments dialog, then inspect the saved QA record.) Tj T*
+() Tj T*
+(Expected: Show a phone-format error and block submission until a valid phone number is entered. Actual:) Tj T*
+(    Registration proceeded; the patient list showed the saved number with a country prefix as +9112345. The) Tj T*
+(    form opened Book Appointments. No appointment was booked.) Tj T*
+() Tj T*
+(URL: https://admin-test.noscura.net/addPatient \(query parameters omitted\).) Tj T*
+(Evidence: .playwright-mcp/page-2026-11-18T04-25-30-540Z.png.) Tj T*
+() Tj T*
+(BUG-3 - Missing required fields do not all receive inline errors \(Medium\)) Tj T*
+() Tj T*
+(Impact: A user submitting an incomplete registration is not consistently directed to each field that needs) Tj T*
+(    correction.) Tj T*
+() Tj T*
+(Exact reproduction: \(1\) Open New Patient registration. \(2\) Leave required fields blank and submit. \(3\) Retry) Tj T*
+(    once after observing the first validation response. \(4\) Continue the observed blank/missing-field) Tj T*
+(    validation sequence.) Tj T*
+() Tj T*
+(Expected: Inline validation messages appear beside the correct missing mandatory fields, including when) Tj T*
+(    multiple required fields are blank. Actual: The first blank submission showed a modal saying the email) Tj T*
+(    address was invalid despite the email field being blank and lacking a visible mandatory marker. After) Tj T*
+(    further entries, the form showed a generic mandatory-fields message. Inline errors were observed for name) Tj T*
+(    and phone, but not for every missing mandatory field; age/gender were not consistently identified inline.) Tj T*
+() Tj T*
+(Retry: Retried the blank submit once; the email-validity modal repeated. URL:) Tj T*
+(    https://admin-test.noscura.net/addPatient \(query parameters omitted\).) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Length 2417 >>
+stream
+BT
+/F1 8 Tf
+42 800 Td
+11 TL
+(Evidence: .playwright-mcp/page-2026-11-18T04-17-07-511Z.png,) Tj T*
+(    .playwright-mcp/page-2026-11-18T04-17-49-961Z.png, .playwright-mcp/page-2026-11-18T04-20-54-270Z.png.) Tj T*
+() Tj T*
+(4. Field inventory observed) Tj T*
+() Tj T*
+(Create form tabs: Basic Registration and Advanced Registration. Edit form tabs: Basic Informations and) Tj T*
+(    Advanced Information. Mandatory status below reflects only visible asterisks; a "Yes" means a marker was) Tj T*
+(    seen.) Tj T*
+() Tj T*
+(Tab | Field | Observed type/control | Mandatory) Tj T*
+() Tj T*
+(Basic | Patient Full Name | Text | Yes) Tj T*
+() Tj T*
+(Basic | Gender | Male/Female/Other radio | Yes) Tj T*
+() Tj T*
+(Basic | Patient ID | Auto/Manual selection | No) Tj T*
+() Tj T*
+(Basic | Age / Date of Birth | Mode selection; numeric/date controls | Yes) Tj T*
+() Tj T*
+(Basic | Primary Mobile Number | Phone input and country selector | Yes) Tj T*
+() Tj T*
+(Basic | Marital Status; Blood Group | Radio; dropdown | No) Tj T*
+() Tj T*
+(Basic | Registration Date & Time | Date/time control | Yes) Tj T*
+() Tj T*
+(Basic | Email Address; WhatsApp Number | Email; phone | No) Tj T*
+() Tj T*
+(Basic | Guardian Name; Guardian Relationship; Guardian Contact | Text; dropdown; phone | No) Tj T*
+() Tj T*
+(Basic | Secondary/Emergency Contact | Phone | No) Tj T*
+() Tj T*
+(Basic | Location Coordinates / Place Picker; Location | Location control; text | No) Tj T*
+() Tj T*
+(Basic | Address; Current House/Street/Locality; City/District; State/Province; Country; Current Pincode |) Tj T*
+(    Text/location fields | No) Tj T*
+() Tj T*
+(Basic | Address Valid From / Until | Date controls | No) Tj T*
+() Tj T*
+(Basic | Capture Picture | Button/control | No) Tj T*
+() Tj T*
+(Advanced | Permanent address is same as current address | Checkbox | No) Tj T*
+() Tj T*
+(Advanced | Permanent Address; Permanent House/Street/Locality; Permanent City/District; Permanent) Tj T*
+(    State/Province; Permanent Country; Permanent Pincode | Text/numeric fields | No) Tj T*
+() Tj T*
+(Advanced | Preferred Language; Mother Tongue; Education; Occupation; Religion | Text | No) Tj T*
+() Tj T*
+(Advanced | Occupation Status; Residential Status; ID Type/ID Name; Living Arrangement; Spouse Already) Tj T*
+(    Registered | Radio choices | No) Tj T*
+() Tj T*
+(Advanced | ID Number; ABHA Number; Identification Mark | Text/numeric fields | No) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Length 1507 >>
+stream
+BT
+/F1 8 Tf
+42 800 Td
+11 TL
+(Advanced | Number of Person in Household; Household Income | Numeric fields | No) Tj T*
+() Tj T*
+(Advanced | Health History | Text | No) Tj T*
+() Tj T*
+(Advanced | Medical Officer Name / Title / Contact | Text; text; phone | No) Tj T*
+() Tj T*
+(Advanced | Referral Source; Referred Doctor | Text | No) Tj T*
+() Tj T*
+(Advanced | Alcohol / Smoking / Chewing Tobacco history | Radio choices plus frequency/duration text | No) Tj T*
+() Tj T*
+(Advanced | Consent Form and Signature | Labels and Yes/No radio; no signature input exposed in snapshot | No) Tj T*
+() Tj T*
+(Advanced | Profile Picture; Consent Form; ID Proof | File inputs | No) Tj T*
+() Tj T*
+(5. Verdict and test data) Tj T*
+() Tj T*
+(Not ready. Advanced profile text values were not present after save/reopen, and invalid phone input was) Tj T*
+(    accepted. The rest of the plan is not fully verified and Jira regression items are blocked pending ticket) Tj T*
+(    repro steps.) Tj T*
+() Tj T*
+(Test record created: QATestValidation - qa20261119edit@example.com. The form rejected the requested) Tj T*
+(    underscore/digit name style and plus-address email format, so a letters-only synthetic name and no-plus) Tj T*
+(    test email were used. No appointment was booked.) Tj T*
+() Tj T*
+(The requested build label was not independently matched to the displayed page build. Report reflects browser) Tj T*
+(    observations only; no results have been inferred for items marked NOT RUN or BLOCKED.) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 2 0 R >>
+endobj
+8 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 3 0 R >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 4 0 R >>
+endobj
+10 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 5 0 R >>
+endobj
+11 0 obj
+<< /Type /Page /Parent 12 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 6 0 R >>
+endobj
+12 0 obj
+<< /Type /Pages /Kids [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R] /Count 5 >>
+endobj
+13 0 obj
+<< /Type /Catalog /Pages 12 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000002647 00000 n 
+0000005866 00000 n 
+0000009801 00000 n 
+0000012270 00000 n 
+0000013829 00000 n 
+0000013956 00000 n 
+0000014083 00000 n 
+0000014210 00000 n 
+0000014338 00000 n 
+0000014466 00000 n 
+0000014550 00000 n 
+trailer
+<< /Size 14 /Root 13 0 R >>
+startxref
+14601
+%%EOF

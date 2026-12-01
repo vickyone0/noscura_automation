@@ -1,0 +1,139 @@
+- group "To make healthcare accessible to all Create New Patient" [ref=f5e451] [cursor=pointer]:
+  - button [ref=f5e353]
+  - button "Narayana hospital"
+  - button [ref=f5e354]
+  - button "Basic Registration" [ref=f5e355]
+  - button "Advanced Registration" [active] [ref=f5e356]
+  - generic:
+    - group:
+      - generic [ref=f5e452]: Permanent Address
+      - checkbox [ref=f5e453]
+      - generic [ref=f5e454]: Permanent address is same as current address
+      - generic [ref=f5e455]: Permanent Address
+      - generic [ref=f5e456]: Permanent House / Street / Locality
+      - textbox "Enter Permanent Address" [ref=f5e458]
+      - textbox "Permanent House / Street / Locality" [ref=f5e460]
+      - generic [ref=f5e461]: Permanent City / District
+      - generic [ref=f5e462]: Permanent State / Province
+      - textbox "Permanent City / District" [ref=f5e464]
+      - textbox "Permanent State / Province" [ref=f5e466]
+      - generic [ref=f5e467]: Permanent Country
+      - generic [ref=f5e468]: Permanent Pincode
+      - textbox "Permanent Country" [ref=f5e470]
+      - textbox "Permanent Pincode" [ref=f5e472]
+      - generic [ref=f5e473]: Personal & Demographic Details
+      - generic [ref=f5e474]: Preferred Language
+      - generic [ref=f5e475]: Mother Tongue
+      - textbox "Enter Preferred Language" [ref=f5e477]
+      - textbox "Enter Mother Tongue" [ref=f5e479]
+      - generic [ref=f5e480]: Education
+      - generic [ref=f5e481]: Occupation
+      - textbox "Enter Education" [ref=f5e483]
+      - textbox "Enter Occupation" [ref=f5e485]
+      - generic [ref=f5e406]: Occupation Status
+      - radiogroup:
+        - radio "Employed" [ref=f5e486]
+        - radio "Self-Employed" [ref=f5e487]
+        - radio "Unemployed" [ref=f5e488]
+        - radio "Student" [ref=f5e489]
+        - radio "Retired" [ref=f5e490]
+        - radio "Other" [ref=f5e491]
+      - generic [ref=f5e407]: Residential Status
+      - radiogroup:
+        - radio "Urban" [ref=f5e492]
+        - radio "Semi-urban" [ref=f5e493]
+        - radio "Rural" [ref=f5e494]
+        - radio "Tribal" [ref=f5e495]
+        - radio "Other" [ref=f5e496]
+      - generic [ref=f5e497]: Religion
+      - textbox "Enter Religion" [ref=f5e499]
+      - generic [ref=f5e500]: Identity Information
+      - generic [ref=f5e501]: ID Type / ID Name
+      - generic [ref=f5e502]: ID Number
+      - radiogroup:
+        - radio "Aadhaar" [ref=f5e503]
+        - radio "Passport" [ref=f5e504]
+        - radio "Driving Licence" [ref=f5e505]
+        - radio "Voter ID" [ref=f5e506]
+        - radio "PAN" [ref=f5e507]
+        - radio "Other" [ref=f5e508]
+      - textbox "Enter ID Number" [ref=f5e510]
+      - generic [ref=f5e511]: ABHA Number
+      - generic [ref=f5e512]: Identification Mark
+      - textbox "Enter ABHA Number" [ref=f5e514]
+      - textbox "Enter Identification Mark" [ref=f5e516]
+      - generic [ref=f5e517]: Family & Household
+      - generic [ref=f5e518]: Number of Person in Household
+      - generic [ref=f5e519]: Household Income
+      - textbox "00" [ref=f5e521]
+      - textbox "Enter Household Income" [ref=f5e523]
+      - generic [ref=f5e524]: Living Arrangement
+      - radiogroup:
+        - radio "Alone" [ref=f5e525]
+        - radio "Nuclear Family" [ref=f5e526]
+        - radio "Joint Family" [ref=f5e527]
+        - radio "Age Care Fecility" [ref=f5e528]
+        - radio "Other" [ref=f5e529]
+      - radiogroup:
+        - radio "Yes" [ref=f5e530]
+        - radio "No" [ref=f5e531]
+      - generic [ref=f5e532]: Spouse Already Registered
+      - generic [ref=f5e533]: Medical & Referral Information
+      - generic [ref=f5e534]: Health History
+      - generic [ref=f5e535]: Medical Officer Name
+      - textbox "Enter Health History" [ref=f5e537]
+      - textbox "Enter Medical Officer Name" [ref=f5e539]
+      - generic [ref=f5e540]: Medical Officer Title
+      - generic [ref=f5e541]: Medical Officer Contact
+      - textbox "Enter Medical Officer Title" [ref=f5e543]
+      - textbox "87XXX XXX45" [ref=f5e545]
+      - generic [ref=f5e546]: Referral Source / How Did You Hear About Us?
+      - generic [ref=f5e547]: Referred Doctor
+      - textbox "Enter Referral Source / How Did You Hear About Us" [ref=f5e549]
+      - textbox "Enter Referred Doctor" [ref=f5e551]
+      - generic [ref=f5e552]: Lifestyle History
+      - generic [ref=f5e553]: Alcohol History
+      - generic [ref=f5e554]: Alcohol Duration / Frequency
+      - radiogroup:
+        - radio "Never" [ref=f5e555]
+        - radio "Current" [ref=f5e556]
+        - radio "Previous" [ref=f5e557]
+        - radio "Unknown" [ref=f5e558]
+      - textbox "Enter Alcohol Duration / Frequency" [ref=f5e560]
+      - generic [ref=f5e561]: Smoking History
+      - generic [ref=f5e562]: Smoking Duration / Frequency
+      - radiogroup:
+        - radio "Never" [ref=f5e563]
+        - radio "Current" [ref=f5e564]
+        - radio "Previous" [ref=f5e565]
+        - radio "Unknown" [ref=f5e566]
+      - textbox "Enter Smoking Duration / Frequency" [ref=f5e568]
+      - generic [ref=f5e569]: Chewing Tobacco History
+      - generic [ref=f5e570]: Chewing Tobacco Duration / Frequency
+      - radiogroup:
+        - radio "Never" [ref=f5e571]
+        - radio "Current" [ref=f5e572]
+        - radio "Previous" [ref=f5e573]
+        - radio "Unknown" [ref=f5e574]
+      - textbox "Enter Chewing Tobacco Duration / Frequency" [ref=f5e576]
+      - generic [ref=f5e577]: Consent Form
+      - generic [ref=f5e578]: Signature
+      - radiogroup:
+        - radio "Yes" [ref=f5e579]
+        - radio "No" [ref=f5e580]
+      - generic [ref=f5e581]: "Declaration : I/We Aagree to the consent form"
+      - generic [ref=f5e583]: Document Uploads
+      - generic [ref=f5e584]: Upload Profile Picture
+      - generic [ref=f5e585]: Upload Consent Form
+      - generic [ref=f5e586]: Upload ID Proof
+      - button "Choose File" [ref=f5e587]
+      - button "No File Chosen" [ref=f5e588]
+      - button [ref=f5e589]
+      - button "Choose File" [ref=f5e590]
+      - button "No File Chosen" [ref=f5e591]
+      - button [ref=f5e592]
+      - button "Choose File" [ref=f5e593]
+      - button "No File Chosen" [ref=f5e594]
+      - button [ref=f5e595]
+  - button "Save Patient" [ref=f5e446]
+  - button "Cancel" [ref=f5e447]

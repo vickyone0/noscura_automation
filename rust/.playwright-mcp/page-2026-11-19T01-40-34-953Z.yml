@@ -1,0 +1,15 @@
+- generic [ref=e5] [cursor=pointer]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic [ref=e29]: Sign in
+          - generic [ref=e30]: Welcome Back! Please enter your details.
+          - button "Email" [ref=e31]
+          - button "Phone" [ref=e32]
+          - generic [ref=e33]: Email
+          - textbox [ref=e35]: admin@noscura.in
+          - generic [ref=e36]: Password
+          - textbox [ref=e42]: Noscura@432
+          - button [ref=e39]
+          - button "Forgot password?" [ref=e40]

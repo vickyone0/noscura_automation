@@ -1,0 +1,89 @@
+- group "To make healthcare accessible to all Create New Patient" [ref=f5e1545] [cursor=pointer]:
+  - button [ref=f5e1546]
+  - button "Narayana hospital"
+  - button [ref=f5e1547]
+  - button "Basic Registration" [ref=f5e1548]
+  - button "Advanced Registration" [ref=f5e1549]
+  - generic:
+    - group:
+      - generic [ref=f5e1550]: Patient Information
+      - button "Capture Picture" [ref=f5e1552]
+      - generic [ref=f5e1553]: Patient Full Name *
+      - generic [ref=f5e1554]:
+        - textbox "john doe" [invalid] [ref=f5e1555]
+        - generic [ref=f5e1556]: Name is required
+      - generic [ref=f5e1557]: Gender *
+      - radiogroup:
+        - radio "Male" [ref=f5e1558]
+        - radio "Female" [ref=f5e1559]
+        - radio "Other" [ref=f5e1560]
+      - generic [ref=f5e1561]: Patient ID
+      - radiogroup:
+        - radio "Auto" [checked] [ref=f5e1562]
+        - radio "Manual" [ref=f5e1563]
+      - generic [ref=f5e1564]: Age *
+      - radiogroup:
+        - radio "Age" [checked] [ref=f5e1565]
+        - radio "Date Of Birth" [ref=f5e1566]
+      - textbox [ref=f5e1568]
+      - textbox "Age" [ref=f5e1570]
+      - textbox "Month" [ref=f5e1572]
+      - checkbox [ref=f5e1573]
+      - generic [ref=f5e1574]: Primary Mobile Number *
+      - button "India":
+        - group "India" [ref=f5e1576]
+      - generic [ref=f5e1577]: "+91"
+      - generic [ref=f5e1578]: Unknown / Unavailable
+      - generic [ref=f5e1579]: Marital Status
+      - generic [ref=f5e1580]:
+        - textbox "87XXX XXX45" [invalid] [ref=f5e1581]
+        - generic [ref=f5e1582]: Field is required
+      - radiogroup:
+        - radio "Single" [ref=f5e1583]
+        - radio "Married" [ref=f5e1584]
+        - radio "Widowed" [ref=f5e1585]
+        - radio "Divorced" [ref=f5e1586]
+        - radio "Separated" [ref=f5e1587]
+      - generic [ref=f5e1588]: Blood Group
+      - generic [ref=f5e1589]: Registration Date & Time*
+      - button "B+":
+        - group "B+" [ref=f5e1590]
+      - button "18/11/2026,9:48 AM" [ref=f5e1591]
+      - generic [ref=f5e1592]: Contact Information
+      - generic [ref=f5e1593]: Email Address
+      - generic [ref=f5e1594]: WhatsApp Number
+      - textbox [ref=f5e1596]
+      - textbox "87XXX XXX45" [ref=f5e1598]
+      - generic [ref=f5e1599]: Guardian Name
+      - generic [ref=f5e1600]: Guardian Relationship
+      - textbox "john doe" [ref=f5e1602]
+      - button "Please select..." [ref=f5e1603]
+      - generic [ref=f5e1604]: Guardian Contact
+      - generic [ref=f5e1605]: Secondary / Emergency Contact
+      - textbox "87XXX XXX45" [ref=f5e1607]
+      - textbox "87XXX XXX45" [ref=f5e1609]
+      - generic [ref=f5e1610]: Current Address & Location
+      - generic [ref=f5e1611]: Location
+      - generic [ref=f5e1612]: Address
+      - radiogroup:
+        - radio "Coordinates" [ref=f5e1613]
+        - radio "Place Picker" [checked] [ref=f5e1614]
+      - 'textbox "e.g., : hsr layout" [ref=f5e1616]'
+      - textbox "Enter complete address" [ref=f5e1618]
+      - generic [ref=f5e1619]: Current House / Street / Locality
+      - generic [ref=f5e1620]: Current City / District
+      - textbox "Current House / Street / Locality" [ref=f5e1622]
+      - textbox "Current City / District" [ref=f5e1624]
+      - generic [ref=f5e1625]: Current State / Province
+      - generic [ref=f5e1626]: Current Country
+      - textbox "Current State / Province" [ref=f5e1628]
+      - textbox [ref=f5e1630]
+      - generic [ref=f5e1631]: Current Pincode
+      - textbox "Current Pincode" [ref=f5e1633]
+      - generic [ref=f5e1634]: Address Valid From
+      - generic [ref=f5e1635]: Address Valid Until
+      - button "Select Date and Time" [ref=f5e1636]
+      - button "Select Date and Time" [ref=f5e1637]
+  - button "Next Advance Registration" [ref=f5e1638]
+  - button "Save Patient" [active] [ref=f5e1639]
+  - button "Cancel" [ref=f5e1640]

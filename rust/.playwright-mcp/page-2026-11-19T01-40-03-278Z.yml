@@ -1,0 +1,6 @@
+- generic [ref=e26]:
+  - alertdialog:
+    - generic "Alert":
+      - generic [ref=e27]:
+        - generic [active]: Failed
+      - button "Ok" [ref=e28]

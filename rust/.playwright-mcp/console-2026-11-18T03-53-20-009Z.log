@@ -1,0 +1,13 @@
+[     595ms] [WARNING] Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading @ https://maps.googleapis.com/maps/api/js?key=AIzaSyDrMhmHA8NmD_jRci7UQuYWNWsPC4EZgmk:338
+[     711ms] [LOG] 09:23:20:720 %cAgora-SDK [INFO]: color: #1E88E5; font-weight: bold; browser compatibility {"getDisplayMedia":true,"getStreamFromExtension":true,"supportUnifiedPlan":true,"supportMinBitrate":true,"supportSetRtpSenderParameters":true,"supportDualStream":true,"webAudioMediaStreamDest":true,"supportReplaceTrack":true,"supportWebGL":true,"webAudioWithAEC":false,"supportRequestFrame":true,"supportShareAudio":true,"supportDualStreamEncoding":false,"supportDataChannel":true,"supportPCSetConfiguration":true,"supportWebRTCEncodedTransform":true,"supportWebRTCInsertableStream":true,"supportRequestVideoFrameCallback":true,"supportWebCrypto":true} {"name":"Chrome","version":"151","os":"Linux","osVersion":"x86_64","browserVersion":"151.0.0.0"} @ https://download.agora.io/sdk/release/iris-web-rtc_n450_w4220_0.8.6.js:1
+[    3265ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://admin-test.noscura.net/login:1
+[    3706ms] [LOG] CLIENT STARTUP: Firebase @ https://admin-test.noscura.net/main.dart.js:120854
+[    3908ms] [LOG] CLIENT STARTUP: App Check @ https://admin-test.noscura.net/main.dart.js:120854
+[    5439ms] [LOG] CLIENT STARTUP: App Check token obtained @ https://admin-test.noscura.net/main.dart.js:120854
+[    5439ms] [LOG] CLIENT STARTUP: Persisted state @ https://admin-test.noscura.net/main.dart.js:120854
+[    5441ms] [LOG] CLIENT STARTUP: runApp @ https://admin-test.noscura.net/main.dart.js:120854
+[    5599ms] [WARNING] [.WebGL-0x3acc02a33e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels @ https://admin-test.noscura.net/login:1
+[    5610ms] [WARNING] [.WebGL-0x3acc02a33e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels @ https://admin-test.noscura.net/login:1
+[    5620ms] [WARNING] [.WebGL-0x3acc02a33e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels @ https://admin-test.noscura.net/login:1
+[    5634ms] [WARNING] [.WebGL-0x3acc02a33e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat) @ https://admin-test.noscura.net/login:1
+[    6485ms] [LOG] CLIENT AUTH: Initial/update state received @ https://admin-test.noscura.net/main.dart.js:120854

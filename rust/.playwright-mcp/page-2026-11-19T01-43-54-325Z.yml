@@ -1,0 +1,144 @@
+- generic [ref=e5]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - group "To make healthcare accessible to all Edit Patient Profile":
+            - button [ref=e270]
+            - button "Narayana hospital"
+            - button [ref=e271]
+            - button "Basic Informations" [ref=e272]
+            - button "Advanced Information" [ref=e273]
+            - generic:
+              - group:
+                - generic [ref=e359]: Permanent Address
+                - checkbox [ref=e360]
+                - generic [ref=e361]: Permanent address is same as current address
+                - generic [ref=e362]: Permanent Address
+                - generic [ref=e363]: Permanent House / Street / Locality
+                - textbox [ref=e507]: QA Permanent Address
+                - textbox [ref=e508]: QA Street
+                - generic [ref=e368]: Permanent City / District
+                - generic [ref=e369]: Permanent State / Province
+                - textbox [ref=e509]: QA City
+                - textbox [ref=e510]: QA State
+                - generic [ref=e374]: Permanent Country
+                - generic [ref=e375]: Permanent Pincode
+                - textbox [ref=e511]: QA Country
+                - textbox [ref=e379]: "999999"
+                - generic [ref=e380]: Personal & Demographic Details
+                - generic [ref=e381]: Preferred Language
+                - generic [ref=e382]: Mother Tongue
+                - textbox [ref=e512]: QA Language
+                - textbox [ref=e513]: QA Tongue
+                - generic [ref=e387]: Education
+                - generic [ref=e388]: Occupation
+                - textbox [ref=e514]: QA Education
+                - textbox [ref=e515]: QA Occupation
+                - generic [ref=e393]: Occupation Status
+                - radiogroup:
+                  - radio "Employed" [checked] [ref=e394]
+                  - radio "Self-Employed" [ref=e395]
+                  - radio "Unemployed" [ref=e396]
+                  - radio "Student" [ref=e397]
+                  - radio "Retired" [ref=e398]
+                  - radio "Other" [ref=e399]
+                - generic [ref=e400]: Residential Status
+                - radiogroup:
+                  - radio "Urban" [checked] [active] [ref=e401]
+                  - radio "Semi-urban" [ref=e402]
+                  - radio "Rural" [ref=e403]
+                  - radio "Tribal" [ref=e404]
+                  - radio "Other" [ref=e405]
+                - generic [ref=e406]: Religion
+                - textbox "Enter Religion" [ref=e408]
+                - generic [ref=e409]: Identity Information
+                - generic [ref=e410]: ID Type / ID Name
+                - generic [ref=e411]: ID Number
+                - radiogroup:
+                  - radio "Aadhaar" [ref=e412]
+                  - radio "Passport" [ref=e413]
+                  - radio "Driving Licence" [ref=e414]
+                  - radio "Voter ID" [ref=e415]
+                  - radio "PAN" [ref=e416]
+                  - radio "Other" [ref=e417]
+                - textbox [ref=e516]: QAID0001
+                - generic [ref=e420]: ABHA Number
+                - generic [ref=e421]: Identification Mark
+                - textbox [ref=e517]: "99999999999999"
+                - textbox [ref=e518]: QA Mark
+                - generic [ref=e426]: Family & Household
+                - generic [ref=e427]: Number of Person in Household
+                - generic [ref=e428]: Household Income
+                - textbox [ref=e430]: "04"
+                - textbox "Enter Household Income" [ref=e432]
+                - generic [ref=e433]: Living Arrangement
+                - radiogroup:
+                  - radio "Alone" [ref=e434]
+                  - radio "Nuclear Family" [ref=e435]
+                  - radio "Joint Family" [ref=e436]
+                  - radio "Age Care Fecility" [ref=e437]
+                  - radio "Other" [ref=e438]
+                - radiogroup:
+                  - radio "Yes" [ref=e439]
+                  - radio "No" [checked] [ref=e440]
+                - generic [ref=e441]: Spouse Already Registered
+                - generic [ref=e442]: Medical & Referral Information
+                - generic [ref=e443]: Health History
+                - generic [ref=e444]: Medical Officer Name
+                - textbox [ref=e519]: QA history
+                - textbox [ref=e520]: QA Officer
+                - generic [ref=e449]: Medical Officer Title
+                - generic [ref=e450]: Medical Officer Contact
+                - textbox [ref=e521]: QA Title
+                - textbox [ref=e522]: "9000000000"
+                - generic [ref=e455]: Referral Source / How Did You Hear About Us?
+                - generic [ref=e456]: Referred Doctor
+                - textbox [ref=e523]: QA Referral
+                - textbox "Enter Referred Doctor" [ref=e460]
+                - generic [ref=e461]: Lifestyle History
+                - generic [ref=e462]: Alcohol History
+                - generic [ref=e463]: Alcohol Duration / Frequency
+                - radiogroup:
+                  - radio "Never" [ref=e464]
+                  - radio "Current" [ref=e465]
+                  - radio "Previous" [ref=e466]
+                  - radio "Unknown" [ref=e467]
+                - textbox [ref=e524]: QA None
+                - generic [ref=e470]: Smoking History
+                - generic [ref=e471]: Smoking Duration / Frequency
+                - radiogroup:
+                  - radio "Never" [ref=e472]
+                  - radio "Current" [ref=e473]
+                  - radio "Previous" [ref=e474]
+                  - radio "Unknown" [ref=e475]
+                - textbox [ref=e525]: QA None
+                - generic [ref=e478]: Chewing Tobacco History
+                - generic [ref=e479]: Chewing Tobacco Duration / Frequency
+                - radiogroup:
+                  - radio "Never" [ref=e480]
+                  - radio "Current" [checked] [ref=e481]
+                  - radio "Previous" [ref=e482]
+                  - radio "Unknown" [ref=e483]
+                - textbox [ref=e526]: QA None
+                - generic [ref=e486]: Consent Form
+                - generic [ref=e487]: Signature
+                - radiogroup:
+                  - radio "Yes" [ref=e488]
+                  - radio "No" [checked] [ref=e489]
+                - generic [ref=e490]: "Declaration : I/We Aagree to the consent form"
+                - generic [ref=e492]: Document Uploads
+                - generic [ref=e493]: Upload Profile Picture
+                - generic [ref=e494]: Upload Consent Form
+                - generic [ref=e495]: Upload ID Proof
+                - button "Choose File" [ref=e496]
+                - button "No File Chosen" [ref=e527]
+                - button [ref=e528]
+                - button "Choose File" [ref=e499]
+                - button "No File Chosen" [ref=e529]
+                - button [ref=e530]
+                - button "Choose File" [ref=e502]
+                - button "No File Chosen" [ref=e531]
+                - button [ref=e532]
+            - button "Save Patient" [ref=e505]
+            - button "Cancel" [ref=e506]

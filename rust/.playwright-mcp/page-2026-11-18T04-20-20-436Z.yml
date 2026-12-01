@@ -1,0 +1,7 @@
+- generic [ref=f5e1747]:
+  - alertdialog:
+    - generic "Alert":
+      - generic [ref=f5e1748]:
+        - generic [active]: Alert!!
+      - generic: Please enter age or DOB.
+      - button "Ok" [ref=f5e1750]

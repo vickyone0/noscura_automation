@@ -1,4 +1,4 @@
-use crate::support::flutter::{click_center, first_matching, text_matching, type_into};
+use crate::support::flutter::{all_text, click_center, first_matching, text_matching, type_into};
 use anyhow::{Result, anyhow};
 use playwright_rs::expect;
 use playwright_rs::protocol::locator::{AriaRole, FilterOptions, GetByRoleOptions, Locator};
@@ -28,6 +28,18 @@ impl AppointmentMode {
 // false-positive. Rendered rows can't be used directly since the list paginates at 5 per
 // page; the true total lives in the "X-Y of N" pagination label instead.
 pub async fn read_task_list_total(page: &Page) -> Result<u32> {
+    // A new/cleared Outpatient task list has no pagination control at all. This is a valid
+    // empty state (observed as "Consultation list is empty.") and its total is zero; waiting
+    // only for an "of N" label incorrectly aborts before patient search can begin.
+    let empty_state = first_matching(
+        &all_text(page),
+        &Regex::new(r"(?i)^Consultation list is empty\.?$").unwrap(),
+    )
+    .await?;
+    if empty_state.is_some() {
+        return Ok(0);
+    }
+
     let label = text_matching(page, &Regex::new(r"(?i)of\s+\d+").unwrap()).await?;
     let text = label.text_content().await?.unwrap_or_default();
     let re = Regex::new(r"(?i)of\s+(\d+)").unwrap();
@@ -35,6 +47,30 @@ pub async fn read_task_list_total(page: &Page) -> Result<u32> {
         .captures(&text)
         .ok_or_else(|| anyhow!("Could not read task list total from \"{text}\"."))?;
     Ok(captures[1].parse()?)
+}
+
+// The Flutter task list's accessible table structure has changed between app builds. In
+// particular, the header and data rows are not consistently exposed as two separate `table`
+// roles, so use the pagination total (the signal booking already relies on) to know when the
+// list is ready instead of depending on a positional table locator.
+async fn wait_for_task_list_total(page: &Page, timeout: Duration) -> Result<u32> {
+    let deadline = tokio::time::Instant::now() + timeout;
+    let mut last_error = None;
+    loop {
+        match read_task_list_total(page).await {
+            Ok(total) => return Ok(total),
+            Err(error) => last_error = Some(error),
+        }
+        if tokio::time::Instant::now() >= deadline {
+            return Err(anyhow!(
+                "Task list pagination total did not appear within {timeout:?}: {}",
+                last_error
+                    .map(|error| error.to_string())
+                    .unwrap_or_else(|| "no pagination label found".to_owned())
+            ));
+        }
+        tokio::time::sleep(Duration::from_millis(250)).await;
+    }
 }
 
 // Neither the first nor the last slot reliably lands on a bookable one, for two independent
@@ -103,7 +139,11 @@ async fn first_direct_button_matching(
                     Some(label) if !label.is_empty() => label,
                     _ => item.inner_text().await.unwrap_or_default(),
                 };
-                pattern.is_match(&name)
+                // Flutter may expose the separator before AM/PM as a narrow
+                // nonbreaking space (U+202F), even though it looks like a regular space.
+                // Normalize Unicode whitespace so slot labels match our generated candidates.
+                let normalized_name = name.split_whitespace().collect::<Vec<_>>().join(" ");
+                pattern.is_match(&normalized_name)
             })
             .await;
             if matched == Ok(true) {
@@ -138,7 +178,14 @@ async fn try_candidate_slots(
         .await?
         {
             Some(b) => b,
-            None => continue,
+            // Flutter can render dialog semantics as siblings of the dialog node rather
+            // than descendants. If the dialog-scoped role query misses a visible slot,
+            // search the semantics tree for its exact label; click_center still uses the
+            // rendered element's real screen position.
+            None => match first_direct_button_matching(&all_text(page), &pattern).await? {
+                Some(b) => b,
+                None => continue,
+            },
         };
         if slot_button.scroll_into_view_if_needed().await.is_err() {
             continue;
@@ -202,14 +249,36 @@ async fn wait_for_slot_grid_ready(page: &Page, dialog: &Locator) -> Result<()> {
     // measure, but headed mode is the more reliable way to run this for now.
     let deadline = tokio::time::Instant::now() + Duration::from_secs(40);
     loop {
-        if first_direct_button_matching(&dialog.get_by_role(AriaRole::Button, None), &pattern)
-            .await?
-            .is_some()
-        {
+        let in_dialog =
+            first_direct_button_matching(&dialog.get_by_role(AriaRole::Button, None), &pattern)
+                .await?;
+        let anywhere = if in_dialog.is_none() {
+            first_direct_button_matching(&all_text(page), &pattern).await?
+        } else {
+            in_dialog
+        };
+        if anywhere.is_some() {
             return Ok(());
         }
         if tokio::time::Instant::now() >= deadline {
-            return Err(anyhow!("Slot grid never rendered any time-shaped buttons."));
+            let dialog_text = dialog
+                .inner_text()
+                .await
+                .unwrap_or_else(|error| format!("<could not read dialog text: {error}>"));
+            let screenshot_path = "slot-grid-timeout.png";
+            let screenshot_status = match page.screenshot(None).await {
+                Ok(bytes) => match std::fs::write(screenshot_path, bytes) {
+                    Ok(()) => format!("saved to {screenshot_path}"),
+                    Err(error) => format!("could not save {screenshot_path}: {error}"),
+                },
+                Err(error) => format!("could not capture screenshot: {error}"),
+            };
+            return Err(anyhow!(
+                "Slot grid never rendered any time-shaped buttons. URL: {}. Dialog text: {}. Screenshot: {}.",
+                page.url(),
+                dialog_text,
+                screenshot_status,
+            ));
         }
         tokio::time::sleep(Duration::from_millis(200)).await;
         let _ = page;
@@ -323,14 +392,7 @@ pub async fn book_appointment(
         .await?;
     click_center(page, &outpatient_tab).await?;
 
-    // The list renders as two separate tables: a header-only table, and a second table
-    // holding the actual data rows.
-    let task_table = page.get_by_role(AriaRole::Table, None).nth(1);
-    expect(task_table.clone())
-        .with_timeout(Duration::from_secs(15))
-        .to_be_visible()
-        .await?;
-    let total_before = read_task_list_total(page).await?;
+    let total_before = wait_for_task_list_total(page, Duration::from_secs(15)).await?;
 
     let search_box = page
         .get_by_role(
@@ -471,17 +533,13 @@ pub async fn book_appointment(
         click_center(page, &close_button).await?;
     }
 
-    // Closing the dialog triggers a full re-render of the task list, so wait for it to come
-    // back first.
-    expect(task_table)
-        .with_timeout(Duration::from_secs(15))
-        .to_be_visible()
-        .await?;
+    // Closing the dialog triggers a full re-render of the task list, so wait for its total
+    // pagination label to come back before checking that the booking was recorded.
     let deadline = tokio::time::Instant::now() + Duration::from_secs(15);
     loop {
-        let current = read_task_list_total(page).await?;
-        if current > total_before {
-            return Ok((date_label, slot_label));
+        match read_task_list_total(page).await {
+            Ok(current) if current > total_before => return Ok((date_label, slot_label)),
+            Ok(_) | Err(_) => {}
         }
         if tokio::time::Instant::now() >= deadline {
             return Err(anyhow!("Task list total never grew past {total_before}."));

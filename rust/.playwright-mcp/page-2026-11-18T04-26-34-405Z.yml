@@ -1,0 +1,16 @@
+- group [ref=f5e2260] [cursor=pointer]:
+  - button "Dismiss" [ref=f5e2261]
+  - generic "Navigation menu":
+    - group:
+      - button "Dashboard" [ref=f5e2262]
+      - button "Patients" [ref=f5e2263]
+      - button "Settings" [ref=f5e2264]
+      - button "Web Site" [ref=f5e2265]
+      - button "Forms" [ref=f5e2266]
+      - button "Services" [ref=f5e2267]
+      - button "Offers" [ref=f5e2268]
+      - button "Announcements" [ref=f5e2269]
+      - button "Payments" [ref=f5e2270]
+      - button "Transactions" [ref=f5e2271]
+      - button "Staff management" [ref=f5e2272]
+      - button "Logout" [ref=f5e2273]

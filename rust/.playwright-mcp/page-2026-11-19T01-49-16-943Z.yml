@@ -1,0 +1,21 @@
+- group "To make healthcare accessible to all Patient Profile" [ref=e559]:
+  - button [ref=e560]
+  - button "Narayana hospital"
+  - button [ref=e561]
+  - group:
+    - generic [ref=e563]: QATestValidation
+    - generic [ref=e564]: "Email :"
+    - generic [ref=e565]: "Mob. No :"
+    - button "Edit Profile" [active] [ref=e566]
+    - generic [ref=e567]: "+9112345"
+    - generic [ref=e568]: qa20261119edit@example.com
+    - button "Book Services" [ref=e569]
+    - button "Health Records" [ref=e570]
+    - button "Previous Visits" [ref=e571]
+    - button "Forms" [ref=e572]
+    - button "Appointment" [ref=e573]
+    - button "Medicines" [ref=e574]
+    - button "Lab Services" [ref=e575]
+    - button "Clinical Procedures" [ref=e576]
+    - button "IP Admit" [ref=e577]
+  - generic [ref=e578]: Success

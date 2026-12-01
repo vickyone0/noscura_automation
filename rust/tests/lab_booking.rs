@@ -43,6 +43,9 @@ async fn new_page() -> anyhow::Result<(Playwright, playwright_rs::protocol::brow
         .launch_with_options(noscura_e2e::support::config::launch_options())
         .await?;
     let context = browser.new_context().await?;
+    if let Some(script) = config::app_check_init_script() {
+        context.add_init_script(&script).await?;
+    }
     let page = context.new_page().await?;
     Ok((playwright, browser, page))
 }

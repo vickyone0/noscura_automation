@@ -1,0 +1,85 @@
+- generic [ref=e5]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - group "To make healthcare accessible to all Edit Patient Profile":
+            - button [ref=e270]
+            - button "Narayana hospital"
+            - button [ref=e271]
+            - button "Basic Informations" [ref=e272]
+            - button "Advanced Information" [ref=e273]
+            - generic:
+              - group:
+                - generic [ref=e274]: Patient Information
+                - button "Capture Picture" [ref=e276]
+                - generic [ref=e277]: Patient Full Name *
+                - generic [ref=e278]: Gender *
+                - textbox [ref=e280]
+                - radiogroup:
+                  - radio "Male" [checked] [ref=e281]
+                  - radio "Female" [ref=e282]
+                  - radio "Other" [ref=e283]
+                - generic [ref=e284]: Patient ID
+                - textbox [ref=e286]
+                - radiogroup:
+                  - radio "Age" [checked] [ref=e287]
+                  - radio "Date Of Birth" [ref=e288]
+                - generic [ref=e289]: Age *
+                - textbox [ref=e291]
+                - textbox [ref=e293]
+                - generic [ref=e294]: Primary Mobile Number *
+                - generic [ref=e296]: "+91"
+                - textbox [ref=e298]
+                - button "India":
+                  - group "India" [ref=e299]
+                - generic [ref=e300]: Marital Status
+                - radiogroup:
+                  - radio "Single" [ref=e301]
+                  - radio "Married" [ref=e302]
+                  - radio "Widowed" [ref=e303]
+                  - radio "Divorced" [ref=e304]
+                  - radio "Separated" [ref=e305]
+                - generic [ref=e306]: Blood Group
+                - generic [ref=e307]: Registration Date & Time*
+                - button "B+":
+                  - group "B+" [ref=e308]
+                - button "18/11/2026, 9:55 AM" [ref=e309]
+                - generic [ref=e310]: Contact Information
+                - generic [ref=e311]: Email Address
+                - generic [ref=e312]: WhatsApp Number
+                - textbox [ref=e314]
+                - textbox [ref=e316]
+                - generic [ref=e317]: Guardian Name
+                - generic [ref=e318]: Guardian Relationship
+                - textbox "john doe" [ref=e320]
+                - button "Please select..." [ref=e321]
+                - generic [ref=e322]: Guardian Contact
+                - generic [ref=e323]: Secondary / Emergency Contact
+                - textbox "87XXX XXX45" [ref=e325]
+                - textbox "87XXX XXX45" [ref=e327]
+                - generic [ref=e328]: Current Address & Location
+                - generic [ref=e329]: Location
+                - generic [ref=e330]: Address
+                - radiogroup:
+                  - radio "Coordinates" [ref=e331]
+                  - radio "Place Picker" [checked] [ref=e332]
+                - 'textbox "e.g., : hsr layout" [ref=e334]'
+                - textbox "Enter complete address" [ref=e336]
+                - generic [ref=e337]: Current House / Street / Locality
+                - generic [ref=e338]: Current City / District
+                - textbox "Current House / Street / Locality" [ref=e340]
+                - textbox "Current City / District" [ref=e342]
+                - generic [ref=e343]: Current State / Province
+                - generic [ref=e344]: Current Country
+                - textbox "Current State / Province" [ref=e346]
+                - textbox [ref=e348]
+                - generic [ref=e349]: Current Pincode
+                - textbox [ref=e351]
+                - generic [ref=e352]: Address Valid From
+                - generic [ref=e353]: Address Valid Until
+                - button "Select Date and Time" [ref=e354]
+                - button "Select Date and Time" [ref=e355]
+            - button "Next Advance Registration" [ref=e356]
+            - button "Save Patient" [ref=e357]
+            - button "Cancel" [ref=e358]

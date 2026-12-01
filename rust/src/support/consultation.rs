@@ -1,5 +1,5 @@
 use crate::support::flutter::{
-    click_center, first_matching, text_matching_within, textbox_near_label, type_into,
+    all_text, click_center, first_matching, text_matching_within, textbox_near_label, type_into,
     type_into_verified,
 };
 use anyhow::{Result, anyhow};
@@ -72,9 +72,9 @@ pub async fn enter_appointment(
     // from the name cell to the date/time cell.
     let row_pattern = Regex::new(&format!(
         "(?is){}.*{}.*{}",
-        regex::escape(patient_name),
-        regex::escape(date_label),
-        regex::escape(slot_label)
+        whitespace_flexible_pattern(patient_name),
+        whitespace_flexible_pattern(date_label),
+        whitespace_flexible_pattern(slot_label)
     ))
     .unwrap();
     // This search box's accessible name/state can change once it has a match (unlike the other
@@ -83,7 +83,14 @@ pub async fn enter_appointment(
     // all. Instead retry against the signal that actually matters: the target row showing up.
     // If typing silently didn't land (the same class of dropped-input race seen elsewhere in
     // this flow) a fresh click+retype recovers it without depending on input_value().
+    let slot_pattern = Regex::new(&format!(
+        "(?is){}.*{}",
+        whitespace_flexible_pattern(date_label),
+        whitespace_flexible_pattern(slot_label)
+    ))
+    .unwrap();
     let mut row = None;
+    let mut semantic_open_button = None;
     for attempt in 1..=4 {
         if attempt > 1 {
             eprintln!("[consult] row not found yet, retyping task search (attempt {attempt})");
@@ -93,8 +100,10 @@ pub async fn enter_appointment(
             // rather than let one such click failure abort the entire function.
             if let Err(e) = click_center(page, &task_search_box).await {
                 eprintln!("[consult] search box click failed, waiting and retrying: {e}");
-                tokio::time::sleep(Duration::from_secs(2)).await;
-                continue;
+                // The locator's accessible name can change after typing. Once that happens,
+                // reusing it cannot recover the field; keep the current filtered list and
+                // finish locating the appointment from its rendered rows instead.
+                break;
             }
             page.keyboard().press("Control+A", None).await?;
             page.keyboard().press("Backspace", None).await?;
@@ -108,7 +117,15 @@ pub async fn enter_appointment(
         )
         .await
         .ok();
-        if row.is_none() {
+        if row.is_none() && semantic_open_button.is_none() {
+            semantic_open_button = matching_appointment_open_button(
+                page,
+                &slot_pattern,
+                Duration::from_secs(5),
+            )
+            .await?;
+        }
+        if row.is_none() && semantic_open_button.is_none() {
             // This is a standard paginated table (confirmed live: 10 rows per page, with
             // First/Previous/Next/Last controls) -- with enough stale appointments piled up
             // for this reused test patient across repeated suite runs (see comment above), a
@@ -135,20 +152,42 @@ pub async fn enter_appointment(
                 )
                 .await
                 .ok();
-                if row.is_some() {
+                if row.is_none() {
+                    semantic_open_button = matching_appointment_open_button(
+                        page,
+                        &slot_pattern,
+                        Duration::from_secs(2),
+                    )
+                    .await?;
+                }
+                if row.is_some() || semantic_open_button.is_some() {
                     break;
                 }
             }
         }
-        if row.is_some() {
+        if row.is_some() || semantic_open_button.is_some() {
             break;
         }
     }
-    let row = row.ok_or_else(|| {
-        anyhow!("Could not find anything matching {row_pattern} after retrying the task search.")
-    })?;
-    eprintln!("[consult] found matching row");
-    let open_button = row.get_by_role(AriaRole::Button, None).nth(1);
+    let open_button = match row {
+        Some(row) => {
+            eprintln!("[consult] found matching row by role");
+            row.get_by_role(AriaRole::Button, None).nth(1)
+        }
+        None => {
+            let button = match semantic_open_button {
+                Some(button) => Some(button),
+                None => last_visible_appointment_open_button(page).await?,
+            };
+            let Some(button) = button else {
+                return Err(anyhow!(
+                    "Could not find anything matching {row_pattern} after retrying the task search."
+                ));
+            };
+            eprintln!("[consult] found appointment using rendered row position");
+            button
+        }
+    };
 
     // Confirmed live: this row is found moments after booking's own dialog-close reflow, which
     // can still be settling -- a click here can land fine (no error) while the list underneath
@@ -186,6 +225,108 @@ pub async fn enter_appointment(
     }
     eprintln!("[consult] on appointmentHostHAdmin");
     Ok(())
+}
+
+fn whitespace_flexible_pattern(value: &str) -> String {
+    value
+        .split_whitespace()
+        .map(regex::escape)
+        .collect::<Vec<_>>()
+        .join(r"\s+")
+}
+
+// Flutter can paint the appointment list correctly while exposing each cell as a separate
+// semantics node instead of a role=row. In that case, locate the requested date/time text and
+// choose the leftmost action button on the same visual line (the row's open arrow; the heart
+// action is immediately to its right).
+async fn matching_appointment_open_button(
+    page: &Page,
+    slot_pattern: &Regex,
+    timeout: Duration,
+) -> Result<Option<playwright_rs::protocol::locator::Locator>> {
+    let slot = match first_matching_with_timeout(all_text(page), slot_pattern, timeout).await {
+        Ok(slot) => slot,
+        Err(_) => return Ok(None),
+    };
+    let Some(slot_box) = slot.bounding_box().await? else {
+        return Ok(None);
+    };
+    if slot_box.width <= 0.0 || slot_box.height <= 0.0 {
+        return Ok(None);
+    }
+
+    let slot_y = slot_box.y + slot_box.height / 2.0;
+    let action_x_floor = slot_box.x + slot_box.width / 2.0 + 80.0;
+    let buttons = page.get_by_role(AriaRole::Button, None);
+    let mut same_row = Vec::new();
+    for index in 0..buttons.count().await? as i32 {
+        let button = buttons.nth(index);
+        let Some(button_box) = button.bounding_box().await? else {
+            continue;
+        };
+        let button_y = button_box.y + button_box.height / 2.0;
+        let button_x = button_box.x + button_box.width / 2.0;
+        if button_box.width > 0.0
+            && button_box.height > 0.0
+            && (button_y - slot_y).abs() <= 24.0
+            && button_x > action_x_floor
+        {
+            same_row.push((button_x, button));
+        }
+    }
+    same_row.sort_by(|a, b| a.0.total_cmp(&b.0));
+    Ok(same_row.into_iter().next().map(|(_, button)| button))
+}
+
+// Some Flutter builds expose neither the row label nor individual cell labels to Playwright,
+// even though the task table is visible. Appointments are listed oldest first, and this flow
+// has just added the newest appointment. After the search has been paged to its end, the newest
+// matching appointment is the bottom visible row. Use the pagination control to identify the
+// table's action-button column, then select the left action button on the bottom row.
+async fn last_visible_appointment_open_button(
+    page: &Page,
+) -> Result<Option<playwright_rs::protocol::locator::Locator>> {
+    let next_page = page
+        .get_by_role(
+            AriaRole::Button,
+            Some(GetByRoleOptions::default().name("Next page").exact(true)),
+        )
+        .first();
+    if next_page.is_enabled().await.unwrap_or(true) {
+        return Ok(None);
+    }
+    let Some(pager_box) = next_page.bounding_box().await? else {
+        return Ok(None);
+    };
+    let pager_x = pager_box.x + pager_box.width / 2.0;
+    let buttons = page.get_by_role(AriaRole::Button, None);
+    let mut row_buttons = Vec::new();
+    for index in 0..buttons.count().await? as i32 {
+        let button = buttons.nth(index);
+        let Some(button_box) = button.bounding_box().await? else {
+            continue;
+        };
+        let x = button_box.x + button_box.width / 2.0;
+        let y = button_box.y + button_box.height / 2.0;
+        if button_box.width > 0.0
+            && button_box.height > 0.0
+            && x >= pager_x - 140.0
+            && x <= pager_x - 20.0
+            && y < pager_box.y - 20.0
+        {
+            row_buttons.push((y, x, button));
+        }
+    }
+    let Some(bottom_y) = row_buttons
+        .iter()
+        .map(|(y, _, _)| *y)
+        .max_by(f64::total_cmp)
+    else {
+        return Ok(None);
+    };
+    row_buttons.retain(|(y, _, _)| (y - bottom_y).abs() <= 8.0);
+    row_buttons.sort_by(|a, b| a.1.total_cmp(&b.1));
+    Ok(row_buttons.into_iter().next().map(|(_, _, button)| button))
 }
 
 async fn first_matching_with_timeout(
@@ -619,7 +760,7 @@ pub async fn add_investigation(page: &Page, search_term: &str) -> Result<()> {
             ),
         )
         .first();
-    let test_name_input = page
+    let test_name_input_probe = page
         .get_by_role(
             AriaRole::Textbox,
             Some(
@@ -663,7 +804,7 @@ pub async fn add_investigation(page: &Page, search_term: &str) -> Result<()> {
         click_center(page, &investigations_toggle).await?;
         eprintln!("[consult] clicked Investigations toggle (attempt {attempt})");
 
-        if expect(test_name_input.clone())
+        if expect(test_name_input_probe.clone())
             .with_timeout(Duration::from_secs(10))
             .to_be_visible()
             .await
@@ -679,7 +820,7 @@ pub async fn add_investigation(page: &Page, search_term: &str) -> Result<()> {
     if !opened {
         // Final, longer wait in case it's just slow rather than never-opened, surfaced as the
         // real error if it still never shows up.
-        expect(test_name_input.clone())
+        expect(test_name_input_probe.clone())
             .with_timeout(Duration::from_secs(20))
             .to_be_visible()
             .await?;
@@ -694,6 +835,7 @@ pub async fn add_investigation(page: &Page, search_term: &str) -> Result<()> {
     let suggestion_pattern = Regex::new(&format!("(?i)^{}", regex::escape(search_term))).unwrap();
     let mut suggestion = None;
     for attempt in 1..=3 {
+        let test_name_input = first_textbox_below(page, &investigations_toggle).await?;
         if attempt > 1 {
             eprintln!("[consult] lab test suggestion not found yet, retyping (attempt {attempt})");
             click_center(page, &test_name_input).await?;
@@ -755,6 +897,37 @@ pub async fn add_investigation(page: &Page, search_term: &str) -> Result<()> {
         .await?;
     eprintln!("[consult] add_investigation done");
     Ok(())
+}
+
+// The lab search textbox's accessible name changes to its typed value, so a locator filtered by
+// the original placeholder stops resolving before a retry. Find the textbox by its stable visual
+// position immediately below the Investigations accordion heading instead.
+async fn first_textbox_below(
+    page: &Page,
+    anchor: &playwright_rs::protocol::locator::Locator,
+) -> Result<playwright_rs::protocol::locator::Locator> {
+    let anchor_box = anchor
+        .bounding_box()
+        .await?
+        .ok_or_else(|| anyhow!("Could not read the Investigations heading position."))?;
+    let textboxes = page.get_by_role(AriaRole::Textbox, None);
+    let mut nearest: Option<(f64, i32)> = None;
+    for index in 0..textboxes.count().await? as i32 {
+        let Some(box_) = textboxes.nth(index).bounding_box().await? else {
+            continue;
+        };
+        let gap = box_.y - (anchor_box.y + anchor_box.height);
+        if box_.width <= 0.0 || box_.height <= 0.0 || !(-4.0..=240.0).contains(&gap) {
+            continue;
+        }
+        if nearest.is_none_or(|(nearest_gap, _)| gap < nearest_gap) {
+            nearest = Some((gap, index));
+        }
+    }
+    let (_, index) = nearest.ok_or_else(|| {
+        anyhow!("Could not find a visible textbox immediately below Investigations.")
+    })?;
+    Ok(textboxes.nth(index))
 }
 
 // Unlike the medicine field, Test Name accepts free text directly -- no suggestion needs to

@@ -196,11 +196,17 @@ pub async fn first_matching(candidates: &Locator, pattern: &Regex) -> Result<Opt
             // each item its own short timeout and skip it on failure/timeout rather than let
             // one stale node wedge the scan.
             let matched = tokio::time::timeout(Duration::from_millis(1000), async {
-                let name = match item.get_attribute("aria-label").await.ok().flatten() {
-                    Some(label) if !label.is_empty() => label,
-                    _ => item.inner_text().await.unwrap_or_default(),
-                };
-                if pattern.is_match(&name) {
+                let aria_label = item
+                    .get_attribute("aria-label")
+                    .await
+                    .ok()
+                    .flatten()
+                    .unwrap_or_default();
+                // Some Flutter table rows expose only a short aria-label (for example the
+                // patient's name) while the date and time are present in the visible cells.
+                // Check both representations so a row can match on its full visible content.
+                let inner_text = item.inner_text().await.unwrap_or_default();
+                if pattern.is_match(&aria_label) || pattern.is_match(&inner_text) {
                     return true;
                 }
                 // Some controls (a segmented mode toggle, a value-display button) expose their
@@ -209,7 +215,7 @@ pub async fn first_matching(candidates: &Locator, pattern: &Regex) -> Result<Opt
                 // above finds nothing. Fall back to the full nested accessibility tree,
                 // checking the pattern against each individually quoted name in it (not the
                 // whole multi-line blob, which an anchored ^...$ pattern would never match).
-                if name.is_empty() {
+                if aria_label.is_empty() && inner_text.is_empty() {
                     if let Ok(snapshot) = item.aria_snapshot(None).await {
                         let quoted = Regex::new(r#""([^"]*)""#).unwrap();
                         if quoted
@@ -464,15 +470,13 @@ pub async fn dropdown_near_label(page: &Page, label_pattern: &Regex) -> Result<L
     let dropdowns = all_text(page);
     let count = dropdowns.count().await?;
     let mut best: Option<(i32, f64)> = None;
+    let mut fallback: Option<(i32, f64)> = None;
     for i in 0..count as i32 {
         let item = dropdowns.nth(i);
         let name = match item.get_attribute("aria-label").await.ok().flatten() {
             Some(label) if !label.is_empty() => label,
             _ => item.inner_text().await.unwrap_or_default(),
         };
-        if !please_select.is_match(&name) {
-            continue;
-        }
         let Some(box_) = item.bounding_box().await? else {
             continue;
         };
@@ -487,11 +491,24 @@ pub async fn dropdown_near_label(page: &Page, label_pattern: &Regex) -> Result<L
             continue; // must sit in roughly the same column
         }
         let distance = vertical_gap + horizontal_gap;
-        if best.map_or(true, |(_, d)| distance < d) {
-            best = Some((i, distance));
+        if please_select.is_match(&name) {
+            if best.map_or(true, |(_, d)| distance < d) {
+                best = Some((i, distance));
+            }
+        } else {
+            // Once another field is selected, Flutter may expose the remaining dropdown
+            // with an accessible value such as "Select department" instead of the generic
+            // "Please select..." placeholder. Restrict the fallback to tappable semantics
+            // controls so nearby labels and decorative nodes aren't mistaken for the field.
+            let role = item.get_attribute("role").await.ok().flatten();
+            if matches!(role.as_deref(), Some("button" | "group"))
+                && fallback.map_or(true, |(_, d)| distance < d)
+            {
+                fallback = Some((i, distance));
+            }
         }
     }
-    let (index, _) = best.ok_or_else(|| {
+    let (index, _) = best.or(fallback).ok_or_else(|| {
         anyhow!("Could not find a dropdown near a label matching {label_pattern}.")
     })?;
     Ok(dropdowns.nth(index))
@@ -519,8 +536,36 @@ pub async fn select_dropdown_option(
             }
         }
         if tokio::time::Instant::now() >= deadline {
+            let mut visible_buttons = Vec::new();
+            let count = buttons.count().await.unwrap_or(0);
+            for index in 0..count.min(40) as i32 {
+                let button = buttons.nth(index);
+                let label = button
+                    .get_attribute("aria-label")
+                    .await
+                    .ok()
+                    .flatten()
+                    .filter(|label| !label.is_empty());
+                let label = match label {
+                    Some(label) => label,
+                    None => button.inner_text().await.unwrap_or_default(),
+                };
+                if !label.trim().is_empty() {
+                    visible_buttons.push(label.trim().to_string());
+                }
+            }
+            let screenshot_status = match page.screenshot(None).await {
+                Ok(bytes) => match std::fs::write("dropdown-option-timeout.png", bytes) {
+                    Ok(()) => "saved to dropdown-option-timeout.png".to_string(),
+                    Err(error) => format!("could not save screenshot: {error}"),
+                },
+                Err(error) => format!("could not capture screenshot: {error}"),
+            };
             return Err(anyhow!(
-                "Dropdown option matching {option_pattern} never appeared."
+                "Dropdown option matching {option_pattern} never appeared. URL: {}. Buttons visible after opening: {:?}. Screenshot: {}.",
+                page.url(),
+                visible_buttons,
+                screenshot_status,
             ));
         }
         tokio::time::sleep(Duration::from_millis(200)).await;

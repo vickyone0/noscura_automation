@@ -1,0 +1,115 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Noscura QA Report</title>
+<style>
+@page { size: A4; margin: 16mm 14mm; }
+body { font: 10pt Arial, sans-serif; color:#17212b; line-height:1.35; }
+h1 { color:#17365d; font-size:23pt; margin:0 0 5px; }
+h2 { color:#17365d; font-size:15pt; margin:20px 0 7px; border-bottom:1px solid #9fbad0; padding-bottom:4px; }
+h3 { color:#24486a; font-size:12pt; margin:12px 0 4px; }
+.sub { color:#536575; margin:0 0 14px; }
+.callout { background:#fff2e5; border-left:4px solid #c55a11; padding:9px 12px; margin:12px 0; }
+table { border-collapse:collapse; width:100%; margin:8px 0 14px; font-size:8.5pt; }
+th { background:#17365d; color:white; text-align:left; }
+td, th { border:1px solid #b7c3cc; padding:5px 6px; vertical-align:top; }
+tr { page-break-inside:avoid; }
+.small { font-size:8pt; color:#495966; }
+.bug { page-break-inside:avoid; }
+.page { page-break-before:always; }
+</style></head><body>
+<h1>Noscura Release QA Report</h1>
+<p class="sub">Build under review: Release 26-11-06 (requested) · Test environment · QA run: 19 Nov 2026</p>
+<div class="callout"><b>Verdict: NOT READY.</b> Three bugs were observed: Advanced profile text values did not reload after save, a five-digit phone number was accepted, and missing mandatory fields did not all receive inline errors. The overall test plan is incomplete; unverified checks are identified below.</div>
+<p><b>Environment observed:</b> <code>https://admin-test.noscura.net</code>. The page showed build label <code>20261117-235552-ec1ccecc</code>; correspondence to the requested release label was not confirmed.</p>
+<p><b>Privacy:</b> Credentials and the App Check debug token are excluded. Only synthetic test data was used. No appointments were booked and no existing real records were modified.</p>
+
+<h2>1. Summary</h2>
+<table><tr><th>Section</th><th>Total</th><th>Pass</th><th>Fail</th><th>Blocked</th><th>Not run</th></tr>
+<tr><td>1. Keyboard navigation</td><td>5</td><td>3*</td><td>0</td><td>0</td><td>2</td></tr>
+<tr><td>2. Form entry and saving</td><td>6</td><td>0</td><td>1</td><td>0</td><td>5</td></tr>
+<tr><td>3. Validation</td><td>4</td><td>0</td><td>2</td><td>0</td><td>2</td></tr>
+<tr><td>4. Registration navigation</td><td>2</td><td>0</td><td>0</td><td>0</td><td>2</td></tr>
+<tr><td>5. Edit Profile</td><td>4</td><td>2*</td><td>2</td><td>0</td><td>0</td></tr>
+<tr><td>6. Jira regression tickets</td><td>7</td><td>0</td><td>0</td><td>7</td><td>0</td></tr>
+<tr><th>Total</th><th>28</th><th>5*</th><th>5</th><th>7</th><th>11</th></tr></table>
+<p class="small">*Partial pass: see detailed results. Summary counts items with a recorded outcome; “Not run” items are unverified. Jira items are blocked because ticket descriptions/repro steps were unavailable.</p>
+
+<h2>2. Detailed results</h2>
+<table><tr><th>ID</th><th>Result</th><th>Action and observed result</th><th>Evidence</th></tr>
+<tr><td>1.1</td><td>PASS (partial)</td><td>Tab and Shift+Tab traversed Advanced controls; focus was visible in a snapshot/screenshot. Complete traversal of every control was not confirmed.</td><td>Earlier QA screenshot: <code>.playwright-mcp/page-2026-11-18T04-11-58-147Z.png</code></td></tr>
+<tr><td>1.2</td><td>PASS (partial)</td><td>Space selected a radio option; snapshot showed it checked.</td><td>Browser snapshot</td></tr>
+<tr><td>1.3</td><td>PASS</td><td>Space opened Blood Group; ArrowDown highlighted B+; Enter selected it.</td><td>Browser snapshot</td></tr>
+<tr><td>1.4</td><td>PASS</td><td>ArrowRight switched Basic to Advanced; ArrowLeft switched back.</td><td>Browser snapshots</td></tr>
+<tr><td>1.5</td><td>NOT RUN</td><td>Complete keyboard-only registration and submission was not verified.</td><td>—</td></tr>
+<tr><td>2.1</td><td>NOT RUN</td><td>Basic-only mandatory-fields submission was not verified.</td><td>—</td></tr>
+<tr><td>2.2</td><td>NOT RUN</td><td>Submission with optional Basic fields blank was not verified.</td><td>—</td></tr>
+<tr><td>2.3</td><td>FAIL</td><td>After saving synthetic Advanced values and reopening Edit Profile, Advanced text inputs were empty. Some radio selections remained selected. Full tab-switch retention sequence was not tested.</td><td><code>qa-advanced-profile-reopened.png</code></td></tr>
+<tr><td>2.4</td><td>NOT RUN</td><td>New registration saved from Advanced with values on both tabs was not verified.</td><td>—</td></tr>
+<tr><td>2.5</td><td>NOT RUN</td><td>New registration saved from Basic with values on both tabs was not verified.</td><td>—</td></tr>
+<tr><td>2.6</td><td>NOT RUN</td><td>Five or more tab toggles with mixed entries was not verified.</td><td>—</td></tr>
+<tr><td>3.1</td><td>FAIL</td><td>Blank submit was retried once. First response was an email-validity modal. Later a generic mandatory-fields message appeared; inline errors were seen for name and phone, not all missing mandatory fields.</td><td><code>.playwright-mcp/page-2026-11-18T04-17-07-511Z.png</code>; <code>...04-17-49-961Z.png</code>; <code>...04-20-54-270Z.png</code></td></tr>
+<tr><td>3.2</td><td>FAIL</td><td>A five-digit phone value was accepted and saved. A plus-address test email was rejected; a no-plus test email passed that check.</td><td><code>.playwright-mcp/page-2026-11-18T04-24-33-377Z.png</code>; <code>...04-25-30-540Z.png</code></td></tr>
+<tr><td>3.3</td><td>NOT RUN</td><td>Invalid Advanced value submitted from Basic was not verified.</td><td>—</td></tr>
+<tr><td>3.4</td><td>NOT RUN</td><td>Fixing all validation errors and then submitting was not verified.</td><td>—</td></tr>
+<tr><td>4.1</td><td>NOT RUN</td><td>Observed registration flow opened Book Appointments. Expected previous-release destination was not confirmed.</td><td>—</td></tr>
+<tr><td>4.2</td><td>NOT RUN</td><td>Back behavior after navigating away from the registration destination was not verified.</td><td>—</td></tr>
+<tr><td>5.1</td><td>FAIL</td><td>Basic values had loaded in an earlier edit check, but saved Advanced text values were empty after reopening. Therefore not every saved field loaded.</td><td><code>qa-advanced-profile-reopened.png</code></td></tr>
+<tr><td>5.2</td><td>FAIL</td><td>Saved synthetic Advanced text values did not appear after reopening.</td><td><code>qa-advanced-profile-reopened.png</code></td></tr>
+<tr><td>5.3</td><td>PASS (partial)</td><td>Edit save returned to the patient profile. Equivalence to previous-release destination was not confirmed.</td><td><code>.playwright-mcp/page-2026-11-19T01-49-32-722Z.png</code></td></tr>
+<tr><td>5.4</td><td>PASS (partial)</td><td>Browser Back from Edit Profile returned to the patient profile; no blank page or redirect loop was observed.</td><td><code>qa-post-edit-back-profile.png</code></td></tr>
+<tr><td>6.1–6.7</td><td>BLOCKED</td><td>Could not access Jira descriptions or repro steps for KAN-1723, KAN-1722, KAN-1719, KAN-1718, KAN-1721, KAN-1716, KAN-1715. Ticket-specific verification requires those steps.</td><td>—</td></tr>
+</table>
+
+<h2>3. Bugs — 3 observed</h2>
+<p>All three bugs below were observed in the TEST environment. Severity is the QA assessment for this run, based on the behavior and user impact observed.</p>
+<div class="bug"><h3>BUG-1 — Advanced profile text values disappear after save and reopen (High)</h3>
+<p><b>Impact:</b> Staff cannot rely on persisted Extended/Advanced patient details being available for later review or edits. This affected the Advanced text values exercised on the QA record; the test does not establish that every Advanced field is affected.</p>
+<p><b>Exact reproduction:</b> (1) Open Edit Profile for the QA test patient. (2) Open Advanced Information. (3) Enter synthetic values into the Advanced text fields, including address, language, education, occupation, ID, household, history, officer, and referral fields. (4) Save Patient while Advanced is active. (5) Reopen Edit Profile for the same patient and select Advanced Information. (6) Inspect the fields.</p>
+<p><b>Expected:</b> Values saved in Advanced fields are populated when the profile is reopened. <b>Actual:</b> The observed Advanced text inputs were empty after reopening. Several radio selections, including Urban, Other ID type, Nuclear Family, and lifestyle Never selections, remained selected.</p>
+<p><b>URL:</b> <code>https://admin-test.noscura.net/patientprofileAll?user=[redacted]&amp;hospital=[redacted]&amp;selectedOption=12</code><br><b>Evidence:</b> <code>qa-advanced-profile-reopened.png</code> (reopened form); earlier saved profile screenshot: <code>.playwright-mcp/page-2026-11-19T01-49-32-722Z.png</code>.</p></div>
+<div class="bug"><h3>BUG-2 — Invalid phone length accepted during registration (Medium)</h3>
+<p><b>Impact:</b> The registration flow can store a phone number that is too short to pass the expected format validation, which can leave staff with unusable contact data.</p>
+<p><b>Exact reproduction:</b> (1) Open New Patient registration. (2) Enter the other values needed to proceed, including a syntactically accepted test email and age. (3) Enter the five-digit phone value <code>12345</code>. (4) Submit the form. (5) Observe the subsequent Book Appointments dialog, then inspect the saved QA record.</p>
+<p><b>Expected:</b> Show a phone-format error and block submission until a valid phone number is entered. <b>Actual:</b> Registration proceeded; the patient list showed the saved number with a country prefix as <code>+9112345</code>. The form opened Book Appointments. No appointment was booked.</p>
+<p><b>URL:</b> <code>https://admin-test.noscura.net/addPatient</code> (query parameters omitted).<br><b>Evidence:</b> <code>.playwright-mcp/page-2026-11-18T04-25-30-540Z.png</code>.</p></div>
+<div class="bug"><h3>BUG-3 — Missing required fields do not all receive inline errors (Medium)</h3>
+<p><b>Impact:</b> A user submitting an incomplete registration is not consistently directed to each field that needs correction.</p>
+<p><b>Exact reproduction:</b> (1) Open New Patient registration. (2) Leave required fields blank and submit. (3) Retry once after observing the first validation response. (4) Continue the observed blank/missing-field validation sequence.</p>
+<p><b>Expected:</b> Inline validation messages appear beside the correct missing mandatory fields, including when multiple required fields are blank. <b>Actual:</b> The first blank submission showed a modal saying the email address was invalid despite the email field being blank and lacking a visible mandatory marker. After further entries, the form showed a generic mandatory-fields message. Inline errors were observed for name and phone, but not for every missing mandatory field; age/gender were not consistently identified inline.</p>
+<p><b>Retry:</b> Retried the blank submit once; the email-validity modal repeated. <b>URL:</b> <code>https://admin-test.noscura.net/addPatient</code> (query parameters omitted).<br><b>Evidence:</b> <code>.playwright-mcp/page-2026-11-18T04-17-07-511Z.png</code>, <code>.playwright-mcp/page-2026-11-18T04-17-49-961Z.png</code>, <code>.playwright-mcp/page-2026-11-18T04-20-54-270Z.png</code>.</p></div>
+
+<h2>4. Field inventory observed</h2>
+<p>Create form tabs: <b>Basic Registration</b> and <b>Advanced Registration</b>. Edit form tabs: <b>Basic Informations</b> and <b>Advanced Information</b>. Mandatory status below reflects only visible asterisks; a “Yes” means a marker was seen.</p>
+<table><tr><th>Tab</th><th>Field</th><th>Observed type/control</th><th>Mandatory</th></tr>
+<tr><td>Basic</td><td>Patient Full Name</td><td>Text</td><td>Yes</td></tr>
+<tr><td>Basic</td><td>Gender</td><td>Male/Female/Other radio</td><td>Yes</td></tr>
+<tr><td>Basic</td><td>Patient ID</td><td>Auto/Manual selection</td><td>No</td></tr>
+<tr><td>Basic</td><td>Age / Date of Birth</td><td>Mode selection; numeric/date controls</td><td>Yes</td></tr>
+<tr><td>Basic</td><td>Primary Mobile Number</td><td>Phone input and country selector</td><td>Yes</td></tr>
+<tr><td>Basic</td><td>Marital Status; Blood Group</td><td>Radio; dropdown</td><td>No</td></tr>
+<tr><td>Basic</td><td>Registration Date &amp; Time</td><td>Date/time control</td><td>Yes</td></tr>
+<tr><td>Basic</td><td>Email Address; WhatsApp Number</td><td>Email; phone</td><td>No</td></tr>
+<tr><td>Basic</td><td>Guardian Name; Guardian Relationship; Guardian Contact</td><td>Text; dropdown; phone</td><td>No</td></tr>
+<tr><td>Basic</td><td>Secondary/Emergency Contact</td><td>Phone</td><td>No</td></tr>
+<tr><td>Basic</td><td>Location Coordinates / Place Picker; Location</td><td>Location control; text</td><td>No</td></tr>
+<tr><td>Basic</td><td>Address; Current House/Street/Locality; City/District; State/Province; Country; Current Pincode</td><td>Text/location fields</td><td>No</td></tr>
+<tr><td>Basic</td><td>Address Valid From / Until</td><td>Date controls</td><td>No</td></tr>
+<tr><td>Basic</td><td>Capture Picture</td><td>Button/control</td><td>No</td></tr>
+<tr><td>Advanced</td><td>Permanent address is same as current address</td><td>Checkbox</td><td>No</td></tr>
+<tr><td>Advanced</td><td>Permanent Address; Permanent House/Street/Locality; Permanent City/District; Permanent State/Province; Permanent Country; Permanent Pincode</td><td>Text/numeric fields</td><td>No</td></tr>
+<tr><td>Advanced</td><td>Preferred Language; Mother Tongue; Education; Occupation; Religion</td><td>Text</td><td>No</td></tr>
+<tr><td>Advanced</td><td>Occupation Status; Residential Status; ID Type/ID Name; Living Arrangement; Spouse Already Registered</td><td>Radio choices</td><td>No</td></tr>
+<tr><td>Advanced</td><td>ID Number; ABHA Number; Identification Mark</td><td>Text/numeric fields</td><td>No</td></tr>
+<tr><td>Advanced</td><td>Number of Person in Household; Household Income</td><td>Numeric fields</td><td>No</td></tr>
+<tr><td>Advanced</td><td>Health History</td><td>Text</td><td>No</td></tr>
+<tr><td>Advanced</td><td>Medical Officer Name / Title / Contact</td><td>Text; text; phone</td><td>No</td></tr>
+<tr><td>Advanced</td><td>Referral Source; Referred Doctor</td><td>Text</td><td>No</td></tr>
+<tr><td>Advanced</td><td>Alcohol / Smoking / Chewing Tobacco history</td><td>Radio choices plus frequency/duration text</td><td>No</td></tr>
+<tr><td>Advanced</td><td>Consent Form and Signature</td><td>Labels and Yes/No radio; no signature input exposed in snapshot</td><td>No</td></tr>
+<tr><td>Advanced</td><td>Profile Picture; Consent Form; ID Proof</td><td>File inputs</td><td>No</td></tr>
+</table>
+
+<h2>5. Verdict and test data</h2>
+<p><b>Not ready.</b> Advanced profile text values were not present after save/reopen, and invalid phone input was accepted. The rest of the plan is not fully verified and Jira regression items are blocked pending ticket repro steps.</p>
+<p><b>Test record created:</b> <code>QATestValidation</code> — <code>qa20261119edit@example.com</code>. The form rejected the requested underscore/digit name style and plus-address email format, so a letters-only synthetic name and no-plus test email were used. No appointment was booked.</p>
+<p class="small">The requested build label was not independently matched to the displayed page build. Report reflects browser observations only; no results have been inferred for items marked NOT RUN or BLOCKED.</p>
+</body></html>

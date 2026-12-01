@@ -1,0 +1,11 @@
+[     485ms] [WARNING] Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading @ https://maps.googleapis.com/maps/api/js?key=AIzaSyDrMhmHA8NmD_jRci7UQuYWNWsPC4EZgmk:338
+[     635ms] [LOG] 09:33:37:818 %cAgora-SDK [INFO]: color: #1E88E5; font-weight: bold; browser compatibility {"getDisplayMedia":true,"getStreamFromExtension":true,"supportUnifiedPlan":true,"supportMinBitrate":true,"supportSetRtpSenderParameters":true,"supportDualStream":true,"webAudioMediaStreamDest":true,"supportReplaceTrack":true,"supportWebGL":true,"webAudioWithAEC":false,"supportRequestFrame":true,"supportShareAudio":true,"supportDualStreamEncoding":false,"supportDataChannel":true,"supportPCSetConfiguration":true,"supportWebRTCEncodedTransform":true,"supportWebRTCInsertableStream":true,"supportRequestVideoFrameCallback":true,"supportWebCrypto":true} {"name":"Chrome","version":"151","os":"Linux","osVersion":"x86_64","browserVersion":"151.0.0.0"} @ https://download.agora.io/sdk/release/iris-web-rtc_n450_w4220_0.8.6.js:1
+[    1817ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://admin-test.noscura.net/newHomeAdmin?selectedOption=1:1
+[    1883ms] [LOG] CLIENT STARTUP: Firebase @ https://admin-test.noscura.net/main.dart.js:120854
+[    1933ms] [LOG] CLIENT STARTUP: App Check @ https://admin-test.noscura.net/main.dart.js:120854
+[    1934ms] [LOG] CLIENT STARTUP: App Check token obtained @ https://admin-test.noscura.net/main.dart.js:120854
+[    1934ms] [LOG] CLIENT STARTUP: Persisted state @ https://admin-test.noscura.net/main.dart.js:120854
+[    1936ms] [LOG] CLIENT STARTUP: runApp @ https://admin-test.noscura.net/main.dart.js:120854
+[    2972ms] [LOG] CLIENT AUTH: Initial/update state received @ https://admin-test.noscura.net/main.dart.js:120854
+[  118678ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ https://admin-test.noscura.net/login:1
+[  138533ms] [LOG] CLIENT AUTH: Initial/update state received @ https://admin-test.noscura.net/main.dart.js:120854

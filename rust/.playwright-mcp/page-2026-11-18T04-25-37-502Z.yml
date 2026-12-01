@@ -1,0 +1,31 @@
+- group "To make healthcare accessible to all" [ref=f5e2082]:
+  - button [ref=f5e2083]
+  - button "Narayana hospital":
+    - group "Narayana hospital" [ref=f5e2084]
+  - button "Admin" [ref=f5e2085]
+  - button "Outpatient" [ref=f5e2086]
+  - button "Laboratory" [ref=f5e2087]
+  - button "Pharmacy" [ref=f5e2088]
+  - button "Inpatient" [ref=f5e2089]
+  - button "Home Care" [ref=f5e2090]
+  - button "Radiology 8 new" [ref=f5e2091]
+  - button "Procedures 8 new" [ref=f5e2092]
+  - group:
+    - generic [ref=f5e2093]: Today’s Tasks
+    - generic [ref=f5e2094]: Today’s Pending Tasks
+    - generic [ref=f5e2095]: Today’s Completed Task
+    - generic [ref=f5e2096]: Revenue
+    - generic [ref=f5e2097]: "7"
+    - generic [ref=f5e2098]: "0"
+    - generic [ref=f5e2099]: "28"
+    - generic [ref=f5e2100]: "61000"
+    - generic [ref=f5e2101]: Patient Search
+    - textbox "Enter the patient's name or phone number." [ref=f5e2103]
+    - button [ref=f5e2104]
+    - button "New Patient" [ref=f5e2105]
+    - generic [ref=f5e2106]: List of Tasks
+    - textbox "Search tasks by patient name or doctor name." [ref=f5e2108]
+    - button "Mode" [ref=f5e2109]
+    - button [ref=f5e2110]
+    - generic [ref=f5e2111]: Consultation list is empty.
+  - button "0" [ref=f5e2112]
