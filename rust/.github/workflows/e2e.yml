@@ -43,7 +43,4 @@ jobs:
           test -n "$APPOINTMENT_TEST_PATIENT" || (echo "Missing APPOINTMENT_TEST_PATIENT repository secret" && exit 1)
 
       - name: Run end-to-end tests
-        run: >-
-          xvfb-run -a cargo test --test consultation --
-          staff_can_add_a_medicine_and_an_imaging_test_during_a_consultation
-          --exact --nocapture --test-threads=1
+        run: xvfb-run -a cargo test --tests -- --nocapture --test-threads=1
