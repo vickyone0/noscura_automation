@@ -39,7 +39,7 @@ jobs:
       - name: Check required secrets
         run: |
           test -n "$LOGIN_EMAIL" || (echo "Missing LOGIN_EMAIL repository secret" && exit 1)
-          test -n "$LOGIN_PASSWORD" || (echo "Missing LOGIN_PASSWORD repository secret" && exit 1)HEADED=1 RUN_NOSCURA_LOGIN_SMOKE=1 LOGIN_EMAIL="admin@noscura.in" LOGIN_PASSWORD="Noscura@432" cargo test  --test consultation -- --exact --nocapture
+          test -n "$LOGIN_PASSWORD" || (echo "Missing LOGIN_PASSWORD repository secret" && exit 1)
           test -n "$APPOINTMENT_TEST_PATIENT" || (echo "Missing APPOINTMENT_TEST_PATIENT repository secret" && exit 1)
 
       - name: Run end-to-end tests
