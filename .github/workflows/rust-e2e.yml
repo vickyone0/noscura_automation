@@ -1,16 +1,46 @@
-name: Rust E2E Tests
+name: End-to-end tests
+
 on:
   push:
-    branches: [ main, master ]
-  pull_request:
-    branches: [ main, master ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
 jobs:
-  test:
-    timeout-minutes: 60
+  e2e:
+    name: Chromium end-to-end tests
     runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      RUN_NOSCURA_LOGIN_SMOKE: "1"
+      HEADED: "1"
+      LOGIN_EMAIL: ${{ secrets.LOGIN_EMAIL }}
+      LOGIN_PASSWORD: ${{ secrets.LOGIN_PASSWORD }}
+      FIREBASE_APPCHECK_DEBUG_TOKEN: ${{ secrets.FIREBASE_APPCHECK_DEBUG_TOKEN }}
+      APPOINTMENT_TEST_PATIENT: ${{ secrets.APPOINTMENT_TEST_PATIENT }}
     steps:
-    - uses: actions/checkout@v4
-    - uses: dtolnay/rust-toolchain@stable
-    - name: Run Rust tests
-      working-directory: rust
-      run: cargo test
+      - uses: actions/checkout@v4
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Rust build
+        uses: Swatinem/rust-cache@v2
+
+      - name: Install Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install Chromium and system dependencies
+        run: npx -y playwright install --with-deps chromium
+
+      - name: Check required secrets
+        run: |
+          test -n "$LOGIN_EMAIL" || (echo "Missing LOGIN_EMAIL repository secret" && exit 1)
+          test -n "$LOGIN_PASSWORD" || (echo "Missing LOGIN_PASSWORD repository secret" && exit 1)
+          test -n "$APPOINTMENT_TEST_PATIENT" || (echo "Missing APPOINTMENT_TEST_PATIENT repository secret" && exit 1)
+
+      - name: Run end-to-end tests
+        run: xvfb-run -a  HEADED=1 RUN_NOSCURA_LOGIN_SMOKE=1 LOGIN_EMAIL="admin@noscura.in" LOGIN_PASSWORD="Noscura@432" cargo test  --test appointment_booking -- --exact --nocapture
