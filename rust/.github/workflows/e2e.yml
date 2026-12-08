@@ -43,4 +43,4 @@ jobs:
           test -n "$APPOINTMENT_TEST_PATIENT" || (echo "Missing APPOINTMENT_TEST_PATIENT repository secret" && exit 1)
 
       - name: Run end-to-end tests
-        run: xvfb-run -a  HEADED=1 RUN_NOSCURA_LOGIN_SMOKE=1 LOGIN_EMAIL="admin@noscura.in" LOGIN_PASSWORD="Noscura@432" cargo test  --test appointment_booking -- --exact --nocapture
+        run: xvfb-run -a cargo test --test appointment_booking -- --test-threads=1 --nocapture
