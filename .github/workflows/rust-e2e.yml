@@ -43,4 +43,5 @@ jobs:
           test -n "$APPOINTMENT_TEST_PATIENT" || (echo "Missing APPOINTMENT_TEST_PATIENT repository secret" && exit 1)
 
       - name: Run end-to-end tests
+        working-directory: rust
         run: xvfb-run -a cargo test --test appointment_booking -- --test-threads=1 --nocapture
