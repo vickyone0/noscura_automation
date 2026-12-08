@@ -34,7 +34,8 @@ jobs:
           node-version: 22
 
       - name: Install Chromium and system dependencies
-        run: npx -y playwright install --with-deps chromium
+        working-directory: rust
+        run: cargo run --example install_browsers
 
       - name: Check required secrets
         run: |
